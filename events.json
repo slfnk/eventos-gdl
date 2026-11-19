@@ -2757,6 +2757,46 @@
     "found_at": "2026-11-17T23:20:32.446624+00:00"
   },
   {
+    "title": "Representación de Luis Alfonso Villalobos",
+    "artists": [
+      "Luis Alfonso Villalobos"
+    ],
+    "artist_handles": null,
+    "venue": "PALMA",
+    "date": null,
+    "end_date": null,
+    "time": null,
+    "cover": null,
+    "type": "exhibition",
+    "ticket_url": null,
+    "age_restriction": null,
+    "notes": "Colaboración continua; obra en Untitled Art Miami 2026",
+    "needs_review": true,
+    "account": "palmagaleria",
+    "post_url": "https://www.instagram.com/p/Df5C9ChlpmQ/",
+    "found_at": "2026-11-19T22:54:07.111488+00:00"
+  },
+  {
+    "title": "Tributo a Rammstein",
+    "artists": [
+      "Zerstören"
+    ],
+    "artist_handles": null,
+    "venue": null,
+    "date": null,
+    "end_date": null,
+    "time": null,
+    "cover": null,
+    "type": "concert",
+    "ticket_url": "zerstoren.net/tour",
+    "age_restriction": null,
+    "notes": "Gira por múltiples ciudades incluyendo Guadalajara; sin fechas específicas confirmadas.",
+    "needs_review": true,
+    "account": "rammsteintributomx_",
+    "post_url": "https://www.instagram.com/p/Df3ZMZ2OHn8/",
+    "found_at": "2026-11-19T22:54:50.204263+00:00"
+  },
+  {
     "title": "Disidente",
     "artists": [
       "Disidente"
@@ -2825,27 +2865,6 @@
     "account": "c3stage",
     "post_url": "https://www.instagram.com/p/DbwoyFkgQtk/",
     "found_at": "2026-08-09T16:29:52.408521+00:00"
-  },
-  {
-    "title": "Cartografías del Cuerpo",
-    "artists": [
-      "Cristian Franco",
-      "Carlos Maldonado"
-    ],
-    "artist_handles": null,
-    "venue": "Iglesia Primitiva",
-    "date": "2026-09-01",
-    "end_date": "2026-11-17",
-    "time": "19:00",
-    "cover": null,
-    "type": "workshop",
-    "ticket_url": null,
-    "age_restriction": null,
-    "notes": "Taller de representación del cuerpo con modelo en vivo, martes.",
-    "needs_review": false,
-    "account": "iglesia.primitiva_",
-    "post_url": "https://www.instagram.com/p/Db3qyv9R6Cf/",
-    "found_at": "2026-08-11T16:55:04.935410+00:00"
   },
   {
     "title": "Segunda exposición individual - Julieta Beltrán Lazo",
@@ -3357,26 +3376,6 @@
     "account": "castillointerior_",
     "post_url": "https://www.instagram.com/p/DdhS470kWy-/",
     "found_at": "2026-09-21T20:16:07.083243+00:00"
-  },
-  {
-    "title": "Poder Decir - Laboratorio",
-    "artists": [
-      "Enrique Guízar"
-    ],
-    "artist_handles": null,
-    "venue": "Tantuyo Centro Cultural",
-    "date": "2026-11-17",
-    "end_date": null,
-    "time": "17:30",
-    "cover": "$200mxn",
-    "type": "workshop",
-    "ticket_url": null,
-    "age_restriction": null,
-    "notes": "Laboratorio de expresión oral, escrita e improvisación escénica. Recurrente todos los martes.",
-    "needs_review": false,
-    "account": "don.nadie.poesia",
-    "post_url": "https://www.instagram.com/p/Ddmb2CpR_50/",
-    "found_at": "2026-09-23T19:26:54.941889+00:00"
   },
   {
     "title": "Poder Decir - Laboratorio",
@@ -4092,24 +4091,6 @@
     "found_at": "2026-10-13T20:58:53.857549+00:00"
   },
   {
-    "title": "Sesiones de jazz y jam",
-    "artists": [],
-    "artist_handles": null,
-    "venue": "Pulque Degollado",
-    "date": "2026-11-18",
-    "end_date": null,
-    "time": "17:30",
-    "cover": "entrada libre",
-    "type": "concert",
-    "ticket_url": null,
-    "age_restriction": null,
-    "notes": "Todos los miércoles.",
-    "needs_review": false,
-    "account": "pulquedegollado",
-    "post_url": "https://www.instagram.com/p/DebqBQ_CYLD/",
-    "found_at": "2026-10-13T20:59:13.706509+00:00"
-  },
-  {
     "title": "Revenge Metallica",
     "artists": [
       "Revenge Metallica"
@@ -4178,7 +4159,9 @@
     "artists": [
       "Kanon"
     ],
-    "artist_handles": null,
+    "artist_handles": {
+      "Colectivo Techno Ganas de Ti": "techno.ganas.de.ti"
+    },
     "venue": "Fenebrís",
     "date": "2026-11-21",
     "end_date": null,
@@ -4547,28 +4530,6 @@
     "account": "palmagaleria",
     "post_url": "https://www.instagram.com/p/De2vcaAltfl/",
     "found_at": "2026-10-25T18:41:26.418421+00:00"
-  },
-  {
-    "title": "Cine de Mis Vergüenzas - Taller de Cortometraje",
-    "artists": [
-      "Motero De Noche"
-    ],
-    "artist_handles": {
-      "Motero De Noche": "motero_tranquilo"
-    },
-    "venue": "Guadalajara de Noche",
-    "date": "2026-11-16",
-    "end_date": "2026-11-18",
-    "time": null,
-    "cover": null,
-    "type": "workshop",
-    "ticket_url": null,
-    "age_restriction": null,
-    "notes": "Taller intensivo 3 días. Becas para personas trans y estudiantes.",
-    "needs_review": false,
-    "account": "guadalajarade.noche",
-    "post_url": "https://www.instagram.com/p/De2YBGuGSRD/",
-    "found_at": "2026-10-25T18:41:42.131107+00:00"
   },
   {
     "title": "Cine de Mis Vergüenzas - Gala Premiere",
@@ -5571,24 +5532,6 @@
     "found_at": "2026-11-07T19:49:25.127753+00:00"
   },
   {
-    "title": "Taller DRONE MACHINE",
-    "artists": [],
-    "artist_handles": null,
-    "venue": "Galería Sepia",
-    "date": "2026-11-16",
-    "end_date": "2026-11-18",
-    "time": "18:00",
-    "cover": "$2500mxn",
-    "type": "workshop",
-    "ticket_url": null,
-    "age_restriction": "+15",
-    "notes": "Sintetizador. Material incluido. Sin conocimientos previos.",
-    "needs_review": false,
-    "account": "testing_electronics",
-    "post_url": "https://www.instagram.com/p/DfYSIMeJ_l7/",
-    "found_at": "2026-11-07T19:49:31.264659+00:00"
-  },
-  {
     "title": "HIP-HOPPAS Vol.5 - Presentación de 'Agua Dulce en Sequía'",
     "artists": [
       "TD3 Paraísos",
@@ -5784,7 +5727,17 @@
   },
   {
     "title": "Festival de Arte y Rebeldía por el Abrazo Zapatista",
-    "artists": [],
+    "artists": [
+      "Rodrigo Quetzalcoatl",
+      "Mario Alberto Santoyo",
+      "Eva Gutierrez",
+      "Po3t4nim4l",
+      "Jijo del Mais",
+      "Satriani Durán",
+      "Alas Comunidad de Aprendizaje en Libertad",
+      "M8 Escena",
+      "Drag King"
+    ],
     "artist_handles": null,
     "venue": "Staditche Centro Cultural",
     "date": "2026-11-21",
@@ -6757,28 +6710,6 @@
     "found_at": "2026-11-15T20:44:33.057209+00:00"
   },
   {
-    "title": "My Dying Bride",
-    "artists": [
-      "My Dying Bride"
-    ],
-    "artist_handles": {
-      "My Dying Bride": "mydyingbride_official"
-    },
-    "venue": "C3 Stage",
-    "date": "2026-11-17",
-    "end_date": null,
-    "time": null,
-    "cover": null,
-    "type": "concert",
-    "ticket_url": null,
-    "age_restriction": null,
-    "notes": "Concurso VIP: soundcheck, conocer banda, cerveza C3, acceso preferencial.",
-    "needs_review": false,
-    "account": "metalmomjess",
-    "post_url": "https://www.instagram.com/p/Dfu5hQkC2Me/",
-    "found_at": "2026-11-15T20:45:07.334181+00:00"
-  },
-  {
     "title": "Exposición BULLICIO",
     "artists": [
       "Javier Ituarte"
@@ -6900,10 +6831,10 @@
       "Los Huxleys": "loshuxleys.official",
       "Gira Mi Amor": "gira.miamor"
     },
-    "venue": null,
+    "venue": "Cuerda Cultura",
     "date": "2026-11-19",
     "end_date": null,
-    "time": null,
+    "time": "20:00",
     "cover": null,
     "type": "concert",
     "ticket_url": "https://www.startickets.com",
@@ -7324,7 +7255,7 @@
     "date": "2026-11-21",
     "end_date": null,
     "time": "18:00",
-    "cover": null,
+    "cover": "entrada libre",
     "type": "exhibition",
     "ticket_url": null,
     "age_restriction": null,
@@ -7516,26 +7447,6 @@
     "found_at": "2026-11-17T23:20:26.862051+00:00"
   },
   {
-    "title": "Nothing but the Color of Light",
-    "artists": [
-      "Francisco Ugarte"
-    ],
-    "artist_handles": null,
-    "venue": "CURRO",
-    "date": "2026-11-17",
-    "end_date": null,
-    "time": null,
-    "cover": null,
-    "type": "exhibition",
-    "ticket_url": null,
-    "age_restriction": null,
-    "notes": "Exposición individual de Francisco Ugarte en curso",
-    "needs_review": false,
-    "account": "galeriacurro",
-    "post_url": "https://www.instagram.com/p/Df2D3bSmh2t/",
-    "found_at": "2026-11-17T23:20:28.895601+00:00"
-  },
-  {
     "title": "Casa-Cueva-Templo-Cuerpo: Principios sagrados de la escultura arquitectónica con materiales bio-compatibles",
     "artists": [
       "Tania Bello"
@@ -7556,5 +7467,479 @@
     "account": "plataformagdl",
     "post_url": "https://www.instagram.com/p/Df2r9y9G9PZ/",
     "found_at": "2026-11-17T23:20:36.740043+00:00"
+  },
+  {
+    "title": "MXGNOLIXX - Tributo a PXNDX",
+    "artists": [
+      "MXGNOLIXX"
+    ],
+    "artist_handles": {
+      "MXGNOLIXX": "mxgnolixx"
+    },
+    "venue": "Anexo Independencia",
+    "date": "2026-12-04",
+    "end_date": null,
+    "time": "20:00",
+    "cover": "$200mxn preventa, $300mxn en el show",
+    "type": "concert",
+    "ticket_url": "https://www.passline.com/eventos/mxgnolix-en-guadalajara",
+    "age_restriction": "+15",
+    "notes": "XX años Amantes Sunt Amentes, tributo PXNDX con grandes éxitos.",
+    "needs_review": false,
+    "account": "barbianagency",
+    "post_url": "https://www.instagram.com/p/Df736VWuliR/",
+    "found_at": "2026-11-19T22:53:00.516938+00:00"
+  },
+  {
+    "title": "Rap Mexicano",
+    "artists": [],
+    "artist_handles": null,
+    "venue": null,
+    "date": "2026-11-27",
+    "end_date": null,
+    "time": null,
+    "cover": null,
+    "type": "concert",
+    "ticket_url": null,
+    "age_restriction": null,
+    "notes": "Rap mexicano en Guadalajara. Boletos disponibles.",
+    "needs_review": true,
+    "account": "segmentor4p",
+    "post_url": "https://www.instagram.com/p/Df3KdyoolJg/",
+    "found_at": "2026-11-19T22:53:04.158949+00:00"
+  },
+  {
+    "title": "Mike Díaz - Elephonteasis Vol. 3",
+    "artists": [
+      "Mike Díaz"
+    ],
+    "artist_handles": null,
+    "venue": "907 Novecientos Siete Oficial",
+    "date": "2026-11-27",
+    "end_date": null,
+    "time": null,
+    "cover": null,
+    "type": "concert",
+    "ticket_url": null,
+    "age_restriction": "+18",
+    "notes": "25 tracks, colaboraciones rap mexicano. Contiene violencia y contenido gráfico.",
+    "needs_review": false,
+    "account": "tremendo_kaos",
+    "post_url": "https://www.instagram.com/p/Df7x81rASxB/",
+    "found_at": "2026-11-19T22:53:07.371819+00:00"
+  },
+  {
+    "title": "Masta Quba Jaguar",
+    "artists": [
+      "Masta Quba Jaguar",
+      "Morraps x Alisco",
+      "artistas invitadxs"
+    ],
+    "artist_handles": {
+      "Morraps x Alisco": "morrapsxalisco"
+    },
+    "venue": "El Bretón",
+    "date": "2026-12-12",
+    "end_date": null,
+    "time": "21:00",
+    "cover": "$150mxn preventa, $200mxn puerta",
+    "type": "concert",
+    "ticket_url": null,
+    "age_restriction": null,
+    "notes": "Después de 3 años sin concierto en México. Invitadas especiales.",
+    "needs_review": false,
+    "account": "mastaquba",
+    "post_url": "https://www.instagram.com/p/Df5Qs20xUi9/",
+    "found_at": "2026-11-19T22:53:11.444349+00:00"
+  },
+  {
+    "title": "POST-NADA",
+    "artists": [
+      "Gran Papito",
+      "Rvptvra",
+      "Maria Tammer",
+      "Dip",
+      "Orami",
+      "Bajo Código",
+      "Rambo Kamikaze"
+    ],
+    "artist_handles": {
+      "Gran Papito": "granpapitooficial",
+      "Rvptvra": "rvptvra_gdl",
+      "Maria Tammer": "mariatammer",
+      "Dip": "ddiiiipp",
+      "Bajo Código": "bajo.codigo",
+      "Rambo Kamikaze": "rambokamikaze"
+    },
+    "venue": "Sala Independencia",
+    "date": "2026-12-11",
+    "end_date": null,
+    "time": "18:00",
+    "cover": "entrada libre",
+    "type": "concert",
+    "ticket_url": null,
+    "age_restriction": null,
+    "notes": "Celebración de cierre de año con múltiples artistas.",
+    "needs_review": false,
+    "account": "colectivocaverna",
+    "post_url": "https://www.instagram.com/p/Df6UJmBR4vh/",
+    "found_at": "2026-11-19T22:53:15.500550+00:00"
+  },
+  {
+    "title": "Ever This by Richard T. Walker @ Art Basel Miami Beach 2026",
+    "artists": [
+      "Richard T. Walker"
+    ],
+    "artist_handles": {
+      "Richard T. Walker": "richardtwalker"
+    },
+    "venue": null,
+    "date": "2026-12-02",
+    "end_date": "2026-12-06",
+    "time": null,
+    "cover": null,
+    "type": "exhibition",
+    "ticket_url": null,
+    "age_restriction": null,
+    "notes": "Instalación audiovisual inmersiva en Art Basel Miami Beach, Zero10 Booth Z3",
+    "needs_review": false,
+    "account": "galeriacurro",
+    "post_url": "https://www.instagram.com/p/Df4njHNodUy/",
+    "found_at": "2026-11-19T22:53:18.256257+00:00"
+  },
+  {
+    "title": "Slipknot Tributo",
+    "artists": [
+      "Slipknot Tributo",
+      "Delirium Messiah"
+    ],
+    "artist_handles": {
+      "Delirium Messiah": "delirium_messiah"
+    },
+    "venue": "C3 Stage",
+    "date": "2027-02-20",
+    "end_date": null,
+    "time": null,
+    "cover": null,
+    "type": "concert",
+    "ticket_url": null,
+    "age_restriction": null,
+    "notes": "Metal, energía y locura. Boletos en link de bio.",
+    "needs_review": false,
+    "account": "c3stage",
+    "post_url": "https://www.instagram.com/p/Df5LkckIwKD/",
+    "found_at": "2026-11-19T22:53:21.445383+00:00"
+  },
+  {
+    "title": "Miss Diablo Tour - La Potter",
+    "artists": [
+      "La Potter"
+    ],
+    "artist_handles": {
+      "La Potter": "lapotter_"
+    },
+    "venue": "C3 Rooftop",
+    "date": "2026-11-21",
+    "end_date": null,
+    "time": null,
+    "cover": null,
+    "type": "concert",
+    "ticket_url": null,
+    "age_restriction": null,
+    "notes": "Mañana viernes, 21 de noviembre. Boletos en bio.",
+    "needs_review": false,
+    "account": "c3stage",
+    "post_url": "https://www.instagram.com/p/Df8LARCoIVf/",
+    "found_at": "2026-11-19T22:53:24.402035+00:00"
+  },
+  {
+    "title": "Gnomo Takes Over Castillo",
+    "artists": [],
+    "artist_handles": null,
+    "venue": "Castillo Interior",
+    "date": "2026-11-21",
+    "end_date": null,
+    "time": "20:00",
+    "cover": null,
+    "type": "dj",
+    "ticket_url": null,
+    "age_restriction": null,
+    "notes": "Fiesta con Gnomo a partir de las 8pm. RSVP requerido.",
+    "needs_review": false,
+    "account": "castillointerior_",
+    "post_url": "https://www.instagram.com/p/Df7lucehtIY/",
+    "found_at": "2026-11-19T22:53:31.846271+00:00"
+  },
+  {
+    "title": "Pool Sessions #9 - Maria Centeno",
+    "artists": [
+      "Maria Centeno"
+    ],
+    "artist_handles": null,
+    "venue": "Staditche",
+    "date": "2026-11-29",
+    "end_date": null,
+    "time": "15:00",
+    "cover": null,
+    "type": "dj",
+    "ticket_url": null,
+    "age_restriction": null,
+    "notes": "Celebración 1 año, presentado por Cerveza Fortuna",
+    "needs_review": false,
+    "account": "poolsessions_",
+    "post_url": "https://www.instagram.com/p/Df5iC8ysvoT/",
+    "found_at": "2026-11-19T22:53:36.409046+00:00"
+  },
+  {
+    "title": "La Potter - Miss Diablo Tour",
+    "artists": [
+      "La Potter"
+    ],
+    "artist_handles": {
+      "La Potter": "lapotter_"
+    },
+    "venue": "C3Stage Rooftop",
+    "date": "2026-11-21",
+    "end_date": null,
+    "time": null,
+    "cover": null,
+    "type": "concert",
+    "ticket_url": "https://www.ticketnow.com.mx",
+    "age_restriction": null,
+    "notes": "Rapera mexicana, parte de Miss Diablo Tour",
+    "needs_review": false,
+    "account": "astronotas.music",
+    "post_url": "https://www.instagram.com/p/Df5_1hCG4SL/",
+    "found_at": "2026-11-19T22:53:39.790690+00:00"
+  },
+  {
+    "title": null,
+    "artists": null,
+    "artist_handles": null,
+    "venue": null,
+    "date": "2026-11-29",
+    "end_date": null,
+    "time": null,
+    "cover": null,
+    "type": "other",
+    "ticket_url": null,
+    "age_restriction": null,
+    "notes": "Publicación sin detalles claros del evento. Solo fecha y ubicación.",
+    "needs_review": true,
+    "account": "solitario_mondragon",
+    "post_url": "https://www.instagram.com/p/Df5FlVLTPi5/",
+    "found_at": "2026-11-19T22:53:55.524280+00:00"
+  },
+  {
+    "title": "Génesis Tributo a Ghost - 2 Big 2 Road Tour 2026",
+    "artists": [
+      "Génesis Tributo a Ghost"
+    ],
+    "artist_handles": null,
+    "venue": "Rocksl",
+    "date": "2026-11-28",
+    "end_date": null,
+    "time": null,
+    "cover": null,
+    "type": "concert",
+    "ticket_url": "https://passline.com",
+    "age_restriction": null,
+    "notes": "Aguascalientes. Contacto WhatsApp 5536441081",
+    "needs_review": false,
+    "account": "ghosttributomx",
+    "post_url": "https://www.instagram.com/p/Df7fgL0RLa_/",
+    "found_at": "2026-11-19T22:54:03.169886+00:00"
+  },
+  {
+    "title": "Génesis Tributo a Ghost - 2 Big 2 Road Tour 2026",
+    "artists": [
+      "Génesis Tributo a Ghost"
+    ],
+    "artist_handles": null,
+    "venue": "Rockstation",
+    "date": "2026-12-04",
+    "end_date": null,
+    "time": null,
+    "cover": null,
+    "type": "concert",
+    "ticket_url": "https://passline.com",
+    "age_restriction": null,
+    "notes": "León. Contacto WhatsApp 5536441081",
+    "needs_review": false,
+    "account": "ghosttributomx",
+    "post_url": "https://www.instagram.com/p/Df7fgL0RLa_/",
+    "found_at": "2026-11-19T22:54:03.169906+00:00"
+  },
+  {
+    "title": "Génesis Tributo a Ghost - 2 Big 2 Road Tour 2026",
+    "artists": [
+      "Génesis Tributo a Ghost"
+    ],
+    "artist_handles": null,
+    "venue": "Bar El Estribo",
+    "date": "2026-12-05",
+    "end_date": null,
+    "time": null,
+    "cover": null,
+    "type": "concert",
+    "ticket_url": "https://passline.com",
+    "age_restriction": null,
+    "notes": "Celaya. Contacto WhatsApp 5536441081",
+    "needs_review": false,
+    "account": "ghosttributomx",
+    "post_url": "https://www.instagram.com/p/Df7fgL0RLa_/",
+    "found_at": "2026-11-19T22:54:03.169910+00:00"
+  },
+  {
+    "title": "Génesis Tributo a Ghost - 2 Big 2 Road Tour 2026",
+    "artists": [
+      "Génesis Tributo a Ghost"
+    ],
+    "artist_handles": null,
+    "venue": "La Cabaña",
+    "date": "2026-12-12",
+    "end_date": null,
+    "time": null,
+    "cover": null,
+    "type": "concert",
+    "ticket_url": "https://passline.com",
+    "age_restriction": null,
+    "notes": "Zumpango. Contacto WhatsApp 5536441081",
+    "needs_review": false,
+    "account": "ghosttributomx",
+    "post_url": "https://www.instagram.com/p/Df7fgL0RLa_/",
+    "found_at": "2026-11-19T22:54:03.169912+00:00"
+  },
+  {
+    "title": "Génesis Tributo a Ghost - 2 Big 2 Road Tour 2026",
+    "artists": [
+      "Génesis Tributo a Ghost"
+    ],
+    "artist_handles": null,
+    "venue": "Foro 907",
+    "date": "2026-12-19",
+    "end_date": null,
+    "time": null,
+    "cover": null,
+    "type": "concert",
+    "ticket_url": "https://passline.com",
+    "age_restriction": null,
+    "notes": "Guadalajara. Contacto WhatsApp 5536441081",
+    "needs_review": false,
+    "account": "ghosttributomx",
+    "post_url": "https://www.instagram.com/p/Df7fgL0RLa_/",
+    "found_at": "2026-11-19T22:54:03.169914+00:00"
+  },
+  {
+    "title": "Yosormotimas - Toser One invitado especial",
+    "artists": [
+      "Yosormotimas",
+      "Toser One"
+    ],
+    "artist_handles": {
+      "Toser One": "el_toser_one"
+    },
+    "venue": "Foro Boletomóvil",
+    "date": "2026-12-05",
+    "end_date": null,
+    "time": "19:00",
+    "cover": null,
+    "type": "concert",
+    "ticket_url": "https://www.boletomovil.com",
+    "age_restriction": null,
+    "notes": "Invitado especial Toser One. Venta en boletomovil.com",
+    "needs_review": false,
+    "account": "yossbones",
+    "post_url": "https://www.instagram.com/p/Df52gFZTLJ5/",
+    "found_at": "2026-11-19T22:54:38.482934+00:00"
+  },
+  {
+    "title": "Bocafloja + Danny Irene Beats",
+    "artists": [
+      "Bocafloja",
+      "Danny Irene Beats"
+    ],
+    "artist_handles": {
+      "Bocafloja": "bocaflojaquilombo"
+    },
+    "venue": "Hake Al Rey",
+    "date": "2026-12-04",
+    "end_date": null,
+    "time": "20:00",
+    "cover": "$500mxn MG, $250mxn GRAL",
+    "type": "concert",
+    "ticket_url": "https://www.ticketnowmexico.com",
+    "age_restriction": null,
+    "notes": "Rap, conciencia y cultura underground. Jamaica Records presenta.",
+    "needs_review": false,
+    "account": "santasuerte1",
+    "post_url": "https://www.instagram.com/p/Df57uy3qrwd/",
+    "found_at": "2026-11-19T22:54:42.329526+00:00"
+  },
+  {
+    "title": "Gustos Pulcosos",
+    "artists": [
+      "Yozinteg",
+      "Huay Pek",
+      "R3fl3j0",
+      "Josuelfierabras"
+    ],
+    "artist_handles": {
+      "Yozinteg": "yozinteg",
+      "Huay Pek": "huay.pek",
+      "R3fl3j0": "r3fl3j0_",
+      "Josuelfierabras": "josuelfierabras"
+    },
+    "venue": "Liceo #176",
+    "date": "2026-11-19",
+    "end_date": null,
+    "time": "20:30",
+    "cover": "entrada libre",
+    "type": "concert",
+    "ticket_url": null,
+    "age_restriction": null,
+    "notes": "Jam de micrófono abierto a las 23:00. Pulquería de Gollado.",
+    "needs_review": false,
+    "account": "pulquedegollado",
+    "post_url": "https://www.instagram.com/p/Df5lZrixOAz/",
+    "found_at": "2026-11-19T22:54:54.536943+00:00"
+  },
+  {
+    "title": "Butacas Intervenidas",
+    "artists": [],
+    "artist_handles": null,
+    "venue": "MUSA Museo de las Artes",
+    "date": "2026-11-19",
+    "end_date": "2027-01-29",
+    "time": null,
+    "cover": "entrada libre",
+    "type": "exhibition",
+    "ticket_url": null,
+    "age_restriction": null,
+    "notes": "31 estudiantes CUAAD. Butacas intervenidas para VIII Premios del Público Artes Escénicas.",
+    "needs_review": false,
+    "account": "culturaudg",
+    "post_url": "https://www.instagram.com/p/Df6EGpUOuS1/",
+    "found_at": "2026-11-19T22:55:00.271142+00:00"
+  },
+  {
+    "title": "Boleros 2x1 - Yossoalires",
+    "artists": [
+      "Yossoalires"
+    ],
+    "artist_handles": null,
+    "venue": "Foro Boletomóvil",
+    "date": "2026-12-05",
+    "end_date": null,
+    "time": "19:00",
+    "cover": null,
+    "type": "concert",
+    "ticket_url": "boletomovil.com",
+    "age_restriction": null,
+    "notes": "Promoción 2x1 válida solo hoy 2026-11-19. Invitados especiales.",
+    "needs_review": false,
+    "account": "yossbones",
+    "post_url": "https://www.instagram.com/p/Df7jrPShn4e/",
+    "found_at": "2026-11-19T22:55:03.951033+00:00"
   }
 ]
