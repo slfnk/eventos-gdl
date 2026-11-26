@@ -2474,7 +2474,9 @@
   },
   {
     "title": "COEXISTENCIAS",
-    "artists": [],
+    "artists": [
+      "Ernesto Flores"
+    ],
     "artist_handles": null,
     "venue": "Galería Sepia",
     "date": null,
@@ -2957,6 +2959,90 @@
     "found_at": "2026-11-24T02:46:12.512878+00:00"
   },
   {
+    "title": "Coexistencia — Ernesto Flores",
+    "artists": [
+      "Ernesto Flores"
+    ],
+    "artist_handles": null,
+    "venue": null,
+    "date": null,
+    "end_date": null,
+    "time": null,
+    "cover": null,
+    "type": "exhibition",
+    "ticket_url": null,
+    "age_restriction": null,
+    "notes": "Entrevista exclusiva parte 1/3. Sin fecha ni sede visible.",
+    "needs_review": true,
+    "account": "galeriasepiagdl",
+    "post_url": "https://www.instagram.com/p/DgJo8MThTlA/",
+    "found_at": "2026-11-25T23:58:51.023659+00:00"
+  },
+  {
+    "title": "Lasso - Gira Mundial",
+    "artists": [
+      "Lasso"
+    ],
+    "artist_handles": {
+      "Lasso": "lassomusica"
+    },
+    "venue": "C3 | Guadalajara",
+    "date": null,
+    "end_date": null,
+    "time": null,
+    "cover": null,
+    "type": "concert",
+    "ticket_url": null,
+    "age_restriction": null,
+    "notes": "Preventa inicia 25 Nov. Fecha exacta no especificada en post.",
+    "needs_review": true,
+    "account": "c3stage",
+    "post_url": "https://www.instagram.com/p/DgJTMz1DyOZ/",
+    "found_at": "2026-11-25T23:59:00.507660+00:00"
+  },
+  {
+    "title": "Plataforma Residencias 5ta Generación",
+    "artists": [
+      "Berenice Vargas Bravo",
+      "Teruri Yamawaki"
+    ],
+    "artist_handles": {
+      "Berenice Vargas Bravo": "bervbr",
+      "Teruri Yamawaki": "teruri.yamawaki"
+    },
+    "venue": "Cerámica Suro",
+    "date": null,
+    "end_date": null,
+    "time": null,
+    "cover": null,
+    "type": "exhibition",
+    "ticket_url": "www.plataformagdl.com/convocatoria",
+    "age_restriction": null,
+    "notes": "Residencia de artistas; investigaciones en cerámica y escultura.",
+    "needs_review": true,
+    "account": "plataformagdl",
+    "post_url": "https://www.instagram.com/p/DgIqSE9mwff/",
+    "found_at": "2026-11-25T23:59:11.823630+00:00"
+  },
+  {
+    "title": "Pinocho. Una aventura de madera y papel",
+    "artists": [],
+    "artist_handles": null,
+    "venue": "MUSA Museo de las Artes",
+    "date": null,
+    "end_date": null,
+    "time": null,
+    "cover": null,
+    "type": "exhibition",
+    "ticket_url": null,
+    "age_restriction": null,
+    "notes": "Próximamente. Exposición sobre Pinocho en contexto de FIL Guadalajara.",
+    "needs_review": true,
+    "account": "musa.museodelasartes",
+    "post_url": "https://www.instagram.com/p/DgI6aFtlA4G/",
+    "found_at": "2026-11-25T23:59:40.292641+00:00"
+  },
+  {
     "title": "Disidente",
     "artists": [
       "Disidente"
@@ -3394,7 +3480,7 @@
     "venue": "C3 Stage",
     "date": "2026-11-27",
     "end_date": null,
-    "time": null,
+    "time": "21:00",
     "cover": null,
     "type": "concert",
     "ticket_url": "https://www.ticketnowmexico.com",
@@ -3468,26 +3554,6 @@
     "account": "castillointerior_",
     "post_url": "https://www.instagram.com/p/DdhS470kWy-/",
     "found_at": "2026-09-21T20:16:07.083243+00:00"
-  },
-  {
-    "title": "Poder Decir - Laboratorio",
-    "artists": [
-      "Enrique Guízar"
-    ],
-    "artist_handles": null,
-    "venue": "Tantuyo Centro Cultural",
-    "date": "2026-11-24",
-    "end_date": null,
-    "time": "17:30",
-    "cover": "$200mxn",
-    "type": "workshop",
-    "ticket_url": null,
-    "age_restriction": null,
-    "notes": "Laboratorio de expresión oral, escrita e improvisación escénica. Recurrente todos los martes.",
-    "needs_review": false,
-    "account": "don.nadie.poesia",
-    "post_url": "https://www.instagram.com/p/Ddmb2CpR_50/",
-    "found_at": "2026-09-23T19:26:54.941892+00:00"
   },
   {
     "title": "Poder Decir - Laboratorio",
@@ -3656,7 +3722,7 @@
     "venue": "C3 Stage",
     "date": "2026-11-28",
     "end_date": null,
-    "time": null,
+    "time": "19:00",
     "cover": null,
     "type": "concert",
     "ticket_url": "https://www.ticketnowmexico.com",
@@ -3864,22 +3930,6 @@
     "account": "astronotas.music",
     "post_url": "https://www.instagram.com/p/DeQpLgXln1H/",
     "found_at": "2026-10-09T20:30:26.621992+00:00"
-  },
-  {
-    "title": "Cinemanemic",
-    "artists": [],
-    "artist_handles": null,
-    "venue": "Pulque de Gollado",
-    "date": "2026-11-23",
-    "end_date": null,
-    "time": null,
-    "cover": null,
-    "type": "other",
-    "notes": "Evento de música y cine en vivo",
-    "needs_review": false,
-    "account": "cinemanemic",
-    "post_url": "https://www.instagram.com/p/DePCj7Mp2GM/",
-    "found_at": "2026-10-09T20:31:23.031915+00:00"
   },
   {
     "title": "Cinemanemic",
@@ -5841,28 +5891,6 @@
     "found_at": "2026-11-15T20:44:33.057209+00:00"
   },
   {
-    "title": "Exposición BULLICIO",
-    "artists": [
-      "Javier Ituarte"
-    ],
-    "artist_handles": {
-      "Javier Ituarte": "javierituarte"
-    },
-    "venue": "MURA",
-    "date": "2026-11-17",
-    "end_date": "2026-11-23",
-    "time": null,
-    "cover": null,
-    "type": "exhibition",
-    "ticket_url": null,
-    "age_restriction": null,
-    "notes": "Curación Santino Escatel. Invitados especiales y partners.",
-    "needs_review": false,
-    "account": "carinasainz_ana",
-    "post_url": "https://www.instagram.com/p/Df0ql4FlPBQ/",
-    "found_at": "2026-11-17T23:17:51.108052+00:00"
-  },
-  {
     "title": "Cartografías Tentaculares",
     "artists": [
       "Irene Abello",
@@ -7229,5 +7257,622 @@
     "account": "c3stage",
     "post_url": "https://www.instagram.com/p/DgDdUzroQqP/",
     "found_at": "2026-11-24T02:46:16.106302+00:00"
+  },
+  {
+    "title": "Saca La Puta Feria Tour",
+    "artists": [
+      "Zeta Yunglord",
+      "Sky Demon"
+    ],
+    "artist_handles": {
+      "Zeta Yunglord": "zeta_yunglord",
+      "Sky Demon": "skydemon.__"
+    },
+    "venue": "Foro Multidisciplinario",
+    "date": "2026-11-28",
+    "end_date": null,
+    "time": null,
+    "cover": null,
+    "type": "concert",
+    "ticket_url": null,
+    "age_restriction": null,
+    "notes": "Con Flakko La Tentación, Gargut y más invitados sorpresa.",
+    "needs_review": false,
+    "account": "hakealrey",
+    "post_url": "https://www.instagram.com/p/DgLOR5nsy7-/",
+    "found_at": "2026-11-25T23:58:00.982220+00:00"
+  },
+  {
+    "title": "Las Ligas Menores",
+    "artists": [
+      "Las Ligas Menores"
+    ],
+    "artist_handles": {
+      "Las Ligas Menores": "lasligasmenores"
+    },
+    "venue": "C3 Rooftop",
+    "date": "2026-11-28",
+    "end_date": null,
+    "time": "21:30",
+    "cover": null,
+    "type": "concert",
+    "ticket_url": "https://www.ticketnowmexico.com",
+    "age_restriction": null,
+    "notes": "Banda argentina presentando álbum A Esta Altura",
+    "needs_review": false,
+    "account": "c3stage",
+    "post_url": "https://www.instagram.com/p/DgJMVFOmK_r/",
+    "found_at": "2026-11-25T23:58:12.729274+00:00"
+  },
+  {
+    "title": "Sobre las interpretaciones de Anguiano",
+    "artists": [],
+    "artist_handles": null,
+    "venue": "Museo MURA",
+    "date": "2026-11-29",
+    "end_date": null,
+    "time": "11:00",
+    "cover": "entrada libre",
+    "type": "opening",
+    "ticket_url": null,
+    "age_restriction": null,
+    "notes": "Instalación colectiva e inclusiva con reinterpretaciones de La mano de Cristo",
+    "needs_review": false,
+    "account": "muragdl",
+    "post_url": "https://www.instagram.com/p/DgIa0z6xqx2/",
+    "found_at": "2026-11-25T23:58:16.364031+00:00"
+  },
+  {
+    "title": "Caravaggio y su tiempo. Entre naturalismo y clasicismo",
+    "artists": [],
+    "artist_handles": null,
+    "venue": "MUSA Museo de las Artes",
+    "date": "2026-11-27",
+    "end_date": "2027-01-24",
+    "time": "09:00",
+    "cover": null,
+    "type": "exhibition",
+    "ticket_url": null,
+    "age_restriction": null,
+    "notes": "Cartelera Cultural MUSA, FIL 40 Guadalajara",
+    "needs_review": false,
+    "account": "culturaudg",
+    "post_url": "https://www.instagram.com/p/DgJRFSdOjPN/",
+    "found_at": "2026-11-25T23:58:27.203535+00:00"
+  },
+  {
+    "title": "Estadios. Arquitectura y mito",
+    "artists": [],
+    "artist_handles": null,
+    "venue": "MUSA Museo de las Artes",
+    "date": "2026-11-27",
+    "end_date": "2027-02-21",
+    "time": "09:00",
+    "cover": "entrada libre",
+    "type": "exhibition",
+    "ticket_url": null,
+    "age_restriction": null,
+    "notes": "Cartelera Cultural MUSA, FIL 40 Guadalajara",
+    "needs_review": false,
+    "account": "culturaudg",
+    "post_url": "https://www.instagram.com/p/DgJRFSdOjPN/",
+    "found_at": "2026-11-25T23:58:27.203551+00:00"
+  },
+  {
+    "title": "Pintura Italiana hoy. Una nueva Escena",
+    "artists": [],
+    "artist_handles": null,
+    "venue": "MUSA Museo de las Artes",
+    "date": "2026-11-27",
+    "end_date": "2027-02-21",
+    "time": "09:00",
+    "cover": null,
+    "type": "exhibition",
+    "ticket_url": null,
+    "age_restriction": null,
+    "notes": "Cartelera Cultural MUSA, FIL 40 Guadalajara",
+    "needs_review": false,
+    "account": "culturaudg",
+    "post_url": "https://www.instagram.com/p/DgJRFSdOjPN/",
+    "found_at": "2026-11-25T23:58:27.203554+00:00"
+  },
+  {
+    "title": "Pinocho. Una aventura de madera y papel",
+    "artists": [],
+    "artist_handles": null,
+    "venue": "MUSA Museo de las Artes",
+    "date": "2026-11-27",
+    "end_date": "2027-02-21",
+    "time": "09:00",
+    "cover": null,
+    "type": "exhibition",
+    "ticket_url": null,
+    "age_restriction": null,
+    "notes": "Cartelera Cultural MUSA, FIL 40 Guadalajara",
+    "needs_review": false,
+    "account": "culturaudg",
+    "post_url": "https://www.instagram.com/p/DgJRFSdOjPN/",
+    "found_at": "2026-11-25T23:58:27.203556+00:00"
+  },
+  {
+    "title": "Ana Curra - Latinoamérica 2027 Tour",
+    "artists": [
+      "Ana Curra",
+      "Bragolin",
+      "Carrellee"
+    ],
+    "artist_handles": null,
+    "venue": "C3 Stage",
+    "date": "2027-02-14",
+    "end_date": null,
+    "time": null,
+    "cover": "$600mxn preventa, $700mxn día del evento",
+    "type": "concert",
+    "ticket_url": null,
+    "age_restriction": null,
+    "notes": "DJ Fercor entre bandas. Celebra 45 años de El Acto.",
+    "needs_review": false,
+    "account": "c3stage",
+    "post_url": "https://www.instagram.com/p/DgLW3XID2WH/",
+    "found_at": "2026-11-25T23:58:31.331652+00:00"
+  },
+  {
+    "title": "Arch Enemy - México Tour 2027",
+    "artists": [
+      "Arch Enemy"
+    ],
+    "artist_handles": {
+      "Arch Enemy": "archenemyofficial"
+    },
+    "venue": "C4 Conciertos House",
+    "date": "2027-03-04",
+    "end_date": null,
+    "time": null,
+    "cover": null,
+    "type": "concert",
+    "ticket_url": "www.archenemy.live",
+    "age_restriction": null,
+    "notes": "Death metal melódico. Lauren Hart vocal. Venta general 25-11-2026.",
+    "needs_review": false,
+    "account": "ackpromoteofficial",
+    "post_url": "https://www.instagram.com/p/DgIfQ5uJX34/",
+    "found_at": "2026-11-25T23:58:34.865155+00:00"
+  },
+  {
+    "title": "En memoria de Eddy Wolfgang Becerra",
+    "artists": [],
+    "artist_handles": null,
+    "venue": "Anexo Independencia",
+    "date": "2026-11-26",
+    "end_date": null,
+    "time": "19:00",
+    "cover": null,
+    "type": "concert",
+    "ticket_url": null,
+    "age_restriction": null,
+    "notes": "Tributo en memoria de Eddy Wolfgang Becerra",
+    "needs_review": false,
+    "account": "foroindependencia",
+    "post_url": "https://www.instagram.com/p/DgG-EyRuWXz/",
+    "found_at": "2026-11-25T23:58:42.425864+00:00"
+  },
+  {
+    "title": "Almost Done",
+    "artists": [
+      "Almost Done"
+    ],
+    "artist_handles": null,
+    "venue": "Anexo Independencia",
+    "date": "2026-11-28",
+    "end_date": null,
+    "time": "18:30",
+    "cover": null,
+    "type": "concert",
+    "ticket_url": null,
+    "age_restriction": null,
+    "notes": null,
+    "needs_review": false,
+    "account": "foroindependencia",
+    "post_url": "https://www.instagram.com/p/DgG-EyRuWXz/",
+    "found_at": "2026-11-25T23:58:42.425880+00:00"
+  },
+  {
+    "title": "Non Mortis",
+    "artists": [
+      "Non Mortis"
+    ],
+    "artist_handles": null,
+    "venue": "Sala Independencia",
+    "date": "2026-11-28",
+    "end_date": null,
+    "time": "21:00",
+    "cover": null,
+    "type": "concert",
+    "ticket_url": null,
+    "age_restriction": null,
+    "notes": null,
+    "needs_review": false,
+    "account": "foroindependencia",
+    "post_url": "https://www.instagram.com/p/DgG-EyRuWXz/",
+    "found_at": "2026-11-25T23:58:42.425882+00:00"
+  },
+  {
+    "title": "Álvaro Valenzuela",
+    "artists": [
+      "Álvaro Valenzuela"
+    ],
+    "artist_handles": null,
+    "venue": "Anexo Independencia",
+    "date": "2026-11-29",
+    "end_date": null,
+    "time": "16:00",
+    "cover": null,
+    "type": "concert",
+    "ticket_url": null,
+    "age_restriction": null,
+    "notes": null,
+    "needs_review": false,
+    "account": "foroindependencia",
+    "post_url": "https://www.instagram.com/p/DgG-EyRuWXz/",
+    "found_at": "2026-11-25T23:58:42.425884+00:00"
+  },
+  {
+    "title": "Chilakil Fest Oficial",
+    "artists": [
+      "Stellar Seed"
+    ],
+    "artist_handles": null,
+    "venue": "907 Novecientos Siete",
+    "date": "2026-11-29",
+    "end_date": null,
+    "time": null,
+    "cover": null,
+    "type": "concert",
+    "ticket_url": null,
+    "age_restriction": null,
+    "notes": "Stellar Seed participa en festival con más bandas invitadas.",
+    "needs_review": false,
+    "account": "stellar.seed",
+    "post_url": "https://www.instagram.com/p/DgIjgGaR7mH/",
+    "found_at": "2026-11-25T23:58:57.351084+00:00"
+  },
+  {
+    "title": "Italia llegó al MUSA - Inauguración de cuatro exposiciones",
+    "artists": [],
+    "artist_handles": null,
+    "venue": "MUSA Museo de las Artes",
+    "date": "2026-11-27",
+    "end_date": null,
+    "time": "20:00",
+    "cover": "entrada libre",
+    "type": "opening",
+    "ticket_url": null,
+    "age_restriction": null,
+    "notes": "Cuatro exposiciones de arte italiano en marco de FIL Guadalajara",
+    "needs_review": false,
+    "account": "musa.museodelasartes",
+    "post_url": "https://www.instagram.com/p/DgIkK09lKyP/",
+    "found_at": "2026-11-25T23:59:04.204100+00:00"
+  },
+  {
+    "title": "Entre las Capas",
+    "artists": [
+      "Jessica Côté",
+      "Françoise Roy"
+    ],
+    "artist_handles": null,
+    "venue": "Galería Sepia",
+    "date": "2026-12-01",
+    "end_date": null,
+    "time": "19:00",
+    "cover": null,
+    "type": "opening",
+    "ticket_url": null,
+    "age_restriction": null,
+    "notes": "Presentación de obras en marco de FIL 2026. Ramos Millán #81.",
+    "needs_review": false,
+    "account": "galeriasepiagdl",
+    "post_url": "https://www.instagram.com/p/DgLN5geFWjl/",
+    "found_at": "2026-11-25T23:59:07.812228+00:00"
+  },
+  {
+    "title": "Nonpalídece - 30 años de reggae",
+    "artists": [
+      "Nonpalídece"
+    ],
+    "artist_handles": {
+      "Nonpalídece": "nonpalidece"
+    },
+    "venue": "C4 Concert House",
+    "date": "2027-02-12",
+    "end_date": null,
+    "time": null,
+    "cover": null,
+    "type": "concert",
+    "ticket_url": "https://www.ticketnowmexico.com",
+    "age_restriction": null,
+    "notes": "Celebración 30 años de reggae, Fase 1 de boletos disponible",
+    "needs_review": false,
+    "account": "c4concerthouse",
+    "post_url": "https://www.instagram.com/p/DgLY5RGxiVi/",
+    "found_at": "2026-11-25T23:59:14.935122+00:00"
+  },
+  {
+    "title": "VAMPINVICTUS - Rugnir 'Visions of a Blind Prophet'",
+    "artists": [
+      "Rugnir"
+    ],
+    "artist_handles": null,
+    "venue": "Ritual Cultural",
+    "date": "2026-12-19",
+    "end_date": null,
+    "time": "19:00",
+    "cover": null,
+    "type": "concert",
+    "ticket_url": "instagram.com/vampiriafest",
+    "age_restriction": null,
+    "notes": "Presentación del álbum 'Visions of a Blind Prophet' en VAMPINVICTUS",
+    "needs_review": false,
+    "account": "rugnir.band",
+    "post_url": "https://www.instagram.com/p/DgJck2vxIH7/",
+    "found_at": "2026-11-25T23:59:23.341370+00:00"
+  },
+  {
+    "title": "La Luz como materia - Primera sesión: La poética del objeto",
+    "artists": [
+      "Joey Priego",
+      "Iván Laffontt"
+    ],
+    "artist_handles": {
+      "Iván Laffontt": "ivanlaffontt"
+    },
+    "venue": "MUSA Museo de las Artes",
+    "date": "2026-11-28",
+    "end_date": null,
+    "time": "12:00",
+    "cover": "entrada libre",
+    "type": "workshop",
+    "ticket_url": "https://forms.gle/CcAZe62XCPWhjVn7",
+    "age_restriction": null,
+    "notes": "Producción fotográfica colectiva. Cupo limitado a 20 personas.",
+    "needs_review": false,
+    "account": "joeypriego",
+    "post_url": "https://www.instagram.com/p/DgLpd74Ryah/",
+    "found_at": "2026-11-25T23:59:37.114149+00:00"
+  },
+  {
+    "title": "Bodega '26",
+    "artists": [
+      "aleyve",
+      "alvarocardosodesantana",
+      "elesdanieljauregui",
+      "sinamigues",
+      "dario_sandovall",
+      "davidzafra.g",
+      "felipe.manzano.riv",
+      "fernandaleano",
+      "ferllano.jpeg",
+      "fernandatellez_____________",
+      "gibran___mendoza",
+      "gladysmendezalayola",
+      "hiconstantino",
+      "irvynroho",
+      "elivanestrada",
+      "javier_arj",
+      "joaorodriguez",
+      "jou_morale.s",
+      "kassersanchez",
+      "leonardo_ascncio",
+      "leona__leonardo",
+      "jovenaprendiz",
+      "estevetrull",
+      "monoaural",
+      "ttttachaaa",
+      "assaaaaaaaammm",
+      "prscliano",
+      "laura.ramona.rocha",
+      "tikaluchis",
+      "vicovalle"
+    ],
+    "artist_handles": {
+      "aleyve": "aleyve",
+      "alvarocardosodesantana": "alvarocardosodesantana",
+      "elesdanieljauregui": "elesdanieljauregui",
+      "sinamigues": "sinamigues",
+      "dario_sandovall": "dario_sandovall",
+      "davidzafra.g": "davidzafra.g",
+      "felipe.manzano.riv": "felipe.manzano.riv",
+      "fernandaleano": "fernandaleano",
+      "ferllano.jpeg": "ferllano.jpeg",
+      "fernandatellez_____________": "fernandatellez_____________",
+      "gibran___mendoza": "gibran___mendoza",
+      "gladysmendezalayola": "gladysmendezalayola",
+      "hiconstantino": "hiconstantino",
+      "irvynroho": "irvynroho",
+      "elivanestrada": "elivanestrada",
+      "javier_arj": "javier_arj",
+      "joaorodriguez": "joaorodriguez",
+      "jou_morale.s": "jou_morale.s",
+      "kassersanchez": "kassersanchez",
+      "leonardo_ascncio": "leonardo_ascncio",
+      "leona__leonardo": "leona__leonardo",
+      "jovenaprendiz": "jovenaprendiz",
+      "estevetrull": "estevetrull",
+      "monoaural": "monoaural",
+      "ttttachaaa": "ttttachaaa",
+      "assaaaaaaaammm": "assaaaaaaaammm",
+      "prscliano": "prscliano",
+      "laura.ramona.rocha": "laura.ramona.rocha",
+      "tikaluchis": "tikaluchis",
+      "vicovalle": "vicovalle"
+    },
+    "venue": "Castillo Interior",
+    "date": "2026-11-25",
+    "end_date": "2026-12-31",
+    "time": null,
+    "cover": null,
+    "type": "exhibition",
+    "ticket_url": null,
+    "age_restriction": null,
+    "notes": "30 artistas. Inauguración ya ocurrió. Horario regular nov-dic.",
+    "needs_review": false,
+    "account": "castillointerior_",
+    "post_url": "https://www.instagram.com/p/DgLlwzQiKTq/",
+    "found_at": "2026-11-26T00:00:02.214191+00:00"
+  },
+  {
+    "title": "Décimo aniversario - In the Name of True Death Metal",
+    "artists": [
+      "Morbid Messiah",
+      "Infesterror",
+      "Rustblood",
+      "Hyena Gore",
+      "Goat Majesty"
+    ],
+    "artist_handles": {
+      "Infesterror": "infesterror_deathgrind_",
+      "Rustblood": "rustblood_band",
+      "Hyena Gore": "hyenagore",
+      "Goat Majesty": "goat.majesty"
+    },
+    "venue": "Ritual",
+    "date": "2026-12-05",
+    "end_date": null,
+    "time": "20:45",
+    "cover": "$100mxn",
+    "type": "concert",
+    "ticket_url": null,
+    "age_restriction": null,
+    "notes": "Décimo aniversario. Habrá mercancía de bandas.",
+    "needs_review": false,
+    "account": "witchingmetalgdl",
+    "post_url": "https://www.instagram.com/p/DgGB54DGCHr/",
+    "found_at": "2026-11-26T00:00:06.307042+00:00"
+  },
+  {
+    "title": "Leer, Escribir, Escuchar",
+    "artists": [
+      "Yásnaya Elena Gil"
+    ],
+    "artist_handles": {
+      "Yásnaya Elena Gil": "yasnayae"
+    },
+    "venue": "Impronta Casa Editora",
+    "date": "2026-12-05",
+    "end_date": null,
+    "time": "12:00",
+    "cover": "entrada libre",
+    "type": "opening",
+    "ticket_url": null,
+    "age_restriction": null,
+    "notes": "Presentación + Conversa. Colección Otro Libro es Posible. Último sábado de FIL.",
+    "needs_review": false,
+    "account": "onaediciones",
+    "post_url": "https://www.instagram.com/p/DgLit7jgX64/",
+    "found_at": "2026-11-26T00:00:14.482438+00:00"
+  },
+  {
+    "title": "Kike Jiménez Showcase en Guadalajara",
+    "artists": [
+      "Kike Jiménez",
+      "HMILES"
+    ],
+    "artist_handles": null,
+    "venue": "Centro Cultural Bretón",
+    "date": "2026-12-04",
+    "end_date": null,
+    "time": "20:00",
+    "cover": null,
+    "type": "concert",
+    "ticket_url": "https://www.passline.com",
+    "age_restriction": "+18",
+    "notes": "Invitado HMILES. Boletos en passline.com",
+    "needs_review": false,
+    "account": "ccbreton",
+    "post_url": "https://www.instagram.com/p/DgLnFwSBs2r/",
+    "found_at": "2026-11-26T00:00:21.227052+00:00"
+  },
+  {
+    "title": "Una cosa salvaje que conoce la muerte",
+    "artists": [
+      "Lina María Parra Ochoa"
+    ],
+    "artist_handles": {
+      "Lina María Parra Ochoa": "malasposturas",
+      "Bernardo Esquinca": "bernardo.esquinca",
+      "Melissa Ordóñez": "melissa.ordh"
+    },
+    "venue": "Impronta Casa Editora",
+    "date": "2026-12-01",
+    "end_date": null,
+    "time": "17:00",
+    "cover": null,
+    "type": "opening",
+    "ticket_url": null,
+    "age_restriction": null,
+    "notes": "Primera presentación en México. Conversatorio con Bernardo Esquinca & Melissa Ordóñez.",
+    "needs_review": false,
+    "account": "polillalibreria",
+    "post_url": "https://www.instagram.com/p/DgJDkjHDcl8/",
+    "found_at": "2026-11-26T00:00:24.463753+00:00"
+  },
+  {
+    "title": "COEXISTENCIAS",
+    "artists": [
+      "Ernesto Flores"
+    ],
+    "artist_handles": null,
+    "venue": "Galería Sepia",
+    "date": "2026-11-25",
+    "end_date": "2026-12-03",
+    "time": null,
+    "cover": null,
+    "type": "exhibition",
+    "ticket_url": null,
+    "age_restriction": null,
+    "notes": "Exposición de Ernesto Flores. Parte 3 de 3.",
+    "needs_review": false,
+    "account": "galeriasepiagdl",
+    "post_url": "https://www.instagram.com/p/DgJp0MABVqm/",
+    "found_at": "2026-11-26T00:00:40.675584+00:00"
+  },
+  {
+    "title": "Simposio Navideño",
+    "artists": [],
+    "artist_handles": null,
+    "venue": "Tantuyo",
+    "date": "2026-12-05",
+    "end_date": null,
+    "time": "18:00",
+    "cover": "$300mxn",
+    "type": "other",
+    "ticket_url": "https://forms.gle/eyFidiRxZz2tMzor5",
+    "age_restriction": null,
+    "notes": "Karaoke, pastorela, premios. Incluye entrada, comida y bebida.",
+    "needs_review": false,
+    "account": "warriorsofthemind.jalisco",
+    "post_url": "https://www.instagram.com/p/DgJWOrbuP90/",
+    "found_at": "2026-11-26T00:00:47.026492+00:00"
+  },
+  {
+    "title": "Huella histórica de las imprentas, librerías y bibliotecas en Guadalajara",
+    "artists": [
+      "Juan Nepote",
+      "Carlos Armenta"
+    ],
+    "artist_handles": null,
+    "venue": "FIL Guadalajara",
+    "date": "2026-11-29",
+    "end_date": null,
+    "time": "16:00",
+    "cover": "entrada libre",
+    "type": "workshop",
+    "ticket_url": null,
+    "age_restriction": null,
+    "notes": "Charla en Stand GDL, Vestíbulo principal 6",
+    "needs_review": false,
+    "account": "improntacasaeditora",
+    "post_url": "https://www.instagram.com/p/DgKw6vRRwYu/",
+    "found_at": "2026-11-26T00:00:53.076851+00:00"
   }
 ]
