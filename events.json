@@ -3091,28 +3091,6 @@
     "found_at": "2026-08-07T16:50:30.540579+00:00"
   },
   {
-    "title": "Solitario Mondragón",
-    "artists": [
-      "Solitario Mondragón"
-    ],
-    "artist_handles": {
-      "Solitario Mondragón": "solitario_mondragon"
-    },
-    "venue": "C3 Rooftop",
-    "date": "2026-11-29",
-    "end_date": null,
-    "time": "20:00",
-    "cover": "$300mxn general, $600mxn meet & greet",
-    "type": "concert",
-    "ticket_url": "www.ticketnowmexico.com",
-    "age_restriction": null,
-    "notes": "Sesión de rap con jazz y bajos. Santa Suerte presenta.",
-    "needs_review": false,
-    "account": "c3stage",
-    "post_url": "https://www.instagram.com/p/DbwoyFkgQtk/",
-    "found_at": "2026-08-09T16:29:52.408521+00:00"
-  },
-  {
     "title": "Segunda exposición individual - Julieta Beltrán Lazo",
     "artists": [
       "Julieta Beltrán Lazo"
@@ -3295,29 +3273,6 @@
     "found_at": "2026-09-09T19:01:33.814690+00:00"
   },
   {
-    "title": "Extinción solar",
-    "artists": [
-      "Tikal Smildiger",
-      "Ariana Díaz"
-    ],
-    "artist_handles": {
-      "Tikal Smildiger": "tikaluchis"
-    },
-    "venue": "Castillo Interior",
-    "date": "2026-09-01",
-    "end_date": "2026-11-30",
-    "time": null,
-    "cover": null,
-    "type": "exhibition",
-    "ticket_url": null,
-    "age_restriction": null,
-    "notes": "Exhibición de pintura y escultura sobre luz y paisaje.",
-    "needs_review": false,
-    "account": "castillointerior_",
-    "post_url": "https://www.instagram.com/p/DdChJUXPajH/",
-    "found_at": "2026-09-09T19:02:22.803979+00:00"
-  },
-  {
     "title": "romaric",
     "artists": [
       "romaric"
@@ -3340,29 +3295,6 @@
     "found_at": "2026-09-09T19:03:03.472783+00:00"
   },
   {
-    "title": "Todo o Nada Tour - Guadalajara",
-    "artists": [
-      "Navit"
-    ],
-    "artist_handles": {
-      "Margarito y sus Gardenias": "margaritoysusgardenias",
-      "Zadky": "zadkytheband"
-    },
-    "venue": "Hake Al Rey",
-    "date": "2026-11-29",
-    "end_date": null,
-    "time": null,
-    "cover": null,
-    "type": "concert",
-    "ticket_url": "navitband.com",
-    "age_restriction": null,
-    "notes": "Tour de cierre de año. Boletos disponibles en navitband.com",
-    "needs_review": false,
-    "account": "navit.band",
-    "post_url": "https://www.instagram.com/p/DdDBy6DJg2s/",
-    "found_at": "2026-09-09T19:03:27.069501+00:00"
-  },
-  {
     "title": "LIT en Guadalajara",
     "artists": [
       "LIT"
@@ -3383,29 +3315,6 @@
     "found_at": "2026-09-13T18:29:55.863001+00:00"
   },
   {
-    "title": "Extinción solar",
-    "artists": [
-      "Ariana Díaz",
-      "Tikal Smildiger"
-    ],
-    "artist_handles": {
-      "Ariana Díaz": "ariaridiaz_"
-    },
-    "venue": "Castillo Interior",
-    "date": "2026-09-15",
-    "end_date": "2026-11-30",
-    "time": null,
-    "cover": null,
-    "type": "exhibition",
-    "ticket_url": null,
-    "age_restriction": null,
-    "notes": "Exposición de escultura; materia como registro de transformación.",
-    "needs_review": false,
-    "account": "castillointerior_",
-    "post_url": "https://www.instagram.com/p/DdUfH3iDzlY/",
-    "found_at": "2026-09-17T19:30:19.541476+00:00"
-  },
-  {
     "title": "Natural una última vez Tour - CDMX",
     "artists": [
       "Paulina Goto"
@@ -3424,50 +3333,6 @@
     "account": "paugoto.mx",
     "post_url": "https://www.instagram.com/p/DdhfYWvtFOj/",
     "found_at": "2026-09-21T20:14:59.309947+00:00"
-  },
-  {
-    "title": "Extinción solar",
-    "artists": [
-      "Ariana Díaz",
-      "Tikal Smildiger"
-    ],
-    "artist_handles": {
-      "Ariana Díaz": "ariaridiaz_",
-      "Tikal Smildiger": "tikaluchis"
-    },
-    "venue": "Castillo Interior",
-    "date": "2026-09-20",
-    "end_date": "2026-11-30",
-    "time": null,
-    "cover": null,
-    "type": "exhibition",
-    "ticket_url": null,
-    "age_restriction": null,
-    "notes": "Obra site-specific que ocupa muro y se extiende hacia afuera.",
-    "needs_review": false,
-    "account": "castillointerior_",
-    "post_url": "https://www.instagram.com/p/DdhS470kWy-/",
-    "found_at": "2026-09-21T20:16:07.083243+00:00"
-  },
-  {
-    "title": "Poder Decir - Laboratorio",
-    "artists": [
-      "Enrique Guízar"
-    ],
-    "artist_handles": null,
-    "venue": "Tantuyo Centro Cultural",
-    "date": "2026-12-01",
-    "end_date": null,
-    "time": "17:30",
-    "cover": "$200mxn",
-    "type": "workshop",
-    "ticket_url": null,
-    "age_restriction": null,
-    "notes": "Laboratorio de expresión oral, escrita e improvisación escénica. Recurrente todos los martes.",
-    "needs_review": false,
-    "account": "don.nadie.poesia",
-    "post_url": "https://www.instagram.com/p/Ddmb2CpR_50/",
-    "found_at": "2026-09-23T19:26:54.941894+00:00"
   },
   {
     "title": "Flora y fauna, colección otoño-invierno 2026",
@@ -3800,28 +3665,6 @@
     "found_at": "2026-10-13T20:57:53.768655+00:00"
   },
   {
-    "title": "Gloorhole",
-    "artists": [
-      "Gloorhole"
-    ],
-    "artist_handles": {
-      "Gloorhole": "gloory.hole"
-    },
-    "venue": "C3 Stage",
-    "date": "2026-11-29",
-    "end_date": null,
-    "time": null,
-    "cover": null,
-    "type": "concert",
-    "ticket_url": "https://www.ticketnowmexico.com",
-    "age_restriction": null,
-    "notes": "Regreso en full band, misa dominical de diciembre.",
-    "needs_review": false,
-    "account": "c3stage",
-    "post_url": "https://www.instagram.com/p/DeaeIRXgdCr/",
-    "found_at": "2026-10-13T20:58:17.664912+00:00"
-  },
-  {
     "title": "Revenge Metallica",
     "artists": [
       "Revenge Metallica"
@@ -4060,24 +3903,6 @@
     "account": "palmagaleria",
     "post_url": "https://www.instagram.com/p/De2vcaAltfl/",
     "found_at": "2026-10-25T18:41:26.418421+00:00"
-  },
-  {
-    "title": "Concierto de cierre de tour",
-    "artists": [],
-    "artist_handles": null,
-    "venue": "Hake Al Rey",
-    "date": "2026-11-29",
-    "end_date": null,
-    "time": null,
-    "cover": null,
-    "type": "concert",
-    "ticket_url": "https://www.instagram.com/hakealrey",
-    "age_restriction": null,
-    "notes": "Último show del tour en Guadalajara",
-    "needs_review": false,
-    "account": "navit.band",
-    "post_url": "https://www.instagram.com/p/De25xvas_Sd/",
-    "found_at": "2026-10-25T18:42:21.447023+00:00"
   },
   {
     "title": "Plata, luna llena y maldiciones",
@@ -4455,70 +4280,6 @@
     "found_at": "2026-11-05T21:47:12.855350+00:00"
   },
   {
-    "title": "Sin Candados III Encuentro por el libre acceso a la cultura y el conocimiento",
-    "artists": [
-      "Ivonne Lujano Vilchis",
-      "Maria Gabriela Arévalo Guízar",
-      "Rosario Rogel Salazar",
-      "Martin Adalberto Tena Espinoza de los Monteros",
-      "Francesca Saint Pierre",
-      "Xitlalitl Rodríguez Mendoza",
-      "Yasnaya Elena Aguilar",
-      "Carlos Armenta",
-      "Sol.ilustra",
-      "Luis Álvarez Azcárraga",
-      "Gustavo Adolfo Acosta Montiel",
-      "Alejandra Quiroz Hernández",
-      "Salvador Alcántar"
-    ],
-    "artist_handles": {
-      "Ivonne Lujano Vilchis": "ivonne_lujano",
-      "Martin Adalberto Tena Espinoza de los Monteros": "mtenaespinoza",
-      "Francesca Saint Pierre": "francez.ca",
-      "Xitlalitl Rodríguez Mendoza": "pollitaconpapos",
-      "Yasnaya Elena Aguilar": "yasnayae",
-      "Carlos Armenta": "_a.rmenta_",
-      "Luis Álvarez Azcárraga": "luisalvaz",
-      "Alejandra Quiroz Hernández": "biblioparadiso",
-      "Salvador Alcántar": "salvador.alc"
-    },
-    "venue": "Feria Internacional del Libro de Guadalajara, Salón B, Área Internacional, FIL Guadalajara",
-    "date": "2026-11-30",
-    "end_date": null,
-    "time": "09:00",
-    "cover": "entrada libre",
-    "type": "workshop",
-    "ticket_url": null,
-    "age_restriction": null,
-    "notes": "Mesas de diálogo sobre tecnofeudalismos y extractivismos culturales.",
-    "needs_review": false,
-    "account": "improntacasaeditora",
-    "post_url": "https://www.instagram.com/p/DfPorzboCY9/",
-    "found_at": "2026-11-05T21:48:16.668177+00:00"
-  },
-  {
-    "title": "Sin Candados: III Encuentro por el Libre Acceso a la Cultura y el Conocimiento",
-    "artists": [
-      "Dra. Ivonne Lujano Vilchis",
-      "Mtra. Maria Gabriela Arévalo Guízar",
-      "Dra. Rosario Rogel Salazar"
-    ],
-    "artist_handles": null,
-    "venue": "Salón B, Área Internacional, FIL Guadalajara",
-    "date": "2026-11-30",
-    "end_date": null,
-    "time": "09:00",
-    "cover": "entrada libre",
-    "type": "workshop",
-    "ticket_url": "https://www.fil.com.mx/prog/resultados.asp?r=0&idsr=0&f=0&n=&a=&c=candados&ids=0&tipo=&b=1&e=2026",
-    "age_restriction": null,
-    "notes": "Reflexión sobre cultura libre y extractivismos culturales",
-    "needs_review": false,
-    "account": "wikimedia_mx",
-    "post_url": "https://www.instagram.com/p/DfTH25Glv09/",
-    "found_at": "2026-11-05T21:48:58.565556+00:00"
-  },
-  {
     "title": "Exposiciones actuales",
     "artists": null,
     "artist_handles": null,
@@ -4858,38 +4619,6 @@
     "account": "comisaurio",
     "post_url": "https://www.instagram.com/p/DflL0ctByjG/",
     "found_at": "2026-11-11T22:27:55.660021+00:00"
-  },
-  {
-    "title": "Chilakil Sessions (4ª edición)",
-    "artists": [
-      "Emulattor",
-      "MOV",
-      "Jimmy Kross",
-      "Aryon",
-      "Reborn From The Death",
-      "Stellar Seed"
-    ],
-    "artist_handles": {
-      "Emulattor": "emulattor",
-      "MOV": "mov.official.mx",
-      "Jimmy Kross": "jimmy_kross.band",
-      "Aryon": "aryon.band_",
-      "Reborn From The Death": "reborn_from_the_death",
-      "Stellar Seed": "stellar.seed"
-    },
-    "venue": "Novecientosiete Centro Cultural",
-    "date": "2026-11-29",
-    "end_date": null,
-    "time": "18:00",
-    "cover": "$100mxn",
-    "type": "concert",
-    "ticket_url": null,
-    "age_restriction": null,
-    "notes": "Cuarta edición Chilakil Sessions. Talento independiente, apertura puertas 6 PM.",
-    "needs_review": false,
-    "account": "chilakil_fest_oficial",
-    "post_url": "https://www.instagram.com/p/Dfk64QxyC3R/",
-    "found_at": "2026-11-11T22:28:13.419843+00:00"
   },
   {
     "title": "Herbario del reino artificial",
@@ -5621,44 +5350,6 @@
     "found_at": "2026-11-19T22:53:21.445383+00:00"
   },
   {
-    "title": "Pool Sessions #9 - Maria Centeno",
-    "artists": [
-      "Maria Centeno"
-    ],
-    "artist_handles": null,
-    "venue": "Staditche",
-    "date": "2026-11-29",
-    "end_date": null,
-    "time": "15:00",
-    "cover": null,
-    "type": "dj",
-    "ticket_url": null,
-    "age_restriction": null,
-    "notes": "Celebración 1 año, presentado por Cerveza Fortuna",
-    "needs_review": false,
-    "account": "poolsessions_",
-    "post_url": "https://www.instagram.com/p/Df5iC8ysvoT/",
-    "found_at": "2026-11-19T22:53:36.409046+00:00"
-  },
-  {
-    "title": null,
-    "artists": null,
-    "artist_handles": null,
-    "venue": null,
-    "date": "2026-11-29",
-    "end_date": null,
-    "time": null,
-    "cover": null,
-    "type": "other",
-    "ticket_url": null,
-    "age_restriction": null,
-    "notes": "Publicación sin detalles claros del evento. Solo fecha y ubicación.",
-    "needs_review": true,
-    "account": "solitario_mondragon",
-    "post_url": "https://www.instagram.com/p/Df5FlVLTPi5/",
-    "found_at": "2026-11-19T22:53:55.524280+00:00"
-  },
-  {
     "title": "Génesis Tributo a Ghost - 2 Big 2 Road Tour 2026",
     "artists": [
       "Génesis Tributo a Ghost"
@@ -5971,54 +5662,6 @@
     "found_at": "2026-11-21T21:27:53.201143+00:00"
   },
   {
-    "title": "Serbia Pop Up Store – Class Fusion",
-    "artists": [],
-    "artist_handles": null,
-    "venue": null,
-    "date": "2026-11-29",
-    "end_date": null,
-    "time": null,
-    "cover": "entrada libre",
-    "type": "other",
-    "ticket_url": null,
-    "age_restriction": null,
-    "notes": "Pop up store presenta Class Fusion.",
-    "needs_review": false,
-    "account": "cuerdacmedios",
-    "post_url": "https://www.instagram.com/p/DgGNChsGHO-/",
-    "found_at": "2026-11-24T02:44:29.587823+00:00"
-  },
-  {
-    "title": "DAN MALO",
-    "artists": [
-      "DAN MALO",
-      "JACKNATAZ",
-      "Ilusoria",
-      "SPLAT",
-      "OPUS47"
-    ],
-    "artist_handles": {
-      "DAN MALO": "danmalomx",
-      "JACKNATAZ": "jacknataz",
-      "Ilusoria": "ilusoria_mx",
-      "SPLAT": "splat____",
-      "OPUS47": "opus47"
-    },
-    "venue": "Versso",
-    "date": "2026-11-29",
-    "end_date": null,
-    "time": null,
-    "cover": null,
-    "type": "concert",
-    "ticket_url": "https://www.ticketnowmexico.com",
-    "age_restriction": null,
-    "notes": "Con invitados especiales.",
-    "needs_review": false,
-    "account": "cuerdacmedios",
-    "post_url": "https://www.instagram.com/p/DgGNChsGHO-/",
-    "found_at": "2026-11-24T02:44:29.587826+00:00"
-  },
-  {
     "title": "Mariposa de Barrio – Jenni Rivera Listening Party",
     "artists": [
       "Jenni Rivera"
@@ -6175,24 +5818,6 @@
     "found_at": "2026-11-24T02:46:16.106302+00:00"
   },
   {
-    "title": "Sobre las interpretaciones de Anguiano",
-    "artists": [],
-    "artist_handles": null,
-    "venue": "Museo MURA",
-    "date": "2026-11-29",
-    "end_date": null,
-    "time": "11:00",
-    "cover": "entrada libre",
-    "type": "opening",
-    "ticket_url": null,
-    "age_restriction": null,
-    "notes": "Instalación colectiva e inclusiva con reinterpretaciones de La mano de Cristo",
-    "needs_review": false,
-    "account": "muragdl",
-    "post_url": "https://www.instagram.com/p/DgIa0z6xqx2/",
-    "found_at": "2026-11-25T23:58:16.364031+00:00"
-  },
-  {
     "title": "Caravaggio y su tiempo. Entre naturalismo y clasicismo",
     "artists": [],
     "artist_handles": null,
@@ -6307,67 +5932,6 @@
     "account": "ackpromoteofficial",
     "post_url": "https://www.instagram.com/p/DgIfQ5uJX34/",
     "found_at": "2026-11-25T23:58:34.865155+00:00"
-  },
-  {
-    "title": "Álvaro Valenzuela",
-    "artists": [
-      "Álvaro Valenzuela"
-    ],
-    "artist_handles": null,
-    "venue": "Anexo Independencia",
-    "date": "2026-11-29",
-    "end_date": null,
-    "time": "16:00",
-    "cover": null,
-    "type": "concert",
-    "ticket_url": null,
-    "age_restriction": null,
-    "notes": null,
-    "needs_review": false,
-    "account": "foroindependencia",
-    "post_url": "https://www.instagram.com/p/DgG-EyRuWXz/",
-    "found_at": "2026-11-25T23:58:42.425884+00:00"
-  },
-  {
-    "title": "Chilakil Fest Oficial",
-    "artists": [
-      "Stellar Seed"
-    ],
-    "artist_handles": null,
-    "venue": "907 Novecientos Siete",
-    "date": "2026-11-29",
-    "end_date": null,
-    "time": null,
-    "cover": null,
-    "type": "concert",
-    "ticket_url": null,
-    "age_restriction": null,
-    "notes": "Stellar Seed participa en festival con más bandas invitadas.",
-    "needs_review": false,
-    "account": "stellar.seed",
-    "post_url": "https://www.instagram.com/p/DgIjgGaR7mH/",
-    "found_at": "2026-11-25T23:58:57.351084+00:00"
-  },
-  {
-    "title": "Entre las Capas",
-    "artists": [
-      "Jessica Côté",
-      "Françoise Roy"
-    ],
-    "artist_handles": null,
-    "venue": "Galería Sepia",
-    "date": "2026-12-01",
-    "end_date": null,
-    "time": "19:00",
-    "cover": null,
-    "type": "opening",
-    "ticket_url": null,
-    "age_restriction": null,
-    "notes": "Presentación de obras en marco de FIL 2026. Ramos Millán #81.",
-    "needs_review": false,
-    "account": "galeriasepiagdl",
-    "post_url": "https://www.instagram.com/p/DgLN5geFWjl/",
-    "found_at": "2026-11-25T23:59:07.812228+00:00"
   },
   {
     "title": "Nonpalídece - 30 años de reggae",
@@ -6564,30 +6128,6 @@
     "found_at": "2026-11-26T00:00:21.227052+00:00"
   },
   {
-    "title": "Una cosa salvaje que conoce la muerte",
-    "artists": [
-      "Lina María Parra Ochoa"
-    ],
-    "artist_handles": {
-      "Lina María Parra Ochoa": "malasposturas",
-      "Bernardo Esquinca": "bernardo.esquinca",
-      "Melissa Ordóñez": "melissa.ordh"
-    },
-    "venue": "Impronta Casa Editora",
-    "date": "2026-12-01",
-    "end_date": null,
-    "time": "17:00",
-    "cover": null,
-    "type": "opening",
-    "ticket_url": null,
-    "age_restriction": null,
-    "notes": "Primera presentación en México. Conversatorio con Bernardo Esquinca & Melissa Ordóñez.",
-    "needs_review": false,
-    "account": "polillalibreria",
-    "post_url": "https://www.instagram.com/p/DgJDkjHDcl8/",
-    "found_at": "2026-11-26T00:00:24.463753+00:00"
-  },
-  {
     "title": "COEXISTENCIAS",
     "artists": [
       "Ernesto Flores"
@@ -6624,27 +6164,6 @@
     "account": "warriorsofthemind.jalisco",
     "post_url": "https://www.instagram.com/p/DgJWOrbuP90/",
     "found_at": "2026-11-26T00:00:47.026492+00:00"
-  },
-  {
-    "title": "Huella histórica de las imprentas, librerías y bibliotecas en Guadalajara",
-    "artists": [
-      "Juan Nepote",
-      "Carlos Armenta"
-    ],
-    "artist_handles": null,
-    "venue": "FIL Guadalajara",
-    "date": "2026-11-29",
-    "end_date": null,
-    "time": "16:00",
-    "cover": "entrada libre",
-    "type": "workshop",
-    "ticket_url": null,
-    "age_restriction": null,
-    "notes": "Charla en Stand GDL, Vestíbulo principal 6",
-    "needs_review": false,
-    "account": "improntacasaeditora",
-    "post_url": "https://www.instagram.com/p/DgKw6vRRwYu/",
-    "found_at": "2026-11-26T00:00:53.076851+00:00"
   },
   {
     "title": "CUCA - Tour La Invasión de los Blatidos",
