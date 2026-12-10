@@ -2240,14 +2240,16 @@
     "artists": [
       "Paloma Morphy"
     ],
-    "artist_handles": null,
+    "artist_handles": {
+      "Paloma Morphyy": "palomamorphy"
+    },
     "venue": null,
     "date": null,
     "end_date": null,
     "time": null,
     "cover": "taquilla",
     "type": "concert",
-    "ticket_url": null,
+    "ticket_url": "https://passline.mx",
     "age_restriction": null,
     "notes": "Flier muestra 08 y 09 NOV, año y hora inciertos.",
     "needs_review": true,
@@ -3210,6 +3212,70 @@
     "found_at": "2026-12-08T04:47:07.361891+00:00"
   },
   {
+    "title": "Taller abierto de Karla Aguayo",
+    "artists": [
+      "Karla Aguayo"
+    ],
+    "artist_handles": null,
+    "venue": "Galería Sepia",
+    "date": null,
+    "end_date": null,
+    "time": null,
+    "cover": null,
+    "type": "workshop",
+    "ticket_url": null,
+    "age_restriction": null,
+    "notes": "Escultora abre taller en Guadalajara. Fecha específica no indicada.",
+    "needs_review": true,
+    "account": "galeriasepiagdl",
+    "post_url": "https://www.instagram.com/p/DgvF-igBkIR/",
+    "found_at": "2026-12-10T06:03:37.331860+00:00"
+  },
+  {
+    "title": "KVRUALI en Tantuyo",
+    "artists": [
+      "KVRUALI"
+    ],
+    "artist_handles": {
+      "KVRUALI": "kvruali"
+    },
+    "venue": "Tantuyo",
+    "date": null,
+    "end_date": null,
+    "time": null,
+    "cover": null,
+    "type": "concert",
+    "ticket_url": null,
+    "age_restriction": null,
+    "notes": "Sin fecha visible en la imagen. Solo menciona @kvruali en @tantuyo.cc",
+    "needs_review": true,
+    "account": "redfreakinberry",
+    "post_url": "https://www.instagram.com/p/DgvxbMHD9XO/",
+    "found_at": "2026-12-10T06:04:35.162438+00:00"
+  },
+  {
+    "title": "Rock de Peluche",
+    "artists": [
+      "Pepe Chuy"
+    ],
+    "artist_handles": {
+      "Pepe Chuy": "pepechuy_standup"
+    },
+    "venue": "907 Novecientos Siete",
+    "date": null,
+    "end_date": null,
+    "time": null,
+    "cover": null,
+    "type": "other",
+    "ticket_url": null,
+    "age_restriction": null,
+    "notes": "Post es recap de evento pasado, sin fecha clara en imagen.",
+    "needs_review": true,
+    "account": "lgzcphotos",
+    "post_url": "https://www.instagram.com/p/DgscCfGEVC4/",
+    "found_at": "2026-12-10T06:04:56.845334+00:00"
+  },
+  {
     "title": "Segunda exposición individual - Julieta Beltrán Lazo",
     "artists": [
       "Julieta Beltrán Lazo"
@@ -4119,7 +4185,9 @@
     "artists": [
       "Noé Suro"
     ],
-    "artist_handles": null,
+    "artist_handles": {
+      "Noé Suro": "noe.suro"
+    },
     "venue": "Plataforma",
     "date": "2026-12-13",
     "end_date": null,
@@ -4992,26 +5060,6 @@
     "account": "c3stage",
     "post_url": "https://www.instagram.com/p/Df-8PQtDHf9/",
     "found_at": "2026-11-21T21:27:53.201143+00:00"
-  },
-  {
-    "title": "Mariposa de Barrio – Jenni Rivera Listening Party",
-    "artists": [
-      "Jenni Rivera"
-    ],
-    "artist_handles": null,
-    "venue": "C3 Rooftop",
-    "date": "2026-12-09",
-    "end_date": null,
-    "time": "20:00",
-    "cover": "entrada libre",
-    "type": "concert",
-    "ticket_url": null,
-    "age_restriction": null,
-    "notes": "Tributo a Jenni Rivera, entrada libre, en rooftop.",
-    "needs_review": false,
-    "account": "c3stage",
-    "post_url": "https://www.instagram.com/p/DgEAOOXo02E/",
-    "found_at": "2026-11-24T02:45:30.090269+00:00"
   },
   {
     "title": "La Dosis",
@@ -6087,24 +6135,6 @@
     "found_at": "2026-12-08T04:47:03.123634+00:00"
   },
   {
-    "title": "Exposiciones de Italia en MUSA",
-    "artists": [],
-    "artist_handles": null,
-    "venue": "MUSA Museo de las Artes",
-    "date": "2026-12-07",
-    "end_date": null,
-    "time": null,
-    "cover": "entrada libre",
-    "type": "exhibition",
-    "ticket_url": null,
-    "age_restriction": null,
-    "notes": "Cuatro muestras de cultura italiana, arte barroco a contemporáneo.",
-    "needs_review": true,
-    "account": "musa.museodelasartes",
-    "post_url": "https://www.instagram.com/p/DgqT-K0Goqs/",
-    "found_at": "2026-12-08T04:47:26.439875+00:00"
-  },
-  {
     "title": "Inauguración tienda (376)",
     "artists": [],
     "artist_handles": null,
@@ -6141,5 +6171,592 @@
     "account": "3m_master_manuel",
     "post_url": "https://www.instagram.com/p/DgmFQJOoE_o/",
     "found_at": "2026-12-08T04:47:44.039715+00:00"
+  },
+  {
+    "title": "Mexico City Dolls",
+    "artists": [
+      "Andrea Henning"
+    ],
+    "artist_handles": {
+      "Andrea Henning": "andreahenning"
+    },
+    "venue": "Castillo Interior",
+    "date": "2026-12-10",
+    "end_date": null,
+    "time": "18:00",
+    "cover": null,
+    "type": "exhibition",
+    "ticket_url": null,
+    "age_restriction": null,
+    "notes": "Presentación de libro risografiado sobre muñecas de CDMX",
+    "needs_review": false,
+    "account": "castillointerior_",
+    "post_url": "https://www.instagram.com/p/Dgsw2ZlBv4G/",
+    "found_at": "2026-12-10T06:03:16.441850+00:00"
+  },
+  {
+    "title": "Monocosmo & Friends",
+    "artists": [
+      "Monocosmo"
+    ],
+    "artist_handles": {
+      "Monocosmo": "monocosmo.music"
+    },
+    "venue": "Versso",
+    "date": "2026-12-10",
+    "end_date": null,
+    "time": null,
+    "cover": "entrada libre",
+    "type": "dj",
+    "ticket_url": null,
+    "age_restriction": null,
+    "notes": "Registro gratuito. Invitados especiales.",
+    "needs_review": false,
+    "account": "cuerdacmedios",
+    "post_url": "https://www.instagram.com/p/Dgtz6DyEekr/",
+    "found_at": "2026-12-10T06:03:27.593781+00:00"
+  },
+  {
+    "title": "Abrazo Zapatista",
+    "artists": [
+      "Rifa y Subasta con Causa"
+    ],
+    "artist_handles": null,
+    "venue": "Cuerda",
+    "date": "2026-12-10",
+    "end_date": null,
+    "time": null,
+    "cover": null,
+    "type": "other",
+    "ticket_url": null,
+    "age_restriction": null,
+    "notes": "Rifa y subasta con causa. Convocatoria cerrada 09-dic.",
+    "needs_review": false,
+    "account": "cuerdacmedios",
+    "post_url": "https://www.instagram.com/p/Dgtz6DyEekr/",
+    "found_at": "2026-12-10T06:03:27.593803+00:00"
+  },
+  {
+    "title": "Noche Cósmica Mutante",
+    "artists": [
+      "Dr. Melquiadez",
+      "Los Dioses Musik",
+      "Las Brujas Vuelan"
+    ],
+    "artist_handles": {
+      "Dr. Melquiadez": "dr_melquiadez",
+      "Los Dioses Musik": "losdiosesmusik"
+    },
+    "venue": "Versso",
+    "date": "2026-12-11",
+    "end_date": null,
+    "time": null,
+    "cover": null,
+    "type": "concert",
+    "ticket_url": "drmelquiadez.com",
+    "age_restriction": null,
+    "notes": "Presenta Dr. Melquiadez. Venta en drmelquiadez.com",
+    "needs_review": false,
+    "account": "cuerdacmedios",
+    "post_url": "https://www.instagram.com/p/Dgtz6DyEekr/",
+    "found_at": "2026-12-10T06:03:27.593807+00:00"
+  },
+  {
+    "title": "Los Niños Rotos",
+    "artists": [
+      "Los Niños Rotos"
+    ],
+    "artist_handles": {
+      "Los Niños Rotos": "lnrotos"
+    },
+    "venue": "Versso",
+    "date": "2026-12-12",
+    "end_date": null,
+    "time": null,
+    "cover": "entrada con juguete nuevo o en buen estado",
+    "type": "concert",
+    "ticket_url": null,
+    "age_restriction": null,
+    "notes": "Entrada con juguete nuevo o en buen estado. Invitados especiales.",
+    "needs_review": false,
+    "account": "cuerdacmedios",
+    "post_url": "https://www.instagram.com/p/Dgtz6DyEekr/",
+    "found_at": "2026-12-10T06:03:27.593809+00:00"
+  },
+  {
+    "title": "Merry Pinkat!",
+    "artists": [
+      "Pinkat",
+      "Hercha",
+      "Ya Me Quiero Retirar"
+    ],
+    "artist_handles": {
+      "Pinkat": "pinkatmx",
+      "Ya Me Quiero Retirar": "ya_me_quiero_retirar"
+    },
+    "venue": "Versso",
+    "date": "2026-12-13",
+    "end_date": null,
+    "time": null,
+    "cover": null,
+    "type": "concert",
+    "ticket_url": null,
+    "age_restriction": null,
+    "notes": "Primer aniversario Pinkat. Boletería vía DM con @pinkatmx",
+    "needs_review": false,
+    "account": "cuerdacmedios",
+    "post_url": "https://www.instagram.com/p/Dgtz6DyEekr/",
+    "found_at": "2026-12-10T06:03:27.593813+00:00"
+  },
+  {
+    "title": "Visita guiada: Piel de la Urbe. Binomio México Colombia",
+    "artists": [
+      "Laura Vizcarra Hernández"
+    ],
+    "artist_handles": {
+      "Laura Vizcarra Hernández": "laura_vizcarra_hernandez"
+    },
+    "venue": "Galería Sepia",
+    "date": "2026-12-12",
+    "end_date": null,
+    "time": "14:00",
+    "cover": null,
+    "type": "exhibition",
+    "ticket_url": null,
+    "age_restriction": null,
+    "notes": "Visita guiada por exposición. Ubicación: Ramos Millán 81, Col. Americana.",
+    "needs_review": false,
+    "account": "estudio_tecnico_creativo",
+    "post_url": "https://www.instagram.com/p/DgvY5MhyAjD/",
+    "found_at": "2026-12-10T06:03:31.029800+00:00"
+  },
+  {
+    "title": "Ben Gala en Guadalajara",
+    "artists": [
+      "Ben Gala"
+    ],
+    "artist_handles": {
+      "Ben Gala": "bengalabengala"
+    },
+    "venue": "C3Stage Rooftop",
+    "date": "2027-12-18",
+    "end_date": null,
+    "time": "21:00",
+    "cover": null,
+    "type": "concert",
+    "ticket_url": "passline.mx, ticketnowmexico",
+    "age_restriction": null,
+    "notes": "Venta de boletos en Passline y TicketNow México",
+    "needs_review": false,
+    "account": "hercasmusic",
+    "post_url": "https://www.instagram.com/p/Dgu59TaILfG/",
+    "found_at": "2026-12-10T06:03:34.080989+00:00"
+  },
+  {
+    "title": "El arte de la contemplación — Taller de escritura creativa",
+    "artists": [
+      "Alejandro Jiménez"
+    ],
+    "artist_handles": {
+      "Alejandro Jiménez": "ajimenezper"
+    },
+    "venue": "Plataforma",
+    "date": "2026-12-19",
+    "end_date": null,
+    "time": "11:00",
+    "cover": "entrada libre",
+    "type": "workshop",
+    "ticket_url": null,
+    "age_restriction": null,
+    "notes": "Recorrido por exposiciones, ejercicios de contemplación y escritura creativa.",
+    "needs_review": false,
+    "account": "plataformagdl",
+    "post_url": "https://www.instagram.com/p/DgtQO_Tql__/",
+    "found_at": "2026-12-10T06:03:44.707183+00:00"
+  },
+  {
+    "title": "F13sta Rojiblanca",
+    "artists": [
+      "Los Rabiosos del Norte"
+    ],
+    "artist_handles": {
+      "Los Rabiosos del Norte": "rabiososdelnorte"
+    },
+    "venue": "Stage 03",
+    "date": "2026-12-13",
+    "end_date": null,
+    "time": "20:07",
+    "cover": "entrada libre",
+    "type": "concert",
+    "ticket_url": null,
+    "age_restriction": null,
+    "notes": "Transmisión de partido + show de medio tiempo. Reserva en bio.",
+    "needs_review": false,
+    "account": "c3stage",
+    "post_url": "https://www.instagram.com/p/Dgv7KgTiMCL/",
+    "found_at": "2026-12-10T06:03:50.659993+00:00"
+  },
+  {
+    "title": "La luz como materia - Segunda sesión",
+    "artists": [
+      "Joey Priego",
+      "Iván Laffont"
+    ],
+    "artist_handles": {
+      "Joey Priego": "joeypriego",
+      "Iván Laffont": "ivanlaffontt"
+    },
+    "venue": null,
+    "date": "2026-12-11",
+    "end_date": null,
+    "time": "12:00",
+    "cover": null,
+    "type": "workshop",
+    "ticket_url": null,
+    "age_restriction": null,
+    "notes": "Composición fotográfica e influencia de pintura barroca. Cupo 20 personas.",
+    "needs_review": false,
+    "account": "musa.museodelasartes",
+    "post_url": "https://www.instagram.com/p/Dgs7T1xzQWV/",
+    "found_at": "2026-12-10T06:03:54.263933+00:00"
+  },
+  {
+    "title": "Lo que el cuerpo guarda",
+    "artists": [
+      "Tania Bello",
+      "Ana Hernández",
+      "Ana Paula Santana"
+    ],
+    "artist_handles": {
+      "Tania Bello": "taniania.ello",
+      "Ana Hernández": "hernandez.ana.hernandez",
+      "Ana Paula Santana": "anafauna"
+    },
+    "venue": "Plataforma",
+    "date": "2026-12-10",
+    "end_date": "2027-01-10",
+    "time": null,
+    "cover": "entrada libre",
+    "type": "exhibition",
+    "ticket_url": null,
+    "age_restriction": null,
+    "notes": "Curador: Samuel Leuenberger. Ciclo curatorial: Todo pasa a través.",
+    "needs_review": false,
+    "account": "plataformagdl",
+    "post_url": "https://www.instagram.com/p/Dgv8_ipx1wt/",
+    "found_at": "2026-12-10T06:03:58.036374+00:00"
+  },
+  {
+    "title": "Alcest",
+    "artists": [
+      "Alcest"
+    ],
+    "artist_handles": null,
+    "venue": "C3 Stage",
+    "date": "2027-02-06",
+    "end_date": null,
+    "time": null,
+    "cover": null,
+    "type": "concert",
+    "ticket_url": "https://eventos.ticketnowmexico.com/eventperformances.asp?evt=2570",
+    "age_restriction": null,
+    "notes": "Shoegaze, post-black metal. Proyecto de Neige.",
+    "needs_review": false,
+    "account": "eyescreamprod",
+    "post_url": "https://www.instagram.com/p/DgtdDk3RipS/",
+    "found_at": "2026-12-10T06:04:08.365384+00:00"
+  },
+  {
+    "title": "Lukas Urkijo - Indescifrable Tour",
+    "artists": [
+      "Lukas Urkijo"
+    ],
+    "artist_handles": null,
+    "venue": "Centro Cultural El Bretón",
+    "date": "2026-12-18",
+    "end_date": null,
+    "time": null,
+    "cover": "entrada libre",
+    "type": "concert",
+    "ticket_url": null,
+    "age_restriction": null,
+    "notes": "Evento para todas las edades.",
+    "needs_review": false,
+    "account": "conciertosmagmx",
+    "post_url": "https://www.instagram.com/p/Dgu6tLAzrdN/",
+    "found_at": "2026-12-10T06:04:14.047655+00:00"
+  },
+  {
+    "title": "Gran Pachanga Decembrina 2026",
+    "artists": [],
+    "artist_handles": null,
+    "venue": "Librería Impronta",
+    "date": "2026-12-17",
+    "end_date": null,
+    "time": "19:00",
+    "cover": "entrada libre",
+    "type": "other",
+    "ticket_url": null,
+    "age_restriction": null,
+    "notes": "Reggaeton viejito, mandarinas, traguitos, libros, envoltura regalos",
+    "needs_review": false,
+    "account": "improntacasaeditora",
+    "post_url": "https://www.instagram.com/p/DgvKPtIp68b/",
+    "found_at": "2026-12-10T06:04:18.193688+00:00"
+  },
+  {
+    "title": "Rostros Ocultos - Abre Tu Corazón 40 Aniversario",
+    "artists": [
+      "Rostros Ocultos"
+    ],
+    "artist_handles": {
+      "Rostros Ocultos": "rostrosocultos"
+    },
+    "venue": "C4 Concert House",
+    "date": "2027-02-13",
+    "end_date": null,
+    "time": "19:00",
+    "cover": null,
+    "type": "concert",
+    "ticket_url": "https://www.ticketnowmexico.com",
+    "age_restriction": null,
+    "notes": "40 aniversario del álbum Abre Tu Corazón. Puertas 19:00h.",
+    "needs_review": false,
+    "account": "c4concerthouse",
+    "post_url": "https://www.instagram.com/p/DgvGGdJxzcR/",
+    "found_at": "2026-12-10T06:04:22.131626+00:00"
+  },
+  {
+    "title": "Sesión de Dibujo RAYA Y RUIDO",
+    "artists": [
+      "Eduardo Rojas"
+    ],
+    "artist_handles": null,
+    "venue": "Museo de Arte Raúl Anguiano (MURA)",
+    "date": "2026-12-12",
+    "end_date": null,
+    "time": "12:00",
+    "cover": "entrada libre",
+    "type": "workshop",
+    "ticket_url": null,
+    "age_restriction": null,
+    "notes": "Dibujo anatomía humana, luz, sombra, proporción. Nivel básico.",
+    "needs_review": false,
+    "account": "muragdl",
+    "post_url": "https://www.instagram.com/p/Dgu8JX_hSwK/",
+    "found_at": "2026-12-10T06:04:28.900987+00:00"
+  },
+  {
+    "title": "Lorele Meets The Obsolete",
+    "artists": [
+      "Lorele"
+    ],
+    "artist_handles": null,
+    "venue": "Foro Echo",
+    "date": "2027-03-13",
+    "end_date": null,
+    "time": null,
+    "cover": null,
+    "type": "concert",
+    "ticket_url": null,
+    "age_restriction": null,
+    "notes": "Tour por México, boletos en venta",
+    "needs_review": false,
+    "account": "obsoletelorelle",
+    "post_url": "https://www.instagram.com/p/Dgsf_VeGACo/",
+    "found_at": "2026-12-10T06:04:38.371878+00:00"
+  },
+  {
+    "title": "¿Qué nos hace humanos en la era de la IA?",
+    "artists": [
+      "Dr. Manuel Mejía"
+    ],
+    "artist_handles": null,
+    "venue": "Centro Cultural Tan Tuyo",
+    "date": "2026-12-17",
+    "end_date": null,
+    "time": "19:00",
+    "cover": null,
+    "type": "workshop",
+    "ticket_url": null,
+    "age_restriction": null,
+    "notes": "Taller sobre filosofía e IA. Cupo limitado. Comentar HUMANO para link.",
+    "needs_review": false,
+    "account": "danielnojarix",
+    "post_url": "https://www.instagram.com/p/DgtWvz7N10K/",
+    "found_at": "2026-12-10T06:04:42.063670+00:00"
+  },
+  {
+    "title": "Barbacoa Sonorense",
+    "artists": [],
+    "artist_handles": null,
+    "venue": "Tantuyo",
+    "date": "2026-12-12",
+    "end_date": null,
+    "time": null,
+    "cover": null,
+    "type": "other",
+    "notes": "Despedida de año con música, baile y comida",
+    "needs_review": false,
+    "account": "bocadodeperro",
+    "post_url": "https://www.instagram.com/p/DgtMI4hx5-k/",
+    "found_at": "2026-12-10T06:04:46.791254+00:00"
+  },
+  {
+    "title": "Perra Posada",
+    "artists": [],
+    "artist_handles": null,
+    "venue": "Tantuyo.cc",
+    "date": "2026-12-12",
+    "end_date": null,
+    "time": null,
+    "cover": null,
+    "type": "other",
+    "ticket_url": null,
+    "age_restriction": null,
+    "notes": "Cena sonorense, cierre de año con música y gastronomía.",
+    "needs_review": false,
+    "account": "bocadodeperro",
+    "post_url": "https://www.instagram.com/p/DgwK4VMtLsh/",
+    "found_at": "2026-12-10T06:04:49.818245+00:00"
+  },
+  {
+    "title": "Posada Bocado de Perro",
+    "artists": null,
+    "artist_handles": null,
+    "venue": "Tantuyo",
+    "date": "2026-12-12",
+    "end_date": null,
+    "time": "18:00",
+    "cover": "$150mxn",
+    "type": "other",
+    "ticket_url": null,
+    "age_restriction": null,
+    "notes": "Posada navideña con karaoke, comida y bebidas típicas.",
+    "needs_review": false,
+    "account": "bocadodeperro",
+    "post_url": "https://www.instagram.com/p/DgsPuXJx8mX/",
+    "found_at": "2026-12-10T06:04:53.188096+00:00"
+  },
+  {
+    "title": "Monte Olymó - Olymposada",
+    "artists": [
+      "Monte Olymó",
+      "Samsara"
+    ],
+    "artist_handles": {
+      "Monte Olymó": "monteolympo_band"
+    },
+    "venue": "Hake Al Rey",
+    "date": "2026-12-11",
+    "end_date": null,
+    "time": "19:00",
+    "cover": "$150mxn",
+    "type": "concert",
+    "ticket_url": "https://www.ticketnowmexico.com",
+    "age_restriction": null,
+    "notes": "Banda invitada: Samsara. Escena local emergente.",
+    "needs_review": false,
+    "account": "hakealrey",
+    "post_url": "https://www.instagram.com/p/DgtZAwyOfFS/",
+    "found_at": "2026-12-10T06:05:00.761228+00:00"
+  },
+  {
+    "title": "Oasis - Familiar Vibes in the Area",
+    "artists": [
+      "Oasis"
+    ],
+    "artist_handles": null,
+    "venue": "Café Iguana",
+    "date": "2027-05-28",
+    "end_date": null,
+    "time": null,
+    "cover": null,
+    "type": "concert",
+    "ticket_url": null,
+    "age_restriction": null,
+    "notes": "México Tour 2027. Entradas disponibles en bio.",
+    "needs_review": false,
+    "account": "oeisisok",
+    "post_url": "https://www.instagram.com/p/DgwDH2pAtmv/",
+    "found_at": "2026-12-10T06:05:06.414119+00:00"
+  },
+  {
+    "title": "Oasis - Familiar Vibes in the Area",
+    "artists": [
+      "Oasis"
+    ],
+    "artist_handles": null,
+    "venue": "Foro Puebla",
+    "date": "2027-05-29",
+    "end_date": null,
+    "time": null,
+    "cover": null,
+    "type": "concert",
+    "ticket_url": null,
+    "age_restriction": null,
+    "notes": "México Tour 2027. Ubicado en Puebla, no Guadalajara.",
+    "needs_review": false,
+    "account": "oeisisok",
+    "post_url": "https://www.instagram.com/p/DgwDH2pAtmv/",
+    "found_at": "2026-12-10T06:05:06.414124+00:00"
+  },
+  {
+    "title": "Gothminister - We Are All Demons Tour 2027",
+    "artists": [
+      "Gothminister"
+    ],
+    "artist_handles": null,
+    "venue": "Anexo Independencia",
+    "date": "2027-08-15",
+    "end_date": null,
+    "time": "20:00",
+    "cover": null,
+    "type": "concert",
+    "ticket_url": "https://www.ticketnow.com.mx",
+    "age_restriction": null,
+    "notes": "Gothic industrial metal de Noruega. Espectáculo teatral con estética visual impactante.",
+    "needs_review": false,
+    "account": "temistoprods",
+    "post_url": "https://www.instagram.com/p/Dgs6reDP8_m/",
+    "found_at": "2026-12-10T06:05:20.072438+00:00"
+  },
+  {
+    "title": "Posada Mamalona",
+    "artists": [],
+    "artist_handles": null,
+    "venue": "Anexo Independencia",
+    "date": "2026-12-11",
+    "end_date": null,
+    "time": "18:00",
+    "cover": "entrada libre",
+    "type": "other",
+    "ticket_url": null,
+    "age_restriction": null,
+    "notes": "Evento navideño gratuito, posada tradicional mexicana.",
+    "needs_review": false,
+    "account": "granpapitooficial",
+    "post_url": "https://www.instagram.com/p/DgtRvyWBPDU/",
+    "found_at": "2026-12-10T06:05:25.287117+00:00"
+  },
+  {
+    "title": "Robot 95",
+    "artists": [
+      "Robot 95"
+    ],
+    "artist_handles": null,
+    "venue": "Foro Boletomóvil",
+    "date": "2026-12-12",
+    "end_date": null,
+    "time": null,
+    "cover": null,
+    "type": "concert",
+    "ticket_url": "https://www.boletomovil.com",
+    "age_restriction": null,
+    "notes": "Tour 2026. Colaboración con Tequila Reservado Narmando.",
+    "needs_review": false,
+    "account": "aldo_cana",
+    "post_url": "https://www.instagram.com/p/DgveNBSSOrK/",
+    "found_at": "2026-12-10T06:05:31.736147+00:00"
   }
 ]
