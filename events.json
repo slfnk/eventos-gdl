@@ -3016,7 +3016,7 @@
     "date": null,
     "end_date": null,
     "time": null,
-    "cover": null,
+    "cover": "entrada libre",
     "type": "exhibition",
     "ticket_url": null,
     "age_restriction": null,
@@ -3276,6 +3276,28 @@
     "found_at": "2026-12-10T06:04:56.845334+00:00"
   },
   {
+    "title": "Lefnes",
+    "artists": [
+      "Lefnes"
+    ],
+    "artist_handles": {
+      "Lefnes": "lefnesband"
+    },
+    "venue": "Tantuyo.cc",
+    "date": null,
+    "end_date": null,
+    "time": null,
+    "cover": null,
+    "type": "concert",
+    "ticket_url": null,
+    "age_restriction": null,
+    "notes": "Publicación sin fecha clara en flyer o caption.",
+    "needs_review": true,
+    "account": "redfreakinberry",
+    "post_url": "https://www.instagram.com/p/Dg08_VkmFP8/",
+    "found_at": "2026-12-12T07:59:32.426024+00:00"
+  },
+  {
     "title": "Segunda exposición individual - Julieta Beltrán Lazo",
     "artists": [
       "Julieta Beltrán Lazo"
@@ -3416,26 +3438,6 @@
     "found_at": "2026-09-09T19:01:20.411231+00:00"
   },
   {
-    "title": "Natalia Lacunza",
-    "artists": [
-      "Natalia Lacunza"
-    ],
-    "artist_handles": null,
-    "venue": "Foro Boletomóvil",
-    "date": "2026-12-11",
-    "end_date": null,
-    "time": null,
-    "cover": null,
-    "type": "concert",
-    "ticket_url": "boletomovil.com",
-    "age_restriction": null,
-    "notes": "Primera vez en el escenario. Boletos a la venta en Boletomóvil.",
-    "needs_review": false,
-    "account": "foroboletomovil",
-    "post_url": "https://www.instagram.com/p/DdE6e3nJ8Hl/",
-    "found_at": "2026-09-09T19:01:33.814690+00:00"
-  },
-  {
     "title": "Natural una última vez Tour - CDMX",
     "artists": [
       "Paulina Goto"
@@ -3525,7 +3527,7 @@
     "time": "20:00",
     "cover": "$200mxn preventa",
     "type": "concert",
-    "ticket_url": null,
+    "ticket_url": "https://www.ticket-mx.com/event-details/sexores-guadalajara",
     "age_restriction": null,
     "notes": "Dúo ecuatoriano shoegaze/darkwave + minimal synth CDMX",
     "needs_review": false,
@@ -4011,40 +4013,6 @@
     "found_at": "2026-10-29T20:47:58.959191+00:00"
   },
   {
-    "title": "D'UGLASS $WAG FEST",
-    "artists": [
-      "D'Huizar",
-      "Omar Dantes",
-      "Ritorukai",
-      "Dan García",
-      "Ibarra",
-      "Blaz3",
-      "Tom Bull",
-      "Emm"
-    ],
-    "artist_handles": {
-      "D'Huizar": "huizarrrr",
-      "Omar Dantes": "omardantesmx",
-      "Ritorukai": "rit0rukai",
-      "Dan García": "dangarciaoficial",
-      "Tom Bull": "tom_bull_emm",
-      "Blaz3": "bl4z3.wav"
-    },
-    "venue": "C3 Stage",
-    "date": "2026-12-11",
-    "end_date": null,
-    "time": "15:30",
-    "cover": null,
-    "type": "concert",
-    "ticket_url": "https://www.ticketnow.mx",
-    "age_restriction": null,
-    "notes": "Reggaetón 2000 vieja escuela con nueva generación, grafitis y escenografía urbana.",
-    "needs_review": false,
-    "account": "c3stage",
-    "post_url": "https://www.instagram.com/p/DfFzLW2mXmo/",
-    "found_at": "2026-10-29T20:49:01.027150+00:00"
-  },
-  {
     "title": "Nonpalidece 30 Años - Gira Mex 2027",
     "artists": [
       "Nonpalidece"
@@ -4477,46 +4445,6 @@
       "Las Ysraidas"
     ],
     "artist_handles": null,
-    "venue": "CC Bretón",
-    "date": "2026-12-10",
-    "end_date": null,
-    "time": null,
-    "cover": null,
-    "type": "concert",
-    "ticket_url": null,
-    "age_restriction": null,
-    "notes": "Gira México 2026, presentación en Guadalajara",
-    "needs_review": false,
-    "account": "yorkayork",
-    "post_url": "https://www.instagram.com/p/DfnB2eUmpUS/",
-    "found_at": "2026-11-11T22:29:18.659511+00:00"
-  },
-  {
-    "title": "Las Ysraidas",
-    "artists": [
-      "Las Ysraidas"
-    ],
-    "artist_handles": null,
-    "venue": "Backroom Live",
-    "date": "2026-12-11",
-    "end_date": null,
-    "time": null,
-    "cover": null,
-    "type": "concert",
-    "ticket_url": null,
-    "age_restriction": null,
-    "notes": "Gira México 2026, presentación en Guadalajara",
-    "needs_review": false,
-    "account": "yorkayork",
-    "post_url": "https://www.instagram.com/p/DfnB2eUmpUS/",
-    "found_at": "2026-11-11T22:29:18.659514+00:00"
-  },
-  {
-    "title": "Las Ysraidas",
-    "artists": [
-      "Las Ysraidas"
-    ],
-    "artist_handles": null,
     "venue": "MUSA Museo de las Artes",
     "date": "2026-12-12",
     "end_date": null,
@@ -4530,31 +4458,6 @@
     "account": "yorkayork",
     "post_url": "https://www.instagram.com/p/DfnB2eUmpUS/",
     "found_at": "2026-11-11T22:29:18.659516+00:00"
-  },
-  {
-    "title": "Pablo Chill-E",
-    "artists": [
-      "Pablo Chill-E",
-      "Sleezy O",
-      "Belén Sintilde",
-      "9aser7"
-    ],
-    "artist_handles": {
-      "Pablo Chill-E": "shishibosspaulito"
-    },
-    "venue": "Cuerda Cultura",
-    "date": "2026-12-11",
-    "end_date": null,
-    "time": null,
-    "cover": null,
-    "type": "concert",
-    "ticket_url": "https://passline.com",
-    "age_restriction": null,
-    "notes": "Primera gira mexicana de Pablo Chill-E. Invitados especiales incluyen Sleezy O, Belén Sintilde y 9aser7.",
-    "needs_review": false,
-    "account": "cuerdacmedios",
-    "post_url": "https://www.instagram.com/p/DfsKinfIRlC/",
-    "found_at": "2026-11-13T21:47:36.204830+00:00"
   },
   {
     "title": "Ghost Tribute with Génesis",
@@ -4749,26 +4652,6 @@
     "found_at": "2026-11-17T23:20:03.870447+00:00"
   },
   {
-    "title": "Las Yorkás están de vuelta",
-    "artists": [
-      "Las Yorkás"
-    ],
-    "artist_handles": null,
-    "venue": "El Bretón",
-    "date": "2026-12-10",
-    "end_date": null,
-    "time": "20:00",
-    "cover": null,
-    "type": "concert",
-    "ticket_url": "https://elbreton.mx",
-    "age_restriction": null,
-    "notes": "Hermanas chilenas con nuevos lanzamientos y clásicos.",
-    "needs_review": false,
-    "account": "ccbreton",
-    "post_url": "https://www.instagram.com/p/DfyEqcuD8Hz/",
-    "found_at": "2026-11-17T23:20:19.197341+00:00"
-  },
-  {
     "title": "Masta Quba Jaguar",
     "artists": [
       "Masta Quba Jaguar",
@@ -4791,39 +4674,6 @@
     "account": "mastaquba",
     "post_url": "https://www.instagram.com/p/Df5Qs20xUi9/",
     "found_at": "2026-11-19T22:53:11.444349+00:00"
-  },
-  {
-    "title": "POST-NADA",
-    "artists": [
-      "Gran Papito",
-      "Rvptvra",
-      "Maria Tammer",
-      "Dip",
-      "Orami",
-      "Bajo Código",
-      "Rambo Kamikaze"
-    ],
-    "artist_handles": {
-      "Gran Papito": "granpapitooficial",
-      "Rvptvra": "rvptvra_gdl",
-      "Maria Tammer": "mariatammer",
-      "Dip": "ddiiiipp",
-      "Bajo Código": "bajo.codigo",
-      "Rambo Kamikaze": "rambokamikaze"
-    },
-    "venue": "Sala Independencia",
-    "date": "2026-12-11",
-    "end_date": null,
-    "time": "18:00",
-    "cover": "entrada libre",
-    "type": "concert",
-    "ticket_url": null,
-    "age_restriction": null,
-    "notes": "Celebración de cierre de año con múltiples artistas.",
-    "needs_review": false,
-    "account": "colectivocaverna",
-    "post_url": "https://www.instagram.com/p/Df6UJmBR4vh/",
-    "found_at": "2026-11-19T22:53:15.500550+00:00"
   },
   {
     "title": "Slipknot Tributo",
@@ -4929,61 +4779,6 @@
     "account": "ambar_delt",
     "post_url": "https://www.instagram.com/p/Df8XasQhqE4/",
     "found_at": "2026-11-21T21:26:26.737899+00:00"
-  },
-  {
-    "title": "Toyzn da Hood Vol. 7",
-    "artists": [
-      "West Gold",
-      "Coko Yamasaki",
-      "Caddy",
-      "Yes K",
-      "Jample",
-      "El Rey",
-      "Carlos Cartón",
-      "Taniko TPK",
-      "Azzy",
-      "Bori la Estrella",
-      "Coso Lone",
-      "Joan Sanchez",
-      "413/X-One"
-    ],
-    "artist_handles": {
-      "West Gold": "west_gold_",
-      "Jample": "jamglerecords"
-    },
-    "venue": "Foro 907",
-    "date": "2026-12-11",
-    "end_date": null,
-    "time": "17:00",
-    "cover": "$100mxn entrada gen, $300mxn entrada vip",
-    "type": "concert",
-    "ticket_url": null,
-    "age_restriction": null,
-    "notes": "Recolecta de juguetes para niños del barrio. Séptima edición.",
-    "needs_review": false,
-    "account": "west_gold_",
-    "post_url": "https://www.instagram.com/p/Df8J6D9Cn97/",
-    "found_at": "2026-11-21T21:26:40.573866+00:00"
-  },
-  {
-    "title": "Las Yorkas - De Chile a Guadalajara",
-    "artists": [
-      "Las Yorkas"
-    ],
-    "artist_handles": null,
-    "venue": "El Bretón",
-    "date": "2026-12-10",
-    "end_date": null,
-    "time": "20:00",
-    "cover": null,
-    "type": "concert",
-    "ticket_url": "https://elbreton.mx",
-    "age_restriction": null,
-    "notes": "Hermanas Yorka en vivo, balada alternativa y armonías.",
-    "needs_review": false,
-    "account": "ccbreton",
-    "post_url": "https://www.instagram.com/p/Df8X1dHE8oV/",
-    "found_at": "2026-11-21T21:27:15.559984+00:00"
   },
   {
     "title": "aire de por medio",
@@ -5388,37 +5183,6 @@
     "found_at": "2026-11-27T23:53:12.009642+00:00"
   },
   {
-    "title": "La Despedida de CCNA - Cabronxxit0s vs Bellakunder",
-    "artists": [
-      "Cabronxxit0s",
-      "Bellakunder",
-      "Nina Rica",
-      "Perdita Durango",
-      "197recordz",
-      "MxComandomx"
-    ],
-    "artist_handles": {
-      "Cabronxxit0s": "cabronxxit0s",
-      "Bellakunder": "bellakunder.records",
-      "Nina Rica": "ninaricamx",
-      "Perdita Durango": "perd1tadurang0",
-      "MxComandomx": "mxcomandomx"
-    },
-    "venue": "Staditche Centro Cultural",
-    "date": "2026-12-11",
-    "end_date": null,
-    "time": "20:00",
-    "cover": "$100mxn preventa, $150mxn día del evento",
-    "type": "dj",
-    "ticket_url": null,
-    "age_restriction": null,
-    "notes": "Última presentación en Guadalajara antes de partir a CDMX",
-    "needs_review": false,
-    "account": "angelxcecena",
-    "post_url": "https://www.instagram.com/p/DgL_MXFEYFw/",
-    "found_at": "2026-11-27T23:53:41.794867+00:00"
-  },
-  {
     "title": "Lukas Urkijo - Indescifrable Tour",
     "artists": [
       "Lukas Urkijo"
@@ -5437,26 +5201,6 @@
     "account": "ccbreton",
     "post_url": "https://www.instagram.com/p/DgMPwBHnu9M/",
     "found_at": "2026-11-27T23:54:03.004165+00:00"
-  },
-  {
-    "title": "STRAY HOLIDAY PARTY",
-    "artists": [
-      "STRAY"
-    ],
-    "artist_handles": null,
-    "venue": "C3 Rooftop",
-    "date": "2026-12-11",
-    "end_date": null,
-    "time": "18:00",
-    "cover": null,
-    "type": "concert",
-    "ticket_url": "https://www.ticketnowmexico.com",
-    "age_restriction": "+18",
-    "notes": "Fiesta navideña, incluye freebies de regalo",
-    "needs_review": false,
-    "account": "c3stage",
-    "post_url": "https://www.instagram.com/p/DgOV6OQiT5y/",
-    "found_at": "2026-11-27T23:54:52.094389+00:00"
   },
   {
     "title": "Sexoresangre",
@@ -5683,28 +5427,6 @@
     "account": "culturaudg",
     "post_url": "https://www.instagram.com/p/Dgfp783RoD1/",
     "found_at": "2026-12-05T22:35:54.579977+00:00"
-  },
-  {
-    "title": "Natalia Lacunza en concierto",
-    "artists": [
-      "Natalia Lacunza"
-    ],
-    "artist_handles": {
-      "Natalia Lacunza": "natalialacunza"
-    },
-    "venue": "Foro Boleto Móvil",
-    "date": "2026-12-11",
-    "end_date": null,
-    "time": null,
-    "cover": null,
-    "type": "concert",
-    "ticket_url": null,
-    "age_restriction": null,
-    "notes": "Flier muestra Spotify con imagen de artista, Dr. Simi promociona.",
-    "needs_review": false,
-    "account": "luisa_alcaraz_",
-    "post_url": "https://www.instagram.com/p/DgiaZJOBCJk/",
-    "found_at": "2026-12-05T22:35:57.343989+00:00"
   },
   {
     "title": "Almacén de Imágenes D",
@@ -6045,31 +5767,6 @@
     "found_at": "2026-12-05T22:39:32.039979+00:00"
   },
   {
-    "title": "Cierre de Talleres de La Ferro",
-    "artists": [
-      "Ballet Clásico",
-      "Música y Danza Autóctona",
-      "Guitarra y Coro",
-      "Bailes de Salón",
-      "Teatro",
-      "Cristal Castillo"
-    ],
-    "artist_handles": null,
-    "venue": "Centro Cultural Tantuyo",
-    "date": "2026-12-10",
-    "end_date": null,
-    "time": "16:00",
-    "cover": "entrada libre",
-    "type": "other",
-    "ticket_url": null,
-    "age_restriction": null,
-    "notes": "Presentaciones, cortometraje y degustación gastronómica.",
-    "needs_review": false,
-    "account": "laferro.ccreativo",
-    "post_url": "https://www.instagram.com/p/Dgko4VbOGFN/",
-    "found_at": "2026-12-05T22:39:53.898226+00:00"
-  },
-  {
     "title": "Posada Guadalajara 2026 - Say Ocean & Blnko",
     "artists": [
       "Say Ocean",
@@ -6114,27 +5811,6 @@
     "found_at": "2026-12-08T04:46:35.834073+00:00"
   },
   {
-    "title": "Ahora hablan las librerías",
-    "artists": [
-      "Dora Navarrete",
-      "Carlos Armenta"
-    ],
-    "artist_handles": null,
-    "venue": "Casa Tomada",
-    "date": "2026-12-11",
-    "end_date": null,
-    "time": "10:30",
-    "cover": "entrada libre",
-    "type": "workshop",
-    "ticket_url": "https://casatomada.com.mx",
-    "age_restriction": null,
-    "notes": "Jornada de discusión abierta a librerxs. Sesión híbrida presencial y Zoom.",
-    "needs_review": false,
-    "account": "casatomadamx",
-    "post_url": "https://www.instagram.com/p/Dgq2QrNpyp3/",
-    "found_at": "2026-12-08T04:47:03.123634+00:00"
-  },
-  {
     "title": "Inauguración tienda (376)",
     "artists": [],
     "artist_handles": null,
@@ -6171,95 +5847,6 @@
     "account": "3m_master_manuel",
     "post_url": "https://www.instagram.com/p/DgmFQJOoE_o/",
     "found_at": "2026-12-08T04:47:44.039715+00:00"
-  },
-  {
-    "title": "Mexico City Dolls",
-    "artists": [
-      "Andrea Henning"
-    ],
-    "artist_handles": {
-      "Andrea Henning": "andreahenning"
-    },
-    "venue": "Castillo Interior",
-    "date": "2026-12-10",
-    "end_date": null,
-    "time": "18:00",
-    "cover": null,
-    "type": "exhibition",
-    "ticket_url": null,
-    "age_restriction": null,
-    "notes": "Presentación de libro risografiado sobre muñecas de CDMX",
-    "needs_review": false,
-    "account": "castillointerior_",
-    "post_url": "https://www.instagram.com/p/Dgsw2ZlBv4G/",
-    "found_at": "2026-12-10T06:03:16.441850+00:00"
-  },
-  {
-    "title": "Monocosmo & Friends",
-    "artists": [
-      "Monocosmo"
-    ],
-    "artist_handles": {
-      "Monocosmo": "monocosmo.music"
-    },
-    "venue": "Versso",
-    "date": "2026-12-10",
-    "end_date": null,
-    "time": null,
-    "cover": "entrada libre",
-    "type": "dj",
-    "ticket_url": null,
-    "age_restriction": null,
-    "notes": "Registro gratuito. Invitados especiales.",
-    "needs_review": false,
-    "account": "cuerdacmedios",
-    "post_url": "https://www.instagram.com/p/Dgtz6DyEekr/",
-    "found_at": "2026-12-10T06:03:27.593781+00:00"
-  },
-  {
-    "title": "Abrazo Zapatista",
-    "artists": [
-      "Rifa y Subasta con Causa"
-    ],
-    "artist_handles": null,
-    "venue": "Cuerda",
-    "date": "2026-12-10",
-    "end_date": null,
-    "time": null,
-    "cover": null,
-    "type": "other",
-    "ticket_url": null,
-    "age_restriction": null,
-    "notes": "Rifa y subasta con causa. Convocatoria cerrada 09-dic.",
-    "needs_review": false,
-    "account": "cuerdacmedios",
-    "post_url": "https://www.instagram.com/p/Dgtz6DyEekr/",
-    "found_at": "2026-12-10T06:03:27.593803+00:00"
-  },
-  {
-    "title": "Noche Cósmica Mutante",
-    "artists": [
-      "Dr. Melquiadez",
-      "Los Dioses Musik",
-      "Las Brujas Vuelan"
-    ],
-    "artist_handles": {
-      "Dr. Melquiadez": "dr_melquiadez",
-      "Los Dioses Musik": "losdiosesmusik"
-    },
-    "venue": "Versso",
-    "date": "2026-12-11",
-    "end_date": null,
-    "time": null,
-    "cover": null,
-    "type": "concert",
-    "ticket_url": "drmelquiadez.com",
-    "age_restriction": null,
-    "notes": "Presenta Dr. Melquiadez. Venta en drmelquiadez.com",
-    "needs_review": false,
-    "account": "cuerdacmedios",
-    "post_url": "https://www.instagram.com/p/Dgtz6DyEekr/",
-    "found_at": "2026-12-10T06:03:27.593807+00:00"
   },
   {
     "title": "Los Niños Rotos",
@@ -6395,30 +5982,6 @@
     "account": "c3stage",
     "post_url": "https://www.instagram.com/p/Dgv7KgTiMCL/",
     "found_at": "2026-12-10T06:03:50.659993+00:00"
-  },
-  {
-    "title": "La luz como materia - Segunda sesión",
-    "artists": [
-      "Joey Priego",
-      "Iván Laffont"
-    ],
-    "artist_handles": {
-      "Joey Priego": "joeypriego",
-      "Iván Laffont": "ivanlaffontt"
-    },
-    "venue": null,
-    "date": "2026-12-11",
-    "end_date": null,
-    "time": "12:00",
-    "cover": null,
-    "type": "workshop",
-    "ticket_url": null,
-    "age_restriction": null,
-    "notes": "Composición fotográfica e influencia de pintura barroca. Cupo 20 personas.",
-    "needs_review": false,
-    "account": "musa.museodelasartes",
-    "post_url": "https://www.instagram.com/p/Dgs7T1xzQWV/",
-    "found_at": "2026-12-10T06:03:54.263933+00:00"
   },
   {
     "title": "Lo que el cuerpo guarda",
@@ -6639,29 +6202,6 @@
     "found_at": "2026-12-10T06:04:53.188096+00:00"
   },
   {
-    "title": "Monte Olymó - Olymposada",
-    "artists": [
-      "Monte Olymó",
-      "Samsara"
-    ],
-    "artist_handles": {
-      "Monte Olymó": "monteolympo_band"
-    },
-    "venue": "Hake Al Rey",
-    "date": "2026-12-11",
-    "end_date": null,
-    "time": "19:00",
-    "cover": "$150mxn",
-    "type": "concert",
-    "ticket_url": "https://www.ticketnowmexico.com",
-    "age_restriction": null,
-    "notes": "Banda invitada: Samsara. Escena local emergente.",
-    "needs_review": false,
-    "account": "hakealrey",
-    "post_url": "https://www.instagram.com/p/DgtZAwyOfFS/",
-    "found_at": "2026-12-10T06:05:00.761228+00:00"
-  },
-  {
     "title": "Oasis - Familiar Vibes in the Area",
     "artists": [
       "Oasis"
@@ -6722,24 +6262,6 @@
     "found_at": "2026-12-10T06:05:20.072438+00:00"
   },
   {
-    "title": "Posada Mamalona",
-    "artists": [],
-    "artist_handles": null,
-    "venue": "Anexo Independencia",
-    "date": "2026-12-11",
-    "end_date": null,
-    "time": "18:00",
-    "cover": "entrada libre",
-    "type": "other",
-    "ticket_url": null,
-    "age_restriction": null,
-    "notes": "Evento navideño gratuito, posada tradicional mexicana.",
-    "needs_review": false,
-    "account": "granpapitooficial",
-    "post_url": "https://www.instagram.com/p/DgtRvyWBPDU/",
-    "found_at": "2026-12-10T06:05:25.287117+00:00"
-  },
-  {
     "title": "Robot 95",
     "artists": [
       "Robot 95"
@@ -6758,5 +6280,402 @@
     "account": "aldo_cana",
     "post_url": "https://www.instagram.com/p/DgveNBSSOrK/",
     "found_at": "2026-12-10T06:05:31.736147+00:00"
+  },
+  {
+    "title": "Presentación del libro Remus de Xitlalitl Rodríguez Mendoza",
+    "artists": [
+      "Xitlalitl Rodríguez Mendoza"
+    ],
+    "artist_handles": null,
+    "venue": "La Murciélaga",
+    "date": "2026-12-18",
+    "end_date": null,
+    "time": "20:00",
+    "cover": null,
+    "type": "opening",
+    "ticket_url": null,
+    "age_restriction": null,
+    "notes": "Presentan Iván Ortega, Erandi Barbosa y la autora",
+    "needs_review": false,
+    "account": "pollitaconpapos",
+    "post_url": "https://www.instagram.com/p/Dg0Jt4jBG0_/",
+    "found_at": "2026-12-12T07:59:19.646209+00:00"
+  },
+  {
+    "title": "Presentación de El Roble y diálogo con Comité en defensa del bosque El Nixticuil",
+    "artists": [],
+    "artist_handles": null,
+    "venue": "Casa Improta",
+    "date": "2026-12-18",
+    "end_date": null,
+    "time": "19:00",
+    "cover": "entrada libre",
+    "type": "other",
+    "ticket_url": null,
+    "age_restriction": null,
+    "notes": "Presentación periódico El Roble, defensa de bosques y agua.",
+    "needs_review": false,
+    "account": "grupo.elroble",
+    "post_url": "https://www.instagram.com/p/DgxrpTrEen1/",
+    "found_at": "2026-12-12T07:59:23.513438+00:00"
+  },
+  {
+    "title": "Guadalupe - Reina: Club de lectura",
+    "artists": [],
+    "artist_handles": null,
+    "venue": "bioma",
+    "date": "2026-12-11",
+    "end_date": "2027-01-06",
+    "time": "21:00",
+    "cover": "entrada libre",
+    "type": "workshop",
+    "ticket_url": null,
+    "age_restriction": null,
+    "notes": "Maratón de lectura virtual. Iniciativa Libros b4 Tipos, 10 autoras.",
+    "needs_review": false,
+    "account": "bioma_ossmo",
+    "post_url": "https://www.instagram.com/p/Dgyc1zdEUbB/",
+    "found_at": "2026-12-12T07:59:26.105617+00:00"
+  },
+  {
+    "title": "Acid King - Latin America 2027",
+    "artists": [
+      "Acid King"
+    ],
+    "artist_handles": {
+      "Acid King": "acidkingrocks"
+    },
+    "venue": "C3 Rooftop",
+    "date": "2027-03-19",
+    "end_date": null,
+    "time": null,
+    "cover": null,
+    "type": "concert",
+    "ticket_url": "https://www.ticketnowmexico.com",
+    "age_restriction": null,
+    "notes": "Tour por América Latina. Banda de rock psicodélico con guitarras sólidas.",
+    "needs_review": false,
+    "account": "c3stage",
+    "post_url": "https://www.instagram.com/p/DgyWg-kD8Sh/",
+    "found_at": "2026-12-12T07:59:29.582730+00:00"
+  },
+  {
+    "title": "Beast in Black en Guadalajara",
+    "artists": [
+      "Beast in Black"
+    ],
+    "artist_handles": {
+      "Beast in Black": "bib_band"
+    },
+    "venue": "C3 Stage",
+    "date": "2027-04-30",
+    "end_date": null,
+    "time": null,
+    "cover": null,
+    "type": "concert",
+    "ticket_url": "https://ticketnowmexico.com",
+    "age_restriction": null,
+    "notes": "Banda finlandesa de metal sinfónico, regresa a GDL.",
+    "needs_review": false,
+    "account": "ackpromoteofficial",
+    "post_url": "https://www.instagram.com/p/DgxbXg-t6Nd/",
+    "found_at": "2026-12-12T07:59:35.300699+00:00"
+  },
+  {
+    "title": "Bengala – Celebración del álbum homónimo 2006",
+    "artists": [
+      "Bengala"
+    ],
+    "artist_handles": {
+      "Bengala": "bengalabengala"
+    },
+    "venue": "Rooftop",
+    "date": "2026-12-18",
+    "end_date": null,
+    "time": null,
+    "cover": null,
+    "type": "concert",
+    "ticket_url": "https://passline.mx",
+    "age_restriction": null,
+    "notes": "Celebración del álbum de 2006. Últimos boletos disponibles.",
+    "needs_review": false,
+    "account": "c3stage",
+    "post_url": "https://www.instagram.com/p/Dg090-6P_M8/",
+    "found_at": "2026-12-12T07:59:37.602765+00:00"
+  },
+  {
+    "title": "Catsu Fest - Recaudación de Fondos Día 2",
+    "artists": [
+      "Kino Lua",
+      "Castinlead",
+      "Nunca Fué",
+      "Bridch",
+      "Eternova",
+      "Euphorbia Fractal",
+      "Magnosegundo",
+      "Savage Sucker Boy",
+      "Aquí Andamos",
+      "Anemia Depresiva",
+      "Sotelo Aleman",
+      "Resistencia",
+      "Lukxop",
+      "Golden Caps",
+      "Over Look",
+      "Buena Miseria",
+      "Da Melt",
+      "Nostalgramma",
+      "Smurf X",
+      "Soul Brush",
+      "Cancixo"
+    ],
+    "artist_handles": {
+      "Kino Lua": "kino.lua",
+      "Castinlead": "castinlead",
+      "Nunca Fué": "nunc4fu3",
+      "Bridch": "bridchband",
+      "Eternova": "eternova_music",
+      "Euphorbia Fractal": "euphorbia_fractal",
+      "Magnosegundo": "magnosegundo__",
+      "Savage Sucker Boy": "savagesuckerboy",
+      "Aquí Andamos": "aquiandamos.wav",
+      "Anemia Depresiva": "anemia_depresiva",
+      "Sotelo Aleman": "soteloaleman999",
+      "Resistencia": "resistencia.bnd",
+      "Lukxop": "lukxop",
+      "Golden Caps": "goldencaps_",
+      "Over Look": "over.loook",
+      "Buena Miseria": "buena_miseria",
+      "Da Melt": "da.melt",
+      "Nostalgramma": "nostalgramma",
+      "Smurf X": "smurf_x_x_x_",
+      "Soul Brush": "soulb.inanutshell",
+      "Cancixo": "cancixo"
+    },
+    "venue": "Pulque de Gollado",
+    "date": "2027-01-17",
+    "end_date": null,
+    "time": "13:00",
+    "cover": "$250mxn preventa, $200mxn día del evento",
+    "type": "concert",
+    "ticket_url": null,
+    "age_restriction": null,
+    "notes": "Recaudación de fondos para el festival. Múltiples bandas en primera visita a GDL.",
+    "needs_review": false,
+    "account": "catsufest",
+    "post_url": "https://www.instagram.com/p/DgyPcd0Gi5D/",
+    "found_at": "2026-12-12T07:59:55.554778+00:00"
+  },
+  {
+    "title": "VAMPINVICTVS 2026",
+    "artists": [
+      "Aeternia Apparel"
+    ],
+    "artist_handles": null,
+    "venue": "Ritual Cultural",
+    "date": "2026-12-19",
+    "end_date": null,
+    "time": null,
+    "cover": null,
+    "type": "other",
+    "ticket_url": "vampiriafest.com",
+    "age_restriction": null,
+    "notes": "Música, bazar, performance. Presentación colección Aeternia Apparel.",
+    "needs_review": false,
+    "account": "vampiriafest",
+    "post_url": "https://www.instagram.com/p/DgwPL0QJfoS/",
+    "found_at": "2026-12-12T08:00:13.454970+00:00"
+  },
+  {
+    "title": "Posada en Pulque Degollado",
+    "artists": [
+      "Paracho",
+      "Golden Caps",
+      "Phosphin",
+      "Gazthly",
+      "DJ Palacara",
+      "Rocku Boi",
+      "Hiroshima Mon Amour"
+    ],
+    "artist_handles": {
+      "Paracho": "moya_paracho",
+      "Golden Caps": "goldencaps_",
+      "Gazthly": "gazthly",
+      "DJ Palacara": "dalacaraaaa",
+      "Rocku Boi": "rocku_boi",
+      "Hiroshima Mon Amour": "gira.miamor"
+    },
+    "venue": "Pulque Degollado",
+    "date": "2026-12-12",
+    "end_date": null,
+    "time": "19:00",
+    "cover": "$80mxn",
+    "type": "dj",
+    "ticket_url": null,
+    "age_restriction": null,
+    "notes": "Gran bailazo navideño, barra libre de tequila incluida.",
+    "needs_review": false,
+    "account": "phosphin.mx",
+    "post_url": "https://www.instagram.com/p/Dgyp5FTzpjw/",
+    "found_at": "2026-12-12T08:00:17.397653+00:00"
+  },
+  {
+    "title": "Clausura de Exposición: Master & (or) Servant (Smile)",
+    "artists": [
+      "Raúl Rebolledo"
+    ],
+    "artist_handles": {
+      "Raúl Rebolledo": "raúl.rebolledo.m"
+    },
+    "venue": "PALMA",
+    "date": "2026-12-12",
+    "end_date": null,
+    "time": "11:30",
+    "cover": "entrada libre",
+    "type": "exhibition",
+    "ticket_url": null,
+    "age_restriction": null,
+    "notes": "Recorrido guiado con el artista, procesos de investigación y producción",
+    "needs_review": false,
+    "account": "palmagaleria",
+    "post_url": "https://www.instagram.com/p/Dgx1lUaFi4Q/",
+    "found_at": "2026-12-12T08:00:38.099752+00:00"
+  },
+  {
+    "title": "Clausura de Exposición: Plata, Luna llena y maldiciones",
+    "artists": [
+      "Hernán González"
+    ],
+    "artist_handles": null,
+    "venue": "PALMA",
+    "date": "2026-12-12",
+    "end_date": null,
+    "time": "11:30",
+    "cover": "entrada libre",
+    "type": "exhibition",
+    "ticket_url": null,
+    "age_restriction": null,
+    "notes": "Recorrido guiado por equipo de PALMA",
+    "needs_review": false,
+    "account": "palmagaleria",
+    "post_url": "https://www.instagram.com/p/Dgx1lUaFi4Q/",
+    "found_at": "2026-12-12T08:00:38.099776+00:00"
+  },
+  {
+    "title": "December 2 Dismember - Halloween Party B4 X-Mas",
+    "artists": [
+      "Aleister Lacroix",
+      "Waterwolf",
+      "Arsenic",
+      "Mafia Princess"
+    ],
+    "artist_handles": {
+      "Aleister Lacroix": "aleisterlacroix",
+      "Waterwolf": "therealwaterwolf_band",
+      "Arsenic": "arsenic.gdl",
+      "Mafia Princess": "maf1a_princ3ss"
+    },
+    "venue": "Sala Independencia",
+    "date": "2026-12-18",
+    "end_date": null,
+    "time": "20:00",
+    "cover": "$100mxn",
+    "type": "concert",
+    "ticket_url": null,
+    "age_restriction": null,
+    "notes": "Oscuro, hardcore, clásico y moderno. Acto sorpresa incluido.",
+    "needs_review": false,
+    "account": "wasted.worldwide",
+    "post_url": "https://www.instagram.com/p/DgywnksBNue/",
+    "found_at": "2026-12-12T08:00:50.397373+00:00"
+  },
+  {
+    "title": "Improvisación y Manipulaciones Electroacústicas",
+    "artists": [
+      "maría GCG",
+      "ayamel fernández",
+      "dalí sánchez",
+      "solo yo lo sueñe?",
+      "qbyt + ser",
+      "emiliano cruz",
+      "arturo ortega"
+    ],
+    "artist_handles": null,
+    "venue": "Galería Sepia",
+    "date": "2026-12-19",
+    "end_date": null,
+    "time": null,
+    "cover": "$100mxn",
+    "type": "concert",
+    "ticket_url": null,
+    "age_restriction": null,
+    "notes": "Cooperación 20 hrs puerta abierta. Ramos Millán #81.",
+    "needs_review": false,
+    "account": "infra_mexico",
+    "post_url": "https://www.instagram.com/p/DgnbKgWpP4W/",
+    "found_at": "2026-12-12T08:00:57.558421+00:00"
+  },
+  {
+    "title": "Cartografías Tentaculares",
+    "artists": [
+      "Irene Abello",
+      "Antoine Granier",
+      "Nin Flux",
+      "Sami E Nicolle",
+      "Maria Naidich",
+      "Nico Lall",
+      "Etrangersurterre",
+      "Guadalatas",
+      "Mountaincutters",
+      "Gabriela Salomon"
+    ],
+    "artist_handles": {
+      "Nin Flux": "nin_flux",
+      "Sami E Nicolle": "sami_e_nicolle",
+      "Maria Naidich": "maria.naidich",
+      "Nico Lall": "nico.lall",
+      "Etrangersurterre": "etrangersurterre",
+      "Guadalatas": "guadalatas",
+      "Mountaincutters": "mountaincutters",
+      "Gabriela Salomon": "gabrielasalomon.studio"
+    },
+    "venue": "Guadalajara 90210",
+    "date": "2026-12-11",
+    "end_date": "2026-12-18",
+    "time": null,
+    "cover": null,
+    "type": "exhibition",
+    "ticket_url": null,
+    "age_restriction": null,
+    "notes": "Exposición en diálogo con París. Vendra el tiempo del fuego.",
+    "needs_review": false,
+    "account": "ireneabello",
+    "post_url": "https://www.instagram.com/p/Dg0ixt4FQQY/",
+    "found_at": "2026-12-12T08:01:04.975810+00:00"
+  },
+  {
+    "title": "Maldone — Activation by Nicolas Lallemand",
+    "artists": [
+      "Nicolas Lallemand",
+      "Sami E. Nicolle",
+      "Hadrien Moret"
+    ],
+    "artist_handles": {
+      "Nicolas Lallemand": "nico.lall",
+      "Sami E. Nicolle": "sami_e_nicolle",
+      "Hadrien Moret": "hadrien_bonjourre_moret"
+    },
+    "venue": "guadalajara90210",
+    "date": "2026-12-12",
+    "end_date": null,
+    "time": "11:00",
+    "cover": null,
+    "type": "other",
+    "ticket_url": null,
+    "age_restriction": null,
+    "notes": "Activación simultánea París-México. Ensamblaje guiado por teléfono.",
+    "needs_review": false,
+    "account": "cartografiastentaculares",
+    "post_url": "https://www.instagram.com/p/Dg0AA3hgqD0/",
+    "found_at": "2026-12-12T08:01:10.011409+00:00"
   }
 ]
