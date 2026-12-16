@@ -2298,24 +2298,6 @@
     "found_at": "2026-11-11T22:27:11.127238+00:00"
   },
   {
-    "title": "Exposiciones en MUSA",
-    "artists": [],
-    "artist_handles": null,
-    "venue": "MUSA Museo de las Artes",
-    "date": null,
-    "end_date": null,
-    "time": null,
-    "cover": "entrada libre",
-    "type": "exhibition",
-    "ticket_url": null,
-    "age_restriction": null,
-    "notes": "Tres exposiciones simultáneas, sin fechas específicas en el post.",
-    "needs_review": true,
-    "account": "musa.museodelasartes",
-    "post_url": "https://www.instagram.com/p/DfnfsYWlOvj/",
-    "found_at": "2026-11-11T22:27:32.550032+00:00"
-  },
-  {
     "title": "Ritmos y bailes tradicionales: de aquí y allá",
     "artists": [],
     "artist_handles": null,
@@ -3314,6 +3296,131 @@
     "account": "laotraferiamx",
     "post_url": "https://www.instagram.com/p/Dg3LL2OyvDv/",
     "found_at": "2026-12-14T06:01:21.679863+00:00"
+  },
+  {
+    "title": "Desprogramacion vol II",
+    "artists": [],
+    "artist_handles": null,
+    "venue": "Pulque de Hidalgo",
+    "date": null,
+    "end_date": null,
+    "time": null,
+    "cover": null,
+    "type": "other",
+    "ticket_url": null,
+    "age_restriction": null,
+    "notes": "Evento de música en vivo. Fecha no visible en la imagen.",
+    "needs_review": true,
+    "account": "pulquedegollado",
+    "post_url": "https://www.instagram.com/p/Dg_VGCGmqY4/",
+    "found_at": "2026-12-16T07:36:46.850764+00:00"
+  },
+  {
+    "title": "Nova Épica en vivo",
+    "artists": [
+      "Nova Épica"
+    ],
+    "artist_handles": null,
+    "venue": "907",
+    "date": null,
+    "end_date": null,
+    "time": null,
+    "cover": null,
+    "type": "concert",
+    "ticket_url": null,
+    "age_restriction": null,
+    "notes": "Post es recap de concierto ya realizado; fecha específica no clara.",
+    "needs_review": true,
+    "account": "avril_grago",
+    "post_url": "https://www.instagram.com/p/Dg8pA1jEUKn/",
+    "found_at": "2026-12-16T07:37:16.844437+00:00"
+  },
+  {
+    "title": "Piso 21",
+    "artists": [
+      "Piso 21"
+    ],
+    "artist_handles": {
+      "Piso 21": "piso21"
+    },
+    "venue": "Posada de Exagdl",
+    "date": null,
+    "end_date": null,
+    "time": null,
+    "cover": "entrada libre",
+    "type": "concert",
+    "ticket_url": null,
+    "age_restriction": null,
+    "notes": "Boletos gratis en taquilla C3, seguir Instagram para detalles",
+    "needs_review": true,
+    "account": "c3stage",
+    "post_url": "https://www.instagram.com/p/Dg749uckdWK/",
+    "found_at": "2026-12-16T07:37:21.334835+00:00"
+  },
+  {
+    "title": "Bengala - 20 años",
+    "artists": [
+      "Bengala"
+    ],
+    "artist_handles": {
+      "Bengala": "bengalabengala"
+    },
+    "venue": null,
+    "date": null,
+    "end_date": null,
+    "time": null,
+    "cover": null,
+    "type": "concert",
+    "ticket_url": null,
+    "age_restriction": null,
+    "notes": "Celebración 20 años del disco homónimo, diciembre 2026",
+    "needs_review": true,
+    "account": "c3stage",
+    "post_url": "https://www.instagram.com/p/Dg749uckdWK/",
+    "found_at": "2026-12-16T07:37:21.334883+00:00"
+  },
+  {
+    "title": "Pool Sessions 1er Aniversario",
+    "artists": [
+      "Maria La Que Canta"
+    ],
+    "artist_handles": {
+      "Maria La Que Canta": "marialaquecanta"
+    },
+    "venue": "Staditche",
+    "date": null,
+    "end_date": null,
+    "time": null,
+    "cover": null,
+    "type": "concert",
+    "ticket_url": null,
+    "age_restriction": null,
+    "notes": "Celebración aniversario con Cerveza Fortuna. Foto de evento realizado.",
+    "needs_review": true,
+    "account": "josemiguelambriz",
+    "post_url": "https://www.instagram.com/p/Dgxv1jSpdaI/",
+    "found_at": "2026-12-16T07:37:39.165368+00:00"
+  },
+  {
+    "title": "bolo / ccoowwss",
+    "artists": [
+      "bolo",
+      "ccoowwss"
+    ],
+    "artist_handles": null,
+    "venue": null,
+    "date": null,
+    "end_date": null,
+    "time": null,
+    "cover": null,
+    "type": "dj",
+    "ticket_url": null,
+    "age_restriction": null,
+    "notes": "Imagen muestra DJ en vivo, sin fecha ni detalles visibles en flyer.",
+    "needs_review": true,
+    "account": "afasia.mx",
+    "post_url": "https://www.instagram.com/p/Dg77GCxxI__/",
+    "found_at": "2026-12-16T07:38:26.001985+00:00"
   },
   {
     "title": "Segunda exposición individual - Julieta Beltrán Lazo",
@@ -5881,42 +5988,6 @@
     "found_at": "2026-12-14T06:01:50.803383+00:00"
   },
   {
-    "title": "Estadios. Arquitectura y mito",
-    "artists": [],
-    "artist_handles": null,
-    "venue": null,
-    "date": "2026-12-15",
-    "end_date": null,
-    "time": null,
-    "cover": "entrada libre",
-    "type": "exhibition",
-    "ticket_url": null,
-    "age_restriction": null,
-    "notes": "Exhibición de arquitectura deportiva italiana con maquetas y fotografías.",
-    "needs_review": false,
-    "account": "musa.museodelasartes",
-    "post_url": "https://www.instagram.com/p/Dg3G_4SBeEt/",
-    "found_at": "2026-12-14T06:01:54.182355+00:00"
-  },
-  {
-    "title": "Exposiciones MUSA",
-    "artists": [],
-    "artist_handles": null,
-    "venue": "MUSA Museo de las Artes",
-    "date": "2026-12-19",
-    "end_date": "2026-12-20",
-    "time": null,
-    "cover": "entrada libre",
-    "type": "exhibition",
-    "ticket_url": null,
-    "age_restriction": null,
-    "notes": "Horario sábado 10:00-18:00, domingo 10:00-15:00",
-    "needs_review": false,
-    "account": "udg_oficial",
-    "post_url": "https://www.instagram.com/p/Dg22dcujL18/",
-    "found_at": "2026-12-14T06:02:25.434337+00:00"
-  },
-  {
     "title": "ZERSTÖREN (Tributo a Rammstein)",
     "artists": [
       "ZERSTÖREN"
@@ -5935,5 +6006,526 @@
     "account": "rammsteintributomx_",
     "post_url": "https://www.instagram.com/p/Dg096Ymkg9z/",
     "found_at": "2026-12-14T06:02:43.747342+00:00"
+  },
+  {
+    "title": "Batalla de las Bandas 2027",
+    "artists": [],
+    "artist_handles": null,
+    "venue": "C4 Concert House",
+    "date": "2027-01-24",
+    "end_date": null,
+    "time": "15:00",
+    "cover": null,
+    "type": "concert",
+    "ticket_url": null,
+    "age_restriction": null,
+    "notes": "Competencia de bandas. Votación de fans en comentarios.",
+    "needs_review": false,
+    "account": "c3stage",
+    "post_url": "https://www.instagram.com/p/Dg-wc0tj20t/",
+    "found_at": "2026-12-16T07:36:49.290668+00:00"
+  },
+  {
+    "title": "Costa de Ámbar Tour 2027",
+    "artists": [
+      "Costa de Ámbar",
+      "JOA"
+    ],
+    "artist_handles": null,
+    "venue": "Foro Boletomovil Guadalajara",
+    "date": "2027-01-23",
+    "end_date": null,
+    "time": "19:00",
+    "cover": null,
+    "type": "concert",
+    "ticket_url": "https://www.boletomovil.com",
+    "age_restriction": null,
+    "notes": "JOA como artista invitado. Tour 2027.",
+    "needs_review": false,
+    "account": "dondeirengdl",
+    "post_url": "https://www.instagram.com/p/Dg8xDFOxXL0/",
+    "found_at": "2026-12-16T07:36:51.991742+00:00"
+  },
+  {
+    "title": "Primer Festival de Bandas Emergentes",
+    "artists": [
+      "Huay Pek",
+      "Three From Nowhere",
+      "Alessandria",
+      "Wes Music",
+      "Adverso",
+      "Gibbons Rock",
+      "The Koku Jin",
+      "Tina Morales",
+      "Mariana Moon",
+      "Nightbloom",
+      "Ajax Bleach",
+      "Matafuego",
+      "Peskados Skapunk",
+      "La Croix",
+      "Dopplers",
+      "Tyrant of Pain",
+      "Ruido Portátil"
+    ],
+    "artist_handles": {
+      "Huay Pek": "huay.pek",
+      "Three From Nowhere": "threefromnowhere",
+      "Alessandria": "alessandria_mx",
+      "Wes Music": "wes_music_",
+      "Adverso": "adverso.band",
+      "Gibbons Rock": "gibbonsrockmx",
+      "The Koku Jin": "the_koku_jin",
+      "Tina Morales": "tinamorales__",
+      "Mariana Moon": "mariana_moon.music",
+      "Nightbloom": "nightbloom_band",
+      "Ajax Bleach": "ajaxbleach.band",
+      "Matafuego": "matafuego.band",
+      "Peskados Skapunk": "peskados_skapunk",
+      "La Croix": "lacroix_mx",
+      "Dopplers": "dopplers_oficial",
+      "Tyrant of Pain": "tyrant_of_pain_band",
+      "Ruido Portátil": "ruido_portatil"
+    },
+    "venue": "Cuerda - Versso",
+    "date": "2026-12-17",
+    "end_date": null,
+    "time": null,
+    "cover": "entrada libre",
+    "type": "concert",
+    "ticket_url": null,
+    "age_restriction": null,
+    "notes": "Festival de bandas emergentes en Garibaldi #580, Centro",
+    "needs_review": false,
+    "account": "cuerdacmedios",
+    "post_url": "https://www.instagram.com/p/Dg8SCMNGMIR/",
+    "found_at": "2026-12-16T07:37:05.206578+00:00"
+  },
+  {
+    "title": "Posada Cuerdaversso",
+    "artists": [
+      "Mikee LB",
+      "Chido TTF",
+      "AV Paranoia",
+      "TYDC Music",
+      "Levirt Music",
+      "Estadios MX",
+      "Renegonz",
+      "Duncan & Trlka",
+      "Pablo Horn"
+    ],
+    "artist_handles": {
+      "Mikee LB": "mikee.lb",
+      "Chido TTF": "chido.ttf",
+      "AV Paranoia": "av.paranoia",
+      "TYDC Music": "tydc_music",
+      "Levirt Music": "levirt.music",
+      "Estadios MX": "estadios.mx",
+      "Renegonz": "renegonzmx",
+      "Pablo Horn": "_pablohorn"
+    },
+    "venue": "Cuerda - Versso",
+    "date": "2026-12-18",
+    "end_date": null,
+    "time": null,
+    "cover": "entrada libre",
+    "type": "concert",
+    "ticket_url": null,
+    "age_restriction": null,
+    "notes": "Posada navideña en Garibaldi #580, Centro",
+    "needs_review": false,
+    "account": "cuerdacmedios",
+    "post_url": "https://www.instagram.com/p/Dg8SCMNGMIR/",
+    "found_at": "2026-12-16T07:37:05.206599+00:00"
+  },
+  {
+    "title": "Una Posada Folk",
+    "artists": [
+      "AY Gregorio",
+      "Mi Amigo Imaginario",
+      "El Pishón",
+      "OJ Cook",
+      "Solo Just Mary",
+      "Sleepy Rabbit",
+      "Zepoleth"
+    ],
+    "artist_handles": {
+      "AY Gregorio": "aygregorio",
+      "Mi Amigo Imaginario": "mi.amigo.imaginario",
+      "El Pishón": "el_pishon_",
+      "OJ Cook": "ojcookmusic",
+      "Solo Just Mary": "solojustmary",
+      "Sleepy Rabbit": "sleepyrabbit.music",
+      "Zepoleth": "zepoleth"
+    },
+    "venue": "Cuerda - Versso",
+    "date": "2026-12-19",
+    "end_date": null,
+    "time": null,
+    "cover": null,
+    "type": "concert",
+    "ticket_url": "https://passline.mx",
+    "age_restriction": null,
+    "notes": "Posada folk con artistas de Ensenada, Zamora y Mexicali",
+    "needs_review": false,
+    "account": "cuerdacmedios",
+    "post_url": "https://www.instagram.com/p/Dg8SCMNGMIR/",
+    "found_at": "2026-12-16T07:37:05.206603+00:00"
+  },
+  {
+    "title": "Sesión de Dibujo: Práctica con modelo",
+    "artists": [
+      "Tereza Vázquez"
+    ],
+    "artist_handles": null,
+    "venue": "Museo de Arte Raúl Anguiano (MURA)",
+    "date": "2026-12-19",
+    "end_date": null,
+    "time": "12:00",
+    "cover": "entrada libre",
+    "type": "workshop",
+    "ticket_url": null,
+    "age_restriction": null,
+    "notes": "Especial Navideño. Anatomía, luz, sombra, proporción. Nivel básico.",
+    "needs_review": false,
+    "account": "muragdl",
+    "post_url": "https://www.instagram.com/p/Dg-lOoNR_jM/",
+    "found_at": "2026-12-16T07:37:07.995962+00:00"
+  },
+  {
+    "title": "Posada EXA con Piso 21",
+    "artists": [
+      "Piso 21",
+      "El Neto Oficial"
+    ],
+    "artist_handles": {
+      "Piso 21": "piso21",
+      "El Neto Oficial": "elneto_oficial"
+    },
+    "venue": "C4 Concert House",
+    "date": "2026-12-16",
+    "end_date": null,
+    "time": "21:00",
+    "cover": "entrada libre",
+    "type": "concert",
+    "ticket_url": null,
+    "age_restriction": null,
+    "notes": "Invitado especial: Helopeña. Boletos gratis en taquilla C3 Stage.",
+    "needs_review": false,
+    "account": "c4concerthouse",
+    "post_url": "https://www.instagram.com/p/Dg8s8q5HJYi/",
+    "found_at": "2026-12-16T07:37:11.247901+00:00"
+  },
+  {
+    "title": "Piso 21",
+    "artists": [
+      "Piso 21"
+    ],
+    "artist_handles": {
+      "Piso 21": "piso21"
+    },
+    "venue": "C3 Stage",
+    "date": "2026-12-16",
+    "end_date": null,
+    "time": null,
+    "cover": "entrada libre",
+    "type": "concert",
+    "ticket_url": null,
+    "age_restriction": null,
+    "notes": "Boletos dobles gratuitos en taquilla C3 Stage, en colaboración con Exa GDL.",
+    "needs_review": false,
+    "account": "c4concerthouse",
+    "post_url": "https://www.instagram.com/p/Dg8U1RwxtVu/",
+    "found_at": "2026-12-16T07:37:44.581415+00:00"
+  },
+  {
+    "title": "Orogenesis",
+    "artists": [
+      "Julieta Beltrán"
+    ],
+    "artist_handles": {
+      "Julieta Beltrán": "julieta_belazo"
+    },
+    "venue": null,
+    "date": "2026-12-14",
+    "end_date": "2027-01-10",
+    "time": null,
+    "cover": null,
+    "type": "exhibition",
+    "ticket_url": null,
+    "age_restriction": null,
+    "notes": "Cerámica y pintura. En Plataforma GDL.",
+    "needs_review": false,
+    "account": "plataformagdl",
+    "post_url": "https://www.instagram.com/p/Dg8jgySq017/",
+    "found_at": "2026-12-16T07:37:48.377594+00:00"
+  },
+  {
+    "title": "Rhythm Becomes Subject - Presentación de Residencia",
+    "artists": [
+      "Lara Prideaux",
+      "Marisol Villanueva"
+    ],
+    "artist_handles": {
+      "Lara Prideaux": "laraprideaux",
+      "Marisol Villanueva": "marisol_villanueva.a"
+    },
+    "venue": null,
+    "date": "2026-12-17",
+    "end_date": null,
+    "time": "19:00",
+    "cover": null,
+    "type": "opening",
+    "ticket_url": null,
+    "age_restriction": null,
+    "notes": "Inauguración con performance colaborativa 'The Poetics of Rhythm'",
+    "needs_review": false,
+    "account": "residenciapersona",
+    "post_url": "https://www.instagram.com/p/Dg-ROs3hupk/",
+    "found_at": "2026-12-16T07:37:51.979647+00:00"
+  },
+  {
+    "title": "Inauguración de la exposición individual de Cristina Garrido",
+    "artists": [
+      "Cristina Garrido"
+    ],
+    "artist_handles": null,
+    "venue": "Galería CURRO",
+    "date": "2027-01-28",
+    "end_date": null,
+    "time": null,
+    "cover": null,
+    "type": "opening",
+    "ticket_url": null,
+    "age_restriction": null,
+    "notes": "Inauguración de exposición individual de Cristina Garrido",
+    "needs_review": false,
+    "account": "galeriacurro",
+    "post_url": "https://www.instagram.com/p/Dg8hi0WkuTy/",
+    "found_at": "2026-12-16T07:37:54.118514+00:00"
+  },
+  {
+    "title": "Muerdo - Volver a donde nacen las canciones",
+    "artists": [
+      "Muerdo"
+    ],
+    "artist_handles": null,
+    "venue": "Foro Tejedor",
+    "date": "2027-02-11",
+    "end_date": "2027-02-12",
+    "time": null,
+    "cover": null,
+    "type": "concert",
+    "ticket_url": "www.muerdooficial.com",
+    "age_restriction": null,
+    "notes": "Ciudad de México, 2 fechas",
+    "needs_review": false,
+    "account": "muerdomusica",
+    "post_url": "https://www.instagram.com/p/Dg-oaZkiOcA/",
+    "found_at": "2026-12-16T07:38:12.048328+00:00"
+  },
+  {
+    "title": "Muerdo - Volver a donde nacen las canciones",
+    "artists": [
+      "Muerdo"
+    ],
+    "artist_handles": null,
+    "venue": "Foro Tejedor",
+    "date": "2027-02-24",
+    "end_date": "2027-02-25",
+    "time": null,
+    "cover": null,
+    "type": "concert",
+    "ticket_url": "www.muerdooficial.com",
+    "age_restriction": null,
+    "notes": "Ciudad de México, 2 fechas",
+    "needs_review": false,
+    "account": "muerdomusica",
+    "post_url": "https://www.instagram.com/p/Dg-oaZkiOcA/",
+    "found_at": "2026-12-16T07:38:12.048362+00:00"
+  },
+  {
+    "title": "Muerdo - Volver a donde nacen las canciones",
+    "artists": [
+      "Muerdo"
+    ],
+    "artist_handles": null,
+    "venue": "Sala Fórum",
+    "date": "2027-02-13",
+    "end_date": null,
+    "time": null,
+    "cover": null,
+    "type": "concert",
+    "ticket_url": "www.muerdooficial.com",
+    "age_restriction": null,
+    "notes": "Puebla",
+    "needs_review": false,
+    "account": "muerdomusica",
+    "post_url": "https://www.instagram.com/p/Dg-oaZkiOcA/",
+    "found_at": "2026-12-16T07:38:12.048349+00:00"
+  },
+  {
+    "title": "Muerdo - Volver a donde nacen las canciones",
+    "artists": [
+      "Muerdo"
+    ],
+    "artist_handles": null,
+    "venue": "C3 Sala Grande",
+    "date": "2027-02-14",
+    "end_date": null,
+    "time": null,
+    "cover": null,
+    "type": "concert",
+    "ticket_url": "www.muerdooficial.com",
+    "age_restriction": null,
+    "notes": "Guadalajara, solo para esta ciudad",
+    "needs_review": false,
+    "account": "muerdomusica",
+    "post_url": "https://www.instagram.com/p/Dg-oaZkiOcA/",
+    "found_at": "2026-12-16T07:38:12.048353+00:00"
+  },
+  {
+    "title": "Muerdo - Volver a donde nacen las canciones",
+    "artists": [
+      "Muerdo"
+    ],
+    "artist_handles": null,
+    "venue": "Teatro IMSS",
+    "date": "2027-02-18",
+    "end_date": "2027-02-19",
+    "time": null,
+    "cover": null,
+    "type": "concert",
+    "ticket_url": "www.muerdooficial.com",
+    "age_restriction": null,
+    "notes": "Aguascalientes",
+    "needs_review": false,
+    "account": "muerdomusica",
+    "post_url": "https://www.instagram.com/p/Dg-oaZkiOcA/",
+    "found_at": "2026-12-16T07:38:12.048356+00:00"
+  },
+  {
+    "title": "Muerdo - Volver a donde nacen las canciones",
+    "artists": [
+      "Muerdo"
+    ],
+    "artist_handles": null,
+    "venue": "Sala Arpa",
+    "date": "2027-02-20",
+    "end_date": null,
+    "time": null,
+    "cover": null,
+    "type": "concert",
+    "ticket_url": "www.muerdooficial.com",
+    "age_restriction": null,
+    "notes": "Querétaro",
+    "needs_review": false,
+    "account": "muerdomusica",
+    "post_url": "https://www.instagram.com/p/Dg-oaZkiOcA/",
+    "found_at": "2026-12-16T07:38:12.048360+00:00"
+  },
+  {
+    "title": "Muerdo - Volver a donde nacen las canciones",
+    "artists": [
+      "Muerdo"
+    ],
+    "artist_handles": null,
+    "venue": "Foro 8 Temblor",
+    "date": "2027-02-26",
+    "end_date": null,
+    "time": null,
+    "cover": null,
+    "type": "concert",
+    "ticket_url": "www.muerdooficial.com",
+    "age_restriction": null,
+    "notes": "Oaxaca",
+    "needs_review": false,
+    "account": "muerdomusica",
+    "post_url": "https://www.instagram.com/p/Dg-oaZkiOcA/",
+    "found_at": "2026-12-16T07:38:12.048365+00:00"
+  },
+  {
+    "title": "Muerdo - Volver a donde nacen las canciones",
+    "artists": [
+      "Muerdo"
+    ],
+    "artist_handles": null,
+    "venue": "Foro Casa Nohoch",
+    "date": "2027-02-27",
+    "end_date": null,
+    "time": null,
+    "cover": null,
+    "type": "concert",
+    "ticket_url": "www.muerdooficial.com",
+    "age_restriction": null,
+    "notes": "Mérida",
+    "needs_review": false,
+    "account": "muerdomusica",
+    "post_url": "https://www.instagram.com/p/Dg-oaZkiOcA/",
+    "found_at": "2026-12-16T07:38:12.048367+00:00"
+  },
+  {
+    "title": "México Obscuro Tour",
+    "artists": [
+      "Deathmask",
+      "Filth",
+      "Mutant from the Nebula"
+    ],
+    "artist_handles": {
+      "Deathmask": "deathmaskmex",
+      "Filth": "filthband"
+    },
+    "venue": "C3 Stage",
+    "date": "2027-02-28",
+    "end_date": null,
+    "time": null,
+    "cover": null,
+    "type": "concert",
+    "ticket_url": "https://www.ticketnowmexico.com",
+    "age_restriction": null,
+    "notes": "Tour nacional cierre. Última fecha en México.",
+    "needs_review": false,
+    "account": "c3stage",
+    "post_url": "https://www.instagram.com/p/Dg_RBo6D6Ot/",
+    "found_at": "2026-12-16T07:38:15.541481+00:00"
+  },
+  {
+    "title": "SINUHE LIBEN - THE BXY TUR",
+    "artists": [
+      "SINUHE LIBEN"
+    ],
+    "artist_handles": null,
+    "venue": "C3 Rooftop",
+    "date": "2027-03-11",
+    "end_date": null,
+    "time": "18:00",
+    "cover": null,
+    "type": "concert",
+    "ticket_url": "https://www.ticketnow.com",
+    "age_restriction": "+19",
+    "notes": "Synth-pop, álbum BXY, celebración de libertad y amor.",
+    "needs_review": false,
+    "account": "c3stage",
+    "post_url": "https://www.instagram.com/p/Dg-d-8CD7jN/",
+    "found_at": "2026-12-16T07:38:21.320882+00:00"
+  },
+  {
+    "title": "Exposición individual de Cristina Garrido",
+    "artists": [
+      "Cristina Garrido"
+    ],
+    "artist_handles": null,
+    "venue": "Galería Curro",
+    "date": "2027-01-28",
+    "end_date": null,
+    "time": null,
+    "cover": null,
+    "type": "exhibition",
+    "ticket_url": null,
+    "age_restriction": null,
+    "notes": "Inauguración de exposición individual de Cristina Garrido",
+    "needs_review": false,
+    "account": "galeriacurro",
+    "post_url": "https://www.instagram.com/p/Dg-QYBMSMGT/",
+    "found_at": "2026-12-16T07:38:23.437328+00:00"
   }
 ]
