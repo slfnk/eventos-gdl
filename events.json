@@ -3423,6 +3423,28 @@
     "found_at": "2026-12-16T07:38:26.001985+00:00"
   },
   {
+    "title": "Piso 21 x Posada",
+    "artists": [
+      "Piso 21"
+    ],
+    "artist_handles": {
+      "Piso 21": "piso21"
+    },
+    "venue": "C4 Concert House",
+    "date": null,
+    "end_date": null,
+    "time": null,
+    "cover": null,
+    "type": "concert",
+    "ticket_url": null,
+    "age_restriction": null,
+    "notes": "Primera fila. Ubicación en Piso 21. Fecha no especificada.",
+    "needs_review": true,
+    "account": "c4concerthouse",
+    "post_url": "https://www.instagram.com/p/DhCiTevoBmb/",
+    "found_at": "2026-12-17T20:15:33.604215+00:00"
+  },
+  {
     "title": "Segunda exposición individual - Julieta Beltrán Lazo",
     "artists": [
       "Julieta Beltrán Lazo"
@@ -3561,26 +3583,6 @@
     "account": "ackpromoteofficial",
     "post_url": "https://www.instagram.com/p/DdB2cu5OGpj/",
     "found_at": "2026-09-09T19:01:20.411231+00:00"
-  },
-  {
-    "title": "Natural una última vez Tour - CDMX",
-    "artists": [
-      "Paulina Goto"
-    ],
-    "artist_handles": null,
-    "venue": "Lunario",
-    "date": "2026-12-16",
-    "end_date": null,
-    "time": null,
-    "cover": null,
-    "type": "concert",
-    "ticket_url": "https://www.boletomovil.com",
-    "age_restriction": null,
-    "notes": "Show en CDMX. Boletos en venta.",
-    "needs_review": false,
-    "account": "paugoto.mx",
-    "post_url": "https://www.instagram.com/p/DdhfYWvtFOj/",
-    "found_at": "2026-09-21T20:14:59.309947+00:00"
   },
   {
     "title": "Flora y fauna, colección otoño-invierno 2026",
@@ -5552,14 +5554,16 @@
     "artists": [
       "Lorele"
     ],
-    "artist_handles": null,
+    "artist_handles": {
+      "Lorelle Meets The Obsolete": "obsoletelorelle"
+    },
     "venue": "Foro Echo",
     "date": "2027-03-13",
     "end_date": null,
     "time": null,
     "cover": null,
     "type": "concert",
-    "ticket_url": null,
+    "ticket_url": "https://www.boletia.com",
     "age_restriction": null,
     "notes": "Tour por México, boletos en venta",
     "needs_review": false,
@@ -5944,50 +5948,6 @@
     "found_at": "2026-12-12T08:01:04.975810+00:00"
   },
   {
-    "title": "Piso 21",
-    "artists": [
-      "Piso 21"
-    ],
-    "artist_handles": {
-      "Piso 21": "piso21"
-    },
-    "venue": "Posada Exa",
-    "date": "2026-12-16",
-    "end_date": null,
-    "time": null,
-    "cover": null,
-    "type": "concert",
-    "ticket_url": null,
-    "age_restriction": null,
-    "notes": "Boletos dobles disponibles en taquilla C3 desde el 13 de diciembre.",
-    "needs_review": false,
-    "account": "c4concerthouse",
-    "post_url": "https://www.instagram.com/p/Dg5cFA4lvwX/",
-    "found_at": "2026-12-14T06:01:40.740650+00:00"
-  },
-  {
-    "title": "Posada de Otro Espacio",
-    "artists": [
-      "Mmmmmike"
-    ],
-    "artist_handles": {
-      "Mmmmmike": "mmmmmike_________"
-    },
-    "venue": "Pare de Sufrir",
-    "date": "2026-12-16",
-    "end_date": null,
-    "time": "19:00",
-    "cover": "entrada libre",
-    "type": "other",
-    "ticket_url": null,
-    "age_restriction": null,
-    "notes": "Warm up DJ + noche de karaoke. Cierre de año.",
-    "needs_review": false,
-    "account": "otroespacio.gdl",
-    "post_url": "https://www.instagram.com/p/Dg35hPDxLFj/",
-    "found_at": "2026-12-14T06:01:50.803383+00:00"
-  },
-  {
     "title": "ZERSTÖREN (Tributo a Rammstein)",
     "artists": [
       "ZERSTÖREN"
@@ -6190,52 +6150,6 @@
     "account": "muragdl",
     "post_url": "https://www.instagram.com/p/Dg-lOoNR_jM/",
     "found_at": "2026-12-16T07:37:07.995962+00:00"
-  },
-  {
-    "title": "Posada EXA con Piso 21",
-    "artists": [
-      "Piso 21",
-      "El Neto Oficial"
-    ],
-    "artist_handles": {
-      "Piso 21": "piso21",
-      "El Neto Oficial": "elneto_oficial"
-    },
-    "venue": "C4 Concert House",
-    "date": "2026-12-16",
-    "end_date": null,
-    "time": "21:00",
-    "cover": "entrada libre",
-    "type": "concert",
-    "ticket_url": null,
-    "age_restriction": null,
-    "notes": "Invitado especial: Helopeña. Boletos gratis en taquilla C3 Stage.",
-    "needs_review": false,
-    "account": "c4concerthouse",
-    "post_url": "https://www.instagram.com/p/Dg8s8q5HJYi/",
-    "found_at": "2026-12-16T07:37:11.247901+00:00"
-  },
-  {
-    "title": "Piso 21",
-    "artists": [
-      "Piso 21"
-    ],
-    "artist_handles": {
-      "Piso 21": "piso21"
-    },
-    "venue": "C3 Stage",
-    "date": "2026-12-16",
-    "end_date": null,
-    "time": null,
-    "cover": "entrada libre",
-    "type": "concert",
-    "ticket_url": null,
-    "age_restriction": null,
-    "notes": "Boletos dobles gratuitos en taquilla C3 Stage, en colaboración con Exa GDL.",
-    "needs_review": false,
-    "account": "c4concerthouse",
-    "post_url": "https://www.instagram.com/p/Dg8U1RwxtVu/",
-    "found_at": "2026-12-16T07:37:44.581415+00:00"
   },
   {
     "title": "Orogenesis",
@@ -6527,5 +6441,261 @@
     "account": "galeriacurro",
     "post_url": "https://www.instagram.com/p/Dg-QYBMSMGT/",
     "found_at": "2026-12-16T07:38:23.437328+00:00"
+  },
+  {
+    "title": "El Sonido del Solsticio 2026",
+    "artists": [
+      "Templo Solar",
+      "Haramara",
+      "Samsara"
+    ],
+    "artist_handles": null,
+    "venue": "Haramara",
+    "date": "2026-12-20",
+    "end_date": null,
+    "time": "19:00",
+    "cover": "$117mxn preventa, $175mxn día del evento",
+    "type": "concert",
+    "ticket_url": null,
+    "age_restriction": null,
+    "notes": "Homenaje a King Crimson. Cuenta regresiva 4 días.",
+    "needs_review": false,
+    "account": "haramara_prog",
+    "post_url": "https://www.instagram.com/p/DhBTC3WRZKG/",
+    "found_at": "2026-12-17T20:14:57.227945+00:00"
+  },
+  {
+    "title": "Piel de la Urbe",
+    "artists": [
+      "Daniel Quirarte"
+    ],
+    "artist_handles": null,
+    "venue": "Ramos Millán 81, Colonia Americana",
+    "date": "2026-12-16",
+    "end_date": "2026-12-19",
+    "time": null,
+    "cover": null,
+    "type": "exhibition",
+    "ticket_url": null,
+    "age_restriction": null,
+    "notes": "Fotografía digital. Exposición en curso hasta el 19 de diciembre.",
+    "needs_review": false,
+    "account": "galeriasepiagdl",
+    "post_url": "https://www.instagram.com/p/DhBIyJVBicF/",
+    "found_at": "2026-12-17T20:15:03.463109+00:00"
+  },
+  {
+    "title": "Primer Festival de Bandas Emergentes y Posada CuerdaVersso",
+    "artists": [],
+    "artist_handles": null,
+    "venue": "Cuerda Cultura",
+    "date": "2026-12-17",
+    "end_date": "2026-12-18",
+    "time": "18:00",
+    "cover": "entrada libre",
+    "type": "concert",
+    "ticket_url": null,
+    "age_restriction": null,
+    "notes": "Dos escenarios, premio grabación o show gratis, sorteo.",
+    "needs_review": false,
+    "account": "entrebutacas_oficial",
+    "post_url": "https://www.instagram.com/p/DhBMoBYkR08/",
+    "found_at": "2026-12-17T20:15:09.155038+00:00"
+  },
+  {
+    "title": "Everything You Said / Victor Meza / Dan Malo / Jack Nataz",
+    "artists": [
+      "Everything You Said",
+      "Victor Meza",
+      "Dan Malo",
+      "Jack Nataz"
+    ],
+    "artist_handles": {
+      "Everything You Said": "everythingyousaidmx",
+      "Victor Meza": "mezaqmasaplauda",
+      "Dan Malo": "danmalomx",
+      "Jack Nataz": "jacknataz"
+    },
+    "venue": "Ritual Cultural",
+    "date": "2027-01-23",
+    "end_date": null,
+    "time": "19:30",
+    "cover": null,
+    "type": "concert",
+    "ticket_url": "https://www.boletia.com",
+    "age_restriction": null,
+    "notes": "Victor Meza presentando disco 'Tu Historia Favorita'. Preventa disponible.",
+    "needs_review": false,
+    "account": "everythingyousaidmx",
+    "post_url": "https://www.instagram.com/p/Dg-rfunlugD/",
+    "found_at": "2026-12-17T20:15:17.539251+00:00"
+  },
+  {
+    "title": "Punk Rock Show - Kinder Play 25 Años",
+    "artists": [
+      "Sheeno Lacebra",
+      "Kenarban",
+      "FXE",
+      "Kinder Play"
+    ],
+    "artist_handles": {
+      "Kinder Play": "kinderplaypunx"
+    },
+    "venue": "Foro Ritual",
+    "date": "2027-01-16",
+    "end_date": null,
+    "time": "20:00",
+    "cover": "$100mxn",
+    "type": "concert",
+    "ticket_url": null,
+    "age_restriction": null,
+    "notes": "Punk rock melódico. Cooperación en puerta, efectivo o transferencia.",
+    "needs_review": false,
+    "account": "kenarban.mx",
+    "post_url": "https://www.instagram.com/p/Dg-qmA1hkFu/",
+    "found_at": "2026-12-17T20:15:21.195131+00:00"
+  },
+  {
+    "title": "Expressions of a City / Guadalajara",
+    "artists": [
+      "Siena Avalon",
+      "Nikko Azzul"
+    ],
+    "artist_handles": {
+      "Siena Avalon": "sienaavalonciancia",
+      "Nikko Azzul": "nikkoaxzul"
+    },
+    "venue": "Rayón #376",
+    "date": "2026-12-18",
+    "end_date": null,
+    "time": "19:00",
+    "cover": null,
+    "type": "exhibition",
+    "ticket_url": null,
+    "age_restriction": null,
+    "notes": "Fotografía analógica, grabados tallados a mano, paisajes sonoros visuales.",
+    "needs_review": false,
+    "account": "residenciapersona",
+    "post_url": "https://www.instagram.com/p/DhBdHrRn8EZ/",
+    "found_at": "2026-12-17T20:15:28.508747+00:00"
+  },
+  {
+    "title": "Sektacore + Ace Kool + Manitadepuerko",
+    "artists": [
+      "Sektacore",
+      "Ace Kool",
+      "Manitadepuerko"
+    ],
+    "artist_handles": {
+      "Sektacore": "sektacore",
+      "Ace Kool": "acekool.mx",
+      "Manitadepuerko": "manitadepuerko"
+    },
+    "venue": "Foro Independencia",
+    "date": "2026-12-17",
+    "end_date": null,
+    "time": "19:00",
+    "cover": null,
+    "type": "concert",
+    "ticket_url": null,
+    "age_restriction": null,
+    "notes": "Cierre de año, puro SKDL, legendaria banda",
+    "needs_review": false,
+    "account": "skandalokos",
+    "post_url": "https://www.instagram.com/p/DhBTpavvoY8/",
+    "found_at": "2026-12-17T20:15:37.789263+00:00"
+  },
+  {
+    "title": "Ghost",
+    "artists": [
+      "Ghost"
+    ],
+    "artist_handles": null,
+    "venue": "Foro 007",
+    "date": "2026-12-19",
+    "end_date": null,
+    "time": null,
+    "cover": null,
+    "type": "concert",
+    "ticket_url": "https://zerstoren.net/tour",
+    "age_restriction": null,
+    "notes": "Último ritual del 2026. Despedida de escenarios.",
+    "needs_review": false,
+    "account": "ghosttributomx",
+    "post_url": "https://www.instagram.com/p/DhBoFpmtDc9/",
+    "found_at": "2026-12-17T20:15:40.443123+00:00"
+  },
+  {
+    "title": "Exposición de Arte: Artistas Melancólicos",
+    "artists": [
+      "Adolfo Corona",
+      "Rope Bunny Bunny",
+      "Valnrt"
+    ],
+    "artist_handles": {
+      "Adolfo Corona": "adolfo_corona_",
+      "Rope Bunny Bunny": "ropebunnybunny",
+      "Valnrt": "_valnrt"
+    },
+    "venue": "Pulquería Degollado",
+    "date": "2026-12-20",
+    "end_date": null,
+    "time": "18:00",
+    "cover": null,
+    "type": "opening",
+    "ticket_url": null,
+    "age_restriction": null,
+    "notes": "Exposición enfocada en el dolor, transformación de experiencias.",
+    "needs_review": false,
+    "account": "millerskatermamalon",
+    "post_url": "https://www.instagram.com/p/DhA59oPoNlq/",
+    "found_at": "2026-12-17T20:15:43.622655+00:00"
+  },
+  {
+    "title": "Nanutria Stand Up - Opiniones Varias",
+    "artists": [
+      "Nanutria"
+    ],
+    "artist_handles": null,
+    "venue": null,
+    "date": "2027-03-12",
+    "end_date": null,
+    "time": "20:00",
+    "cover": null,
+    "type": "other",
+    "ticket_url": "https://www.SoyNanutria.com",
+    "age_restriction": null,
+    "notes": "Stand-up comedy show con anécdotas e improvisación.",
+    "needs_review": false,
+    "account": "c3stage",
+    "post_url": "https://www.instagram.com/p/DhBMrR9D05n/",
+    "found_at": "2026-12-17T20:15:47.430491+00:00"
+  },
+  {
+    "title": "Dagger Wound Mexican Tour - Guadalajara",
+    "artists": [
+      "Dagger Wound",
+      "Las Aves No Existen",
+      "CCOOWWSS",
+      "Michel Olmedo"
+    ],
+    "artist_handles": {
+      "Las Aves No Existen": "lasavesnoexisten",
+      "CCOOWWSS": "yellow.ccoowwss",
+      "Michel Olmedo": "mich.olmedo33"
+    },
+    "venue": "Stadítche",
+    "date": "2027-01-08",
+    "end_date": null,
+    "time": "19:00",
+    "cover": null,
+    "type": "concert",
+    "ticket_url": null,
+    "age_restriction": null,
+    "notes": "Electrónica noise, arte performativo extremo, talento experimental mexicano",
+    "needs_review": false,
+    "account": "psyop_gallery",
+    "post_url": "https://www.instagram.com/p/DhD3oXYFJhf/",
+    "found_at": "2026-12-17T20:15:51.005651+00:00"
   }
 ]
