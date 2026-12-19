@@ -4371,34 +4371,6 @@
     "found_at": "2026-11-13T21:48:32.004295+00:00"
   },
   {
-    "title": "Cartografías Tentaculares",
-    "artists": [
-      "Irene Abello",
-      "Antoine Granier",
-      "Nicolas Lallemand",
-      "Joshua Merchan Rodríguez",
-      "mountaincutters",
-      "María Naidich",
-      "Sami E. Nicolle",
-      "Guadalupe Salgado",
-      "Gabriela Salomon"
-    ],
-    "artist_handles": null,
-    "venue": "guadalajara90210",
-    "date": "2026-11-21",
-    "end_date": "2026-12-18",
-    "time": "18:00",
-    "cover": null,
-    "type": "opening",
-    "ticket_url": null,
-    "age_restriction": null,
-    "notes": "Inauguración 21 nov, exposición abierta hasta 18 dic. Ciudad de México.",
-    "needs_review": false,
-    "account": "cartografiastentaculares",
-    "post_url": "https://www.instagram.com/p/DfzfY_Egthk/",
-    "found_at": "2026-11-17T23:17:56.424731+00:00"
-  },
-  {
     "title": "Orogénesis",
     "artists": [
       "Julieta Beltrán Lazo"
@@ -4938,26 +4910,6 @@
     "found_at": "2026-11-27T23:53:12.009642+00:00"
   },
   {
-    "title": "Lukas Urkijo - Indescifrable Tour",
-    "artists": [
-      "Lukas Urkijo"
-    ],
-    "artist_handles": null,
-    "venue": "El Bretón",
-    "date": "2026-12-18",
-    "end_date": null,
-    "time": "20:00",
-    "cover": null,
-    "type": "concert",
-    "ticket_url": "elbreton.mx",
-    "age_restriction": null,
-    "notes": "Evento para todas las edades. Ubicación: Juan Manuel 175, Centro.",
-    "needs_review": false,
-    "account": "ccbreton",
-    "post_url": "https://www.instagram.com/p/DgMPwBHnu9M/",
-    "found_at": "2026-11-27T23:54:03.004165+00:00"
-  },
-  {
     "title": "Sexoresangre",
     "artists": [
       "Sexoresangre"
@@ -4996,30 +4948,6 @@
     "account": "galeriasepiagdl",
     "post_url": "https://www.instagram.com/p/Dgf1gsEnSum/",
     "found_at": "2026-12-05T22:34:46.571753+00:00"
-  },
-  {
-    "title": "Agenda Pública: actividades con Siena Avalon & Nikko Axzul",
-    "artists": [
-      "Siena Avalon",
-      "Nikko Axzul"
-    ],
-    "artist_handles": {
-      "Siena Avalon": "sienaavalonciancia",
-      "Nikko Axzul": "nikkoaxzul"
-    },
-    "venue": "Rayón (tres seis siete)",
-    "date": "2026-12-04",
-    "end_date": "2026-12-18",
-    "time": "19:30",
-    "cover": "entrada libre",
-    "type": "other",
-    "ticket_url": null,
-    "age_restriction": null,
-    "notes": "Viernes 4, 11 y 18 de diciembre. Residencia exploratoria.",
-    "needs_review": false,
-    "account": "residenciapersona",
-    "post_url": "https://www.instagram.com/p/DgYM6evHxvt/",
-    "found_at": "2026-12-05T22:34:53.695049+00:00"
   },
   {
     "title": "Coexistencias",
@@ -5331,35 +5259,6 @@
     "found_at": "2026-12-05T22:39:02.079975+00:00"
   },
   {
-    "title": "Torso Corso + Cuarteto Sentimental",
-    "artists": [
-      "Torso Corso",
-      "Sofia Escamilla",
-      "Chino",
-      "Ernesto del Puerto",
-      "Vladimir Aranda"
-    ],
-    "artist_handles": {
-      "Sofia Escamilla": "sofiaescamillagalindo",
-      "Chino": "chinoises",
-      "Ernesto del Puerto": "ernesto.del.puerto",
-      "Vladimir Aranda": "vladimirarandarosales"
-    },
-    "venue": "Staditche",
-    "date": "2026-12-18",
-    "end_date": null,
-    "time": "21:00",
-    "cover": "$150mxn",
-    "type": "dj",
-    "ticket_url": null,
-    "age_restriction": null,
-    "notes": "Cuarteto sentimental invitado. Cierre de año.",
-    "needs_review": false,
-    "account": "karate_sentimental",
-    "post_url": "https://www.instagram.com/p/Dgc_3raC8wq/",
-    "found_at": "2026-12-05T22:39:32.039979+00:00"
-  },
-  {
     "title": "El Haragan y Cia - Tour 2027",
     "artists": [
       "El Haragan y Cia"
@@ -5378,26 +5277,6 @@
     "account": "el_haragan_y_cia",
     "post_url": "https://www.instagram.com/p/DglTofVzqaK/",
     "found_at": "2026-12-08T04:46:35.834073+00:00"
-  },
-  {
-    "title": "Filosofía de la Inteligencia Artificial",
-    "artists": [
-      "Manuel Mejía Murga"
-    ],
-    "artist_handles": null,
-    "venue": "Tantuyo Centro Cultural",
-    "date": "2026-12-17",
-    "end_date": null,
-    "time": "19:00",
-    "cover": "$600mxn",
-    "type": "workshop",
-    "ticket_url": null,
-    "age_restriction": null,
-    "notes": "Incluye Coffee Break. Filósofo, educador e investigador.",
-    "needs_review": false,
-    "account": "3m_master_manuel",
-    "post_url": "https://www.instagram.com/p/DgmFQJOoE_o/",
-    "found_at": "2026-12-08T04:47:44.039715+00:00"
   },
   {
     "title": "Ben Gala en Guadalajara",
@@ -5490,44 +5369,6 @@
     "found_at": "2026-12-10T06:04:08.365384+00:00"
   },
   {
-    "title": "Lukas Urkijo - Indescifrable Tour",
-    "artists": [
-      "Lukas Urkijo"
-    ],
-    "artist_handles": null,
-    "venue": "Centro Cultural El Bretón",
-    "date": "2026-12-18",
-    "end_date": null,
-    "time": null,
-    "cover": "entrada libre",
-    "type": "concert",
-    "ticket_url": null,
-    "age_restriction": null,
-    "notes": "Evento para todas las edades.",
-    "needs_review": false,
-    "account": "conciertosmagmx",
-    "post_url": "https://www.instagram.com/p/Dgu6tLAzrdN/",
-    "found_at": "2026-12-10T06:04:14.047655+00:00"
-  },
-  {
-    "title": "Gran Pachanga Decembrina 2026",
-    "artists": [],
-    "artist_handles": null,
-    "venue": "Librería Impronta",
-    "date": "2026-12-17",
-    "end_date": null,
-    "time": "19:00",
-    "cover": "entrada libre",
-    "type": "other",
-    "ticket_url": null,
-    "age_restriction": null,
-    "notes": "Reggaeton viejito, mandarinas, traguitos, libros, envoltura regalos",
-    "needs_review": false,
-    "account": "improntacasaeditora",
-    "post_url": "https://www.instagram.com/p/DgvKPtIp68b/",
-    "found_at": "2026-12-10T06:04:18.193688+00:00"
-  },
-  {
     "title": "Rostros Ocultos - Abre Tu Corazón 40 Aniversario",
     "artists": [
       "Rostros Ocultos"
@@ -5570,26 +5411,6 @@
     "account": "obsoletelorelle",
     "post_url": "https://www.instagram.com/p/Dgsf_VeGACo/",
     "found_at": "2026-12-10T06:04:38.371878+00:00"
-  },
-  {
-    "title": "¿Qué nos hace humanos en la era de la IA?",
-    "artists": [
-      "Dr. Manuel Mejía"
-    ],
-    "artist_handles": null,
-    "venue": "Centro Cultural Tan Tuyo",
-    "date": "2026-12-17",
-    "end_date": null,
-    "time": "19:00",
-    "cover": null,
-    "type": "workshop",
-    "ticket_url": null,
-    "age_restriction": null,
-    "notes": "Taller sobre filosofía e IA. Cupo limitado. Comentar HUMANO para link.",
-    "needs_review": false,
-    "account": "danielnojarix",
-    "post_url": "https://www.instagram.com/p/DgtWvz7N10K/",
-    "found_at": "2026-12-10T06:04:42.063670+00:00"
   },
   {
     "title": "Oasis - Familiar Vibes in the Area",
@@ -5652,44 +5473,6 @@
     "found_at": "2026-12-10T06:05:20.072438+00:00"
   },
   {
-    "title": "Presentación del libro Remus de Xitlalitl Rodríguez Mendoza",
-    "artists": [
-      "Xitlalitl Rodríguez Mendoza"
-    ],
-    "artist_handles": null,
-    "venue": "La Murciélaga",
-    "date": "2026-12-18",
-    "end_date": null,
-    "time": "20:00",
-    "cover": null,
-    "type": "opening",
-    "ticket_url": null,
-    "age_restriction": null,
-    "notes": "Presentan Iván Ortega, Erandi Barbosa y la autora",
-    "needs_review": false,
-    "account": "pollitaconpapos",
-    "post_url": "https://www.instagram.com/p/Dg0Jt4jBG0_/",
-    "found_at": "2026-12-12T07:59:19.646209+00:00"
-  },
-  {
-    "title": "Presentación de El Roble y diálogo con Comité en defensa del bosque El Nixticuil",
-    "artists": [],
-    "artist_handles": null,
-    "venue": "Casa Improta",
-    "date": "2026-12-18",
-    "end_date": null,
-    "time": "19:00",
-    "cover": "entrada libre",
-    "type": "other",
-    "ticket_url": null,
-    "age_restriction": null,
-    "notes": "Presentación periódico El Roble, defensa de bosques y agua.",
-    "needs_review": false,
-    "account": "grupo.elroble",
-    "post_url": "https://www.instagram.com/p/DgxrpTrEen1/",
-    "found_at": "2026-12-12T07:59:23.513438+00:00"
-  },
-  {
     "title": "Guadalupe - Reina: Club de lectura",
     "artists": [],
     "artist_handles": null,
@@ -5750,28 +5533,6 @@
     "account": "ackpromoteofficial",
     "post_url": "https://www.instagram.com/p/DgxbXg-t6Nd/",
     "found_at": "2026-12-12T07:59:35.300699+00:00"
-  },
-  {
-    "title": "Bengala – Celebración del álbum homónimo 2006",
-    "artists": [
-      "Bengala"
-    ],
-    "artist_handles": {
-      "Bengala": "bengalabengala"
-    },
-    "venue": "Rooftop",
-    "date": "2026-12-18",
-    "end_date": null,
-    "time": null,
-    "cover": null,
-    "type": "concert",
-    "ticket_url": "https://passline.mx",
-    "age_restriction": null,
-    "notes": "Celebración del álbum de 2006. Últimos boletos disponibles.",
-    "needs_review": false,
-    "account": "c3stage",
-    "post_url": "https://www.instagram.com/p/Dg090-6P_M8/",
-    "found_at": "2026-12-12T07:59:37.602765+00:00"
   },
   {
     "title": "Catsu Fest - Recaudación de Fondos Día 2",
@@ -5856,34 +5617,6 @@
     "found_at": "2026-12-12T08:00:13.454970+00:00"
   },
   {
-    "title": "December 2 Dismember - Halloween Party B4 X-Mas",
-    "artists": [
-      "Aleister Lacroix",
-      "Waterwolf",
-      "Arsenic",
-      "Mafia Princess"
-    ],
-    "artist_handles": {
-      "Aleister Lacroix": "aleisterlacroix",
-      "Waterwolf": "therealwaterwolf_band",
-      "Arsenic": "arsenic.gdl",
-      "Mafia Princess": "maf1a_princ3ss"
-    },
-    "venue": "Sala Independencia",
-    "date": "2026-12-18",
-    "end_date": null,
-    "time": "20:00",
-    "cover": "$100mxn",
-    "type": "concert",
-    "ticket_url": null,
-    "age_restriction": null,
-    "notes": "Oscuro, hardcore, clásico y moderno. Acto sorpresa incluido.",
-    "needs_review": false,
-    "account": "wasted.worldwide",
-    "post_url": "https://www.instagram.com/p/DgywnksBNue/",
-    "found_at": "2026-12-12T08:00:50.397373+00:00"
-  },
-  {
     "title": "Improvisación y Manipulaciones Electroacústicas",
     "artists": [
       "maría GCG",
@@ -5908,44 +5641,6 @@
     "account": "infra_mexico",
     "post_url": "https://www.instagram.com/p/DgnbKgWpP4W/",
     "found_at": "2026-12-12T08:00:57.558421+00:00"
-  },
-  {
-    "title": "Cartografías Tentaculares",
-    "artists": [
-      "Irene Abello",
-      "Antoine Granier",
-      "Nin Flux",
-      "Sami E Nicolle",
-      "Maria Naidich",
-      "Nico Lall",
-      "Etrangersurterre",
-      "Guadalatas",
-      "Mountaincutters",
-      "Gabriela Salomon"
-    ],
-    "artist_handles": {
-      "Nin Flux": "nin_flux",
-      "Sami E Nicolle": "sami_e_nicolle",
-      "Maria Naidich": "maria.naidich",
-      "Nico Lall": "nico.lall",
-      "Etrangersurterre": "etrangersurterre",
-      "Guadalatas": "guadalatas",
-      "Mountaincutters": "mountaincutters",
-      "Gabriela Salomon": "gabrielasalomon.studio"
-    },
-    "venue": "Guadalajara 90210",
-    "date": "2026-12-11",
-    "end_date": "2026-12-18",
-    "time": null,
-    "cover": null,
-    "type": "exhibition",
-    "ticket_url": null,
-    "age_restriction": null,
-    "notes": "Exposición en diálogo con París. Vendra el tiempo del fuego.",
-    "needs_review": false,
-    "account": "ireneabello",
-    "post_url": "https://www.instagram.com/p/Dg0ixt4FQQY/",
-    "found_at": "2026-12-12T08:01:04.975810+00:00"
   },
   {
     "title": "ZERSTÖREN (Tributo a Rammstein)",
@@ -6005,97 +5700,6 @@
     "account": "dondeirengdl",
     "post_url": "https://www.instagram.com/p/Dg8xDFOxXL0/",
     "found_at": "2026-12-16T07:36:51.991742+00:00"
-  },
-  {
-    "title": "Primer Festival de Bandas Emergentes",
-    "artists": [
-      "Huay Pek",
-      "Three From Nowhere",
-      "Alessandria",
-      "Wes Music",
-      "Adverso",
-      "Gibbons Rock",
-      "The Koku Jin",
-      "Tina Morales",
-      "Mariana Moon",
-      "Nightbloom",
-      "Ajax Bleach",
-      "Matafuego",
-      "Peskados Skapunk",
-      "La Croix",
-      "Dopplers",
-      "Tyrant of Pain",
-      "Ruido Portátil"
-    ],
-    "artist_handles": {
-      "Huay Pek": "huay.pek",
-      "Three From Nowhere": "threefromnowhere",
-      "Alessandria": "alessandria_mx",
-      "Wes Music": "wes_music_",
-      "Adverso": "adverso.band",
-      "Gibbons Rock": "gibbonsrockmx",
-      "The Koku Jin": "the_koku_jin",
-      "Tina Morales": "tinamorales__",
-      "Mariana Moon": "mariana_moon.music",
-      "Nightbloom": "nightbloom_band",
-      "Ajax Bleach": "ajaxbleach.band",
-      "Matafuego": "matafuego.band",
-      "Peskados Skapunk": "peskados_skapunk",
-      "La Croix": "lacroix_mx",
-      "Dopplers": "dopplers_oficial",
-      "Tyrant of Pain": "tyrant_of_pain_band",
-      "Ruido Portátil": "ruido_portatil"
-    },
-    "venue": "Cuerda - Versso",
-    "date": "2026-12-17",
-    "end_date": null,
-    "time": null,
-    "cover": "entrada libre",
-    "type": "concert",
-    "ticket_url": null,
-    "age_restriction": null,
-    "notes": "Festival de bandas emergentes en Garibaldi #580, Centro",
-    "needs_review": false,
-    "account": "cuerdacmedios",
-    "post_url": "https://www.instagram.com/p/Dg8SCMNGMIR/",
-    "found_at": "2026-12-16T07:37:05.206578+00:00"
-  },
-  {
-    "title": "Posada Cuerdaversso",
-    "artists": [
-      "Mikee LB",
-      "Chido TTF",
-      "AV Paranoia",
-      "TYDC Music",
-      "Levirt Music",
-      "Estadios MX",
-      "Renegonz",
-      "Duncan & Trlka",
-      "Pablo Horn"
-    ],
-    "artist_handles": {
-      "Mikee LB": "mikee.lb",
-      "Chido TTF": "chido.ttf",
-      "AV Paranoia": "av.paranoia",
-      "TYDC Music": "tydc_music",
-      "Levirt Music": "levirt.music",
-      "Estadios MX": "estadios.mx",
-      "Renegonz": "renegonzmx",
-      "Pablo Horn": "_pablohorn"
-    },
-    "venue": "Cuerda - Versso",
-    "date": "2026-12-18",
-    "end_date": null,
-    "time": null,
-    "cover": "entrada libre",
-    "type": "concert",
-    "ticket_url": null,
-    "age_restriction": null,
-    "notes": "Posada navideña en Garibaldi #580, Centro",
-    "needs_review": false,
-    "account": "cuerdacmedios",
-    "post_url": "https://www.instagram.com/p/Dg8SCMNGMIR/",
-    "found_at": "2026-12-16T07:37:05.206599+00:00"
   },
   {
     "title": "Una Posada Folk",
@@ -6172,30 +5776,6 @@
     "account": "plataformagdl",
     "post_url": "https://www.instagram.com/p/Dg8jgySq017/",
     "found_at": "2026-12-16T07:37:48.377594+00:00"
-  },
-  {
-    "title": "Rhythm Becomes Subject - Presentación de Residencia",
-    "artists": [
-      "Lara Prideaux",
-      "Marisol Villanueva"
-    ],
-    "artist_handles": {
-      "Lara Prideaux": "laraprideaux",
-      "Marisol Villanueva": "marisol_villanueva.a"
-    },
-    "venue": null,
-    "date": "2026-12-17",
-    "end_date": null,
-    "time": "19:00",
-    "cover": null,
-    "type": "opening",
-    "ticket_url": null,
-    "age_restriction": null,
-    "notes": "Inauguración con performance colaborativa 'The Poetics of Rhythm'",
-    "needs_review": false,
-    "account": "residenciapersona",
-    "post_url": "https://www.instagram.com/p/Dg-ROs3hupk/",
-    "found_at": "2026-12-16T07:37:51.979647+00:00"
   },
   {
     "title": "Inauguración de la exposición individual de Cristina Garrido",
@@ -6485,24 +6065,6 @@
     "found_at": "2026-12-17T20:15:03.463109+00:00"
   },
   {
-    "title": "Primer Festival de Bandas Emergentes y Posada CuerdaVersso",
-    "artists": [],
-    "artist_handles": null,
-    "venue": "Cuerda Cultura",
-    "date": "2026-12-17",
-    "end_date": "2026-12-18",
-    "time": "18:00",
-    "cover": "entrada libre",
-    "type": "concert",
-    "ticket_url": null,
-    "age_restriction": null,
-    "notes": "Dos escenarios, premio grabación o show gratis, sorteo.",
-    "needs_review": false,
-    "account": "entrebutacas_oficial",
-    "post_url": "https://www.instagram.com/p/DhBMoBYkR08/",
-    "found_at": "2026-12-17T20:15:09.155038+00:00"
-  },
-  {
     "title": "Everything You Said / Victor Meza / Dan Malo / Jack Nataz",
     "artists": [
       "Everything You Said",
@@ -6554,56 +6116,6 @@
     "account": "kenarban.mx",
     "post_url": "https://www.instagram.com/p/Dg-qmA1hkFu/",
     "found_at": "2026-12-17T20:15:21.195131+00:00"
-  },
-  {
-    "title": "Expressions of a City / Guadalajara",
-    "artists": [
-      "Siena Avalon",
-      "Nikko Azzul"
-    ],
-    "artist_handles": {
-      "Siena Avalon": "sienaavalonciancia",
-      "Nikko Azzul": "nikkoaxzul"
-    },
-    "venue": "Rayón #376",
-    "date": "2026-12-18",
-    "end_date": null,
-    "time": "19:00",
-    "cover": null,
-    "type": "exhibition",
-    "ticket_url": null,
-    "age_restriction": null,
-    "notes": "Fotografía analógica, grabados tallados a mano, paisajes sonoros visuales.",
-    "needs_review": false,
-    "account": "residenciapersona",
-    "post_url": "https://www.instagram.com/p/DhBdHrRn8EZ/",
-    "found_at": "2026-12-17T20:15:28.508747+00:00"
-  },
-  {
-    "title": "Sektacore + Ace Kool + Manitadepuerko",
-    "artists": [
-      "Sektacore",
-      "Ace Kool",
-      "Manitadepuerko"
-    ],
-    "artist_handles": {
-      "Sektacore": "sektacore",
-      "Ace Kool": "acekool.mx",
-      "Manitadepuerko": "manitadepuerko"
-    },
-    "venue": "Foro Independencia",
-    "date": "2026-12-17",
-    "end_date": null,
-    "time": "19:00",
-    "cover": null,
-    "type": "concert",
-    "ticket_url": null,
-    "age_restriction": null,
-    "notes": "Cierre de año, puro SKDL, legendaria banda",
-    "needs_review": false,
-    "account": "skandalokos",
-    "post_url": "https://www.instagram.com/p/DhBTpavvoY8/",
-    "found_at": "2026-12-17T20:15:37.789263+00:00"
   },
   {
     "title": "Ghost",
