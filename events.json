@@ -3585,60 +3585,6 @@
     "found_at": "2026-09-09T19:01:20.411231+00:00"
   },
   {
-    "title": "Flora y fauna, colección otoño-invierno 2026",
-    "artists": [
-      "Ramiro Ávila",
-      "Victoire Barbot",
-      "Hernán Gonzalez",
-      "Denise Julieta",
-      "Rena Kudoh",
-      "Esteban Leñero",
-      "Patricia Levalois",
-      "Alberto López Corcuera",
-      "Chavis Mármol",
-      "Joshua Merchan Rodriguez",
-      "Jonathan Miralda Fuksman",
-      "Sami E. Nicolle",
-      "cosa rapozo",
-      "Milagros Rojas",
-      "Marco Rountree",
-      "Alma Saladin",
-      "Guadalupe Salgado",
-      "Ernesto Solana"
-    ],
-    "artist_handles": {
-      "Victoire Barbot": "victoirebarbot",
-      "Hernán Gonzalez": "elhernann",
-      "Denise Julieta": "denisejulieta",
-      "Rena Kudoh": "madam___killer",
-      "Esteban Leñero": "estebanlenero",
-      "Patricia Levalois": "cousumalice",
-      "Alberto López Corcuera": "albertolopezcorcuera_studio",
-      "Chavis Mármol": "chavismarmol",
-      "Jonathan Miralda Fuksman": "jonathanmiraldafuksman",
-      "Sami E. Nicolle": "sami_e_nicolle",
-      "cosa rapozo": "cosarapozo",
-      "Milagros Rojas": "milagrosrojas.a",
-      "Marco Rountree": "marcorountreecruz",
-      "Alma Saladin": "almasaladin",
-      "Guadalupe Salgado": "guadalatas",
-      "Ernesto Solana": "esols"
-    },
-    "venue": "guadalajara90210",
-    "date": "2026-09-26",
-    "end_date": "2026-12-19",
-    "time": "17:00",
-    "cover": null,
-    "type": "exhibition",
-    "ticket_url": null,
-    "age_restriction": null,
-    "notes": "Exposición colectiva. Abierto jueves-viernes 15h-19h, sábado 11h-15h.",
-    "needs_review": false,
-    "account": "guadalajara90210",
-    "post_url": "https://www.instagram.com/p/DdtnvXbOtKL/",
-    "found_at": "2026-09-25T19:48:34.334228+00:00"
-  },
-  {
     "title": "A Skylit Drive Latin America Tour 2027",
     "artists": [
       "A Skylit Drive"
@@ -3657,26 +3603,6 @@
     "account": "temistoprods",
     "post_url": "https://www.instagram.com/p/Ddsaf50IvRb/",
     "found_at": "2026-09-25T19:50:04.371184+00:00"
-  },
-  {
-    "title": "Un amado umbral de revelaciones",
-    "artists": [
-      "Isabel Huerta"
-    ],
-    "artist_handles": null,
-    "venue": "guadalajara90210",
-    "date": "2026-09-26",
-    "end_date": "2026-12-19",
-    "time": "17:00",
-    "cover": null,
-    "type": "exhibition",
-    "ticket_url": null,
-    "age_restriction": null,
-    "notes": "Exposición individual curada por Isabel Sonderéguer",
-    "needs_review": false,
-    "account": "guadalajara90210",
-    "post_url": "https://www.instagram.com/p/DdwNMFKRb4l/",
-    "found_at": "2026-09-27T19:28:54.160416+00:00"
   },
   {
     "title": "Martha Pacheco. Archivo y memoria",
@@ -4125,58 +4051,6 @@
     "found_at": "2026-11-05T21:49:52.373100+00:00"
   },
   {
-    "title": "Piel de la Urbe. Binomio México–Colombia",
-    "artists": [
-      "Alejandra Contreras",
-      "Anghello Gil",
-      "Daniel Quirarte",
-      "David Chacón",
-      "Diana Ortega",
-      "Diego Garibay",
-      "Francisco Méndez",
-      "Hernán Piedra",
-      "Isabella Corredor",
-      "José Rivera",
-      "Laura Vizcarra",
-      "Lauren Corredor",
-      "Ludwig Acero",
-      "Maly Mally",
-      "Manuel Alvarado",
-      "Mario Knight",
-      "Rafael Sotomayor",
-      "Sabro Site",
-      "Selva en llamas",
-      "Sol Avilés",
-      "Tania Sandoval"
-    ],
-    "artist_handles": {
-      "Anghello Gil": "anghellogm",
-      "David Chacón": "_david_chacon",
-      "Diana Ortega": "dianaortegayaya",
-      "Diego Garibay": "diego.mgaribay",
-      "Francisco Méndez": "frank._m",
-      "Laura Vizcarra": "laura_vizcarra_hernandez",
-      "Maly Mally": "malymallypadilla",
-      "Mario Knight": "mario.knight",
-      "Rafael Sotomayor": "rafaelsotomayorfoto",
-      "Sol Avilés": "sol_aviles_s",
-      "Tania Sandoval": "tania_sandoval_garcia"
-    },
-    "venue": "Galería Sepia",
-    "date": "2026-11-26",
-    "end_date": "2026-12-19",
-    "time": "19:00",
-    "cover": "entrada libre",
-    "type": "exhibition",
-    "ticket_url": null,
-    "age_restriction": null,
-    "notes": "Diálogo fotográfico sobre tejido social y arquitectónico. Segunda sede México.",
-    "needs_review": false,
-    "account": "estudio_tecnico_creativo",
-    "post_url": "https://www.instagram.com/p/DfX7TGbme8O/",
-    "found_at": "2026-11-07T19:49:09.384524+00:00"
-  },
-  {
     "title": "The Iron Maidens",
     "artists": [
       "The Iron Maidens"
@@ -4195,29 +4069,6 @@
     "account": "aurumproduccion",
     "post_url": "https://www.instagram.com/p/DfY0ijmB5yB/",
     "found_at": "2026-11-07T19:49:25.127753+00:00"
-  },
-  {
-    "title": "Vampinvictus: Posada Vampírica 2026",
-    "artists": [
-      "Midian Dite",
-      "Rugnir",
-      "Poetas Impropios",
-      "Aeternia Apparel"
-    ],
-    "artist_handles": null,
-    "venue": "López Cotilla 570",
-    "date": "2026-12-19",
-    "end_date": null,
-    "time": "20:00",
-    "cover": "$180mxn preventa, $250mxn día del evento",
-    "type": "other",
-    "ticket_url": "https://vampiriafest.com",
-    "age_restriction": null,
-    "notes": "Mascarada, bazar, pasarela, poesía oscura, toquín. Recauda para Vampiria Fest 2026.",
-    "needs_review": false,
-    "account": "vampiriafest",
-    "post_url": "https://www.instagram.com/p/DfchkrHpeGg/",
-    "found_at": "2026-11-07T19:49:48.639515+00:00"
   },
   {
     "title": "Soles, fichas, promesas",
@@ -4306,28 +4157,6 @@
     "found_at": "2026-11-09T23:58:54.295540+00:00"
   },
   {
-    "title": "El Sonido del Solsticio 2026",
-    "artists": [
-      "Haramara",
-      "Templo Solar",
-      "Samsara"
-    ],
-    "artist_handles": null,
-    "venue": "Hake Al Rey",
-    "date": "2026-12-20",
-    "end_date": null,
-    "time": "19:00",
-    "cover": "$100mxn",
-    "type": "concert",
-    "ticket_url": null,
-    "age_restriction": null,
-    "notes": "Ceremonia sonora rock progresivo, psicodélico, ancestral y místico.",
-    "needs_review": false,
-    "account": "haramara_prog",
-    "post_url": "https://www.instagram.com/p/DfnVZFiJV9Y/",
-    "found_at": "2026-11-11T22:26:52.299333+00:00"
-  },
-  {
     "title": "Herbario del reino artificial",
     "artists": [
       "Sami E. Nicolle"
@@ -4348,27 +4177,6 @@
     "account": "guadalajara90210",
     "post_url": "https://www.instagram.com/p/DfnRISlETB-/",
     "found_at": "2026-11-11T22:28:18.599822+00:00"
-  },
-  {
-    "title": "Ghost Tribute with Génesis",
-    "artists": [
-      "Ghost Tribute",
-      "Génesis"
-    ],
-    "artist_handles": null,
-    "venue": "907",
-    "date": "2026-12-19",
-    "end_date": null,
-    "time": null,
-    "cover": null,
-    "type": "concert",
-    "ticket_url": null,
-    "age_restriction": null,
-    "notes": "Tributo a Ghost con Génesis. Guadalajara.",
-    "needs_review": false,
-    "account": "ghosttributomx",
-    "post_url": "https://www.instagram.com/p/DfoSsIXxAcS/",
-    "found_at": "2026-11-13T21:48:32.004295+00:00"
   },
   {
     "title": "Orogénesis",
@@ -4494,26 +4302,6 @@
     "found_at": "2026-11-19T22:53:21.445383+00:00"
   },
   {
-    "title": "Génesis Tributo a Ghost - 2 Big 2 Road Tour 2026",
-    "artists": [
-      "Génesis Tributo a Ghost"
-    ],
-    "artist_handles": null,
-    "venue": "Foro 907",
-    "date": "2026-12-19",
-    "end_date": null,
-    "time": null,
-    "cover": null,
-    "type": "concert",
-    "ticket_url": "https://passline.com",
-    "age_restriction": null,
-    "notes": "Guadalajara. Contacto WhatsApp 5536441081",
-    "needs_review": false,
-    "account": "ghosttributomx",
-    "post_url": "https://www.instagram.com/p/Df7fgL0RLa_/",
-    "found_at": "2026-11-19T22:54:03.169914+00:00"
-  },
-  {
     "title": "Butacas Intervenidas",
     "artists": [],
     "artist_handles": null,
@@ -4530,30 +4318,6 @@
     "account": "culturaudg",
     "post_url": "https://www.instagram.com/p/Df6EGpUOuS1/",
     "found_at": "2026-11-19T22:55:00.271142+00:00"
-  },
-  {
-    "title": "Gallo Armado en GDL",
-    "artists": [
-      "Gallo Armado",
-      "Ambar Delt"
-    ],
-    "artist_handles": {
-      "Gallo Armado": "galloarmado",
-      "Ambar Delt": "ambar_delt"
-    },
-    "venue": "El Bretón",
-    "date": "2026-12-19",
-    "end_date": null,
-    "time": "21:00",
-    "cover": "$150mxn preventa, $200mxn día del evento",
-    "type": "concert",
-    "ticket_url": "https://passline.com",
-    "age_restriction": null,
-    "notes": "Evento transincluyente. Corridos y música regional. Ambar Delt abre.",
-    "needs_review": false,
-    "account": "ambar_delt",
-    "post_url": "https://www.instagram.com/p/Df8XasQhqE4/",
-    "found_at": "2026-11-21T21:26:26.737899+00:00"
   },
   {
     "title": "aire de por medio",
@@ -4790,26 +4554,6 @@
     "found_at": "2026-11-25T23:59:14.935122+00:00"
   },
   {
-    "title": "VAMPINVICTUS - Rugnir 'Visions of a Blind Prophet'",
-    "artists": [
-      "Rugnir"
-    ],
-    "artist_handles": null,
-    "venue": "Ritual Cultural",
-    "date": "2026-12-19",
-    "end_date": null,
-    "time": "19:00",
-    "cover": null,
-    "type": "concert",
-    "ticket_url": "instagram.com/vampiriafest",
-    "age_restriction": null,
-    "notes": "Presentación del álbum 'Visions of a Blind Prophet' en VAMPINVICTUS",
-    "needs_review": false,
-    "account": "rugnir.band",
-    "post_url": "https://www.instagram.com/p/DgJck2vxIH7/",
-    "found_at": "2026-11-25T23:59:23.341370+00:00"
-  },
-  {
     "title": "Bodega '26",
     "artists": [
       "aleyve",
@@ -4908,46 +4652,6 @@
     "account": "cuca.oficial",
     "post_url": "https://www.instagram.com/p/DgOVrP4Ta7S/",
     "found_at": "2026-11-27T23:53:12.009642+00:00"
-  },
-  {
-    "title": "Sexoresangre",
-    "artists": [
-      "Sexoresangre"
-    ],
-    "artist_handles": null,
-    "venue": "Hake Al Rey",
-    "date": "2026-12-19",
-    "end_date": null,
-    "time": null,
-    "cover": null,
-    "type": "concert",
-    "ticket_url": null,
-    "age_restriction": null,
-    "notes": "Cierre de gira en Guadalajara.",
-    "needs_review": false,
-    "account": "sexores",
-    "post_url": "https://www.instagram.com/p/DgOaqMVA3gD/",
-    "found_at": "2026-11-27T23:54:55.468309+00:00"
-  },
-  {
-    "title": "Exposición \"Piel de la Urbe\"",
-    "artists": [
-      "Lauren Corredor"
-    ],
-    "artist_handles": null,
-    "venue": "Galería Sepia",
-    "date": "2026-12-03",
-    "end_date": "2026-12-19",
-    "time": null,
-    "cover": null,
-    "type": "exhibition",
-    "ticket_url": null,
-    "age_restriction": null,
-    "notes": "Obra fotográfica disponible. Lauren Corredor, Cali, Colombia.",
-    "needs_review": false,
-    "account": "galeriasepiagdl",
-    "post_url": "https://www.instagram.com/p/Dgf1gsEnSum/",
-    "found_at": "2026-12-05T22:34:46.571753+00:00"
   },
   {
     "title": "Coexistencias",
@@ -5221,26 +4925,6 @@
     "found_at": "2026-12-05T22:38:16.675345+00:00"
   },
   {
-    "title": "Rammstein Experience",
-    "artists": [
-      "Rammstein Experience"
-    ],
-    "artist_handles": null,
-    "venue": "Foro 907 Guadalajara",
-    "date": "2026-12-19",
-    "end_date": null,
-    "time": null,
-    "cover": null,
-    "type": "concert",
-    "ticket_url": "https://zerstoren.net/tour",
-    "age_restriction": null,
-    "notes": "Cierre de año 2026. Contacto WhatsApp: 5536410581",
-    "needs_review": false,
-    "account": "rammsteintributomx_",
-    "post_url": "https://www.instagram.com/p/DgWcgbBuL5d/",
-    "found_at": "2026-12-05T22:38:47.412146+00:00"
-  },
-  {
     "title": "Muelas de Gallo",
     "artists": [],
     "artist_handles": null,
@@ -5299,28 +4983,6 @@
     "account": "hercasmusic",
     "post_url": "https://www.instagram.com/p/Dgu59TaILfG/",
     "found_at": "2026-12-10T06:03:34.080989+00:00"
-  },
-  {
-    "title": "El arte de la contemplación — Taller de escritura creativa",
-    "artists": [
-      "Alejandro Jiménez"
-    ],
-    "artist_handles": {
-      "Alejandro Jiménez": "ajimenezper"
-    },
-    "venue": "Plataforma",
-    "date": "2026-12-19",
-    "end_date": null,
-    "time": "11:00",
-    "cover": "entrada libre",
-    "type": "workshop",
-    "ticket_url": null,
-    "age_restriction": null,
-    "notes": "Recorrido por exposiciones, ejercicios de contemplación y escritura creativa.",
-    "needs_review": false,
-    "account": "plataformagdl",
-    "post_url": "https://www.instagram.com/p/DgtQO_Tql__/",
-    "found_at": "2026-12-10T06:03:44.707183+00:00"
   },
   {
     "title": "Lo que el cuerpo guarda",
@@ -5597,72 +5259,6 @@
     "found_at": "2026-12-12T07:59:55.554778+00:00"
   },
   {
-    "title": "VAMPINVICTVS 2026",
-    "artists": [
-      "Aeternia Apparel"
-    ],
-    "artist_handles": null,
-    "venue": "Ritual Cultural",
-    "date": "2026-12-19",
-    "end_date": null,
-    "time": null,
-    "cover": null,
-    "type": "other",
-    "ticket_url": "vampiriafest.com",
-    "age_restriction": null,
-    "notes": "Música, bazar, performance. Presentación colección Aeternia Apparel.",
-    "needs_review": false,
-    "account": "vampiriafest",
-    "post_url": "https://www.instagram.com/p/DgwPL0QJfoS/",
-    "found_at": "2026-12-12T08:00:13.454970+00:00"
-  },
-  {
-    "title": "Improvisación y Manipulaciones Electroacústicas",
-    "artists": [
-      "maría GCG",
-      "ayamel fernández",
-      "dalí sánchez",
-      "solo yo lo sueñe?",
-      "qbyt + ser",
-      "emiliano cruz",
-      "arturo ortega"
-    ],
-    "artist_handles": null,
-    "venue": "Galería Sepia",
-    "date": "2026-12-19",
-    "end_date": null,
-    "time": null,
-    "cover": "$100mxn",
-    "type": "concert",
-    "ticket_url": null,
-    "age_restriction": null,
-    "notes": "Cooperación 20 hrs puerta abierta. Ramos Millán #81.",
-    "needs_review": false,
-    "account": "infra_mexico",
-    "post_url": "https://www.instagram.com/p/DgnbKgWpP4W/",
-    "found_at": "2026-12-12T08:00:57.558421+00:00"
-  },
-  {
-    "title": "ZERSTÖREN (Tributo a Rammstein)",
-    "artists": [
-      "ZERSTÖREN"
-    ],
-    "artist_handles": null,
-    "venue": "907 Novecientos Siete",
-    "date": "2026-12-19",
-    "end_date": null,
-    "time": null,
-    "cover": null,
-    "type": "concert",
-    "ticket_url": "zerstoren.net/tour",
-    "age_restriction": null,
-    "notes": "Última fecha del fuego en Guadalajara 2026",
-    "needs_review": false,
-    "account": "rammsteintributomx_",
-    "post_url": "https://www.instagram.com/p/Dg096Ymkg9z/",
-    "found_at": "2026-12-14T06:02:43.747342+00:00"
-  },
-  {
     "title": "Batalla de las Bandas 2027",
     "artists": [],
     "artist_handles": null,
@@ -5700,60 +5296,6 @@
     "account": "dondeirengdl",
     "post_url": "https://www.instagram.com/p/Dg8xDFOxXL0/",
     "found_at": "2026-12-16T07:36:51.991742+00:00"
-  },
-  {
-    "title": "Una Posada Folk",
-    "artists": [
-      "AY Gregorio",
-      "Mi Amigo Imaginario",
-      "El Pishón",
-      "OJ Cook",
-      "Solo Just Mary",
-      "Sleepy Rabbit",
-      "Zepoleth"
-    ],
-    "artist_handles": {
-      "AY Gregorio": "aygregorio",
-      "Mi Amigo Imaginario": "mi.amigo.imaginario",
-      "El Pishón": "el_pishon_",
-      "OJ Cook": "ojcookmusic",
-      "Solo Just Mary": "solojustmary",
-      "Sleepy Rabbit": "sleepyrabbit.music",
-      "Zepoleth": "zepoleth"
-    },
-    "venue": "Cuerda - Versso",
-    "date": "2026-12-19",
-    "end_date": null,
-    "time": null,
-    "cover": null,
-    "type": "concert",
-    "ticket_url": "https://passline.mx",
-    "age_restriction": null,
-    "notes": "Posada folk con artistas de Ensenada, Zamora y Mexicali",
-    "needs_review": false,
-    "account": "cuerdacmedios",
-    "post_url": "https://www.instagram.com/p/Dg8SCMNGMIR/",
-    "found_at": "2026-12-16T07:37:05.206603+00:00"
-  },
-  {
-    "title": "Sesión de Dibujo: Práctica con modelo",
-    "artists": [
-      "Tereza Vázquez"
-    ],
-    "artist_handles": null,
-    "venue": "Museo de Arte Raúl Anguiano (MURA)",
-    "date": "2026-12-19",
-    "end_date": null,
-    "time": "12:00",
-    "cover": "entrada libre",
-    "type": "workshop",
-    "ticket_url": null,
-    "age_restriction": null,
-    "notes": "Especial Navideño. Anatomía, luz, sombra, proporción. Nivel básico.",
-    "needs_review": false,
-    "account": "muragdl",
-    "post_url": "https://www.instagram.com/p/Dg-lOoNR_jM/",
-    "found_at": "2026-12-16T07:37:07.995962+00:00"
   },
   {
     "title": "Orogenesis",
@@ -6023,48 +5565,6 @@
     "found_at": "2026-12-16T07:38:23.437328+00:00"
   },
   {
-    "title": "El Sonido del Solsticio 2026",
-    "artists": [
-      "Templo Solar",
-      "Haramara",
-      "Samsara"
-    ],
-    "artist_handles": null,
-    "venue": "Haramara",
-    "date": "2026-12-20",
-    "end_date": null,
-    "time": "19:00",
-    "cover": "$117mxn preventa, $175mxn día del evento",
-    "type": "concert",
-    "ticket_url": null,
-    "age_restriction": null,
-    "notes": "Homenaje a King Crimson. Cuenta regresiva 4 días.",
-    "needs_review": false,
-    "account": "haramara_prog",
-    "post_url": "https://www.instagram.com/p/DhBTC3WRZKG/",
-    "found_at": "2026-12-17T20:14:57.227945+00:00"
-  },
-  {
-    "title": "Piel de la Urbe",
-    "artists": [
-      "Daniel Quirarte"
-    ],
-    "artist_handles": null,
-    "venue": "Ramos Millán 81, Colonia Americana",
-    "date": "2026-12-16",
-    "end_date": "2026-12-19",
-    "time": null,
-    "cover": null,
-    "type": "exhibition",
-    "ticket_url": null,
-    "age_restriction": null,
-    "notes": "Fotografía digital. Exposición en curso hasta el 19 de diciembre.",
-    "needs_review": false,
-    "account": "galeriasepiagdl",
-    "post_url": "https://www.instagram.com/p/DhBIyJVBicF/",
-    "found_at": "2026-12-17T20:15:03.463109+00:00"
-  },
-  {
     "title": "Everything You Said / Victor Meza / Dan Malo / Jack Nataz",
     "artists": [
       "Everything You Said",
@@ -6116,52 +5616,6 @@
     "account": "kenarban.mx",
     "post_url": "https://www.instagram.com/p/Dg-qmA1hkFu/",
     "found_at": "2026-12-17T20:15:21.195131+00:00"
-  },
-  {
-    "title": "Ghost",
-    "artists": [
-      "Ghost"
-    ],
-    "artist_handles": null,
-    "venue": "Foro 007",
-    "date": "2026-12-19",
-    "end_date": null,
-    "time": null,
-    "cover": null,
-    "type": "concert",
-    "ticket_url": "https://zerstoren.net/tour",
-    "age_restriction": null,
-    "notes": "Último ritual del 2026. Despedida de escenarios.",
-    "needs_review": false,
-    "account": "ghosttributomx",
-    "post_url": "https://www.instagram.com/p/DhBoFpmtDc9/",
-    "found_at": "2026-12-17T20:15:40.443123+00:00"
-  },
-  {
-    "title": "Exposición de Arte: Artistas Melancólicos",
-    "artists": [
-      "Adolfo Corona",
-      "Rope Bunny Bunny",
-      "Valnrt"
-    ],
-    "artist_handles": {
-      "Adolfo Corona": "adolfo_corona_",
-      "Rope Bunny Bunny": "ropebunnybunny",
-      "Valnrt": "_valnrt"
-    },
-    "venue": "Pulquería Degollado",
-    "date": "2026-12-20",
-    "end_date": null,
-    "time": "18:00",
-    "cover": null,
-    "type": "opening",
-    "ticket_url": null,
-    "age_restriction": null,
-    "notes": "Exposición enfocada en el dolor, transformación de experiencias.",
-    "needs_review": false,
-    "account": "millerskatermamalon",
-    "post_url": "https://www.instagram.com/p/DhA59oPoNlq/",
-    "found_at": "2026-12-17T20:15:43.622655+00:00"
   },
   {
     "title": "Nanutria Stand Up - Opiniones Varias",
